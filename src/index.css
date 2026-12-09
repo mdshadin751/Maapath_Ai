@@ -1,0 +1,424 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    background-color: #FFF8F9;
+    color: #1E293B;
+    font-family: 'Noto Sans Bengali', 'Hind Siliguri', 'Plus Jakarta Sans', system-ui, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #FFF8F9;
+    background-image:
+      radial-gradient(circle at 10% 0%, rgba(232, 93, 117, 0.085) 0%, transparent 42%),
+      radial-gradient(circle at 92% 5%, rgba(244, 162, 97, 0.075) 0%, transparent 38%),
+      radial-gradient(circle at 50% 100%, rgba(15, 118, 110, 0.045) 0%, transparent 45%);
+    color: #1E293B;
+    line-height: 1.75;
+    letter-spacing: 0.012em;
+    word-spacing: 0.04em;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  html[lang='en'] body {
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    line-height: 1.6;
+    letter-spacing: normal;
+    word-spacing: normal;
+  }
+}
+
+@keyframes gentleSway {
+  0%, 100% {
+    transform: rotate(-1.5deg) translateY(0px);
+  }
+  50% {
+    transform: rotate(1.5deg) translateY(-3px);
+  }
+}
+
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes softPopIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.92) translateY(10px);
+  }
+  70% {
+    opacity: 1;
+    transform: scale(1.015) translateY(-1px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes sheetSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(28px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes fetalFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+@keyframes fetalHeartbeat {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.9;
+  }
+  18% {
+    transform: scale(1.24);
+    opacity: 1;
+  }
+  34% {
+    transform: scale(0.96);
+    opacity: 0.85;
+  }
+  52% {
+    transform: scale(1.16);
+    opacity: 1;
+  }
+}
+
+@keyframes auraBreath {
+  0%, 100% {
+    transform: scale(0.92);
+    opacity: 0.35;
+  }
+  50% {
+    transform: scale(1.1);
+    opacity: 0.85;
+  }
+}
+
+@keyframes rippleExpand {
+  0% {
+    transform: scale(0.82);
+    opacity: 0.7;
+  }
+  100% {
+    transform: scale(1.28);
+    opacity: 0;
+  }
+}
+
+@keyframes voiceEqualizer {
+  0%, 100% {
+    transform: scaleY(0.28);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+@keyframes acousticWave {
+  0%, 100% {
+    opacity: 0.2;
+    transform: translateX(0px);
+  }
+  50% {
+    opacity: 0.85;
+    transform: translateX(-2px);
+  }
+}
+
+@keyframes barGrow {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@layer utilities {
+  .font-bn-body {
+    font-family: 'Noto Sans Bengali', 'Hind Siliguri', sans-serif;
+    line-height: 1.75;
+    letter-spacing: 0.014em;
+    word-spacing: 0.05em;
+  }
+
+  .font-bn-heading {
+    font-family: 'Noto Sans Bengali', 'Hind Siliguri', sans-serif;
+    line-height: 1.5;
+    letter-spacing: 0.008em;
+    word-spacing: 0.04em;
+  }
+
+  .clinical-num {
+    font-family: 'Plus Jakarta Sans', 'Noto Sans Bengali', sans-serif;
+    font-variant-numeric: tabular-nums;
+  }
+
+  html[lang='bn'] .clinical-num {
+    font-family: 'Noto Sans Bengali', 'Plus Jakarta Sans', sans-serif;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: 0.02em;
+  }
+
+  .card-editorial {
+    background-color: #FFFFFF;
+    border: 1px solid rgba(232, 93, 117, 0.13);
+    box-shadow: 0 8px 24px -12px rgba(232, 93, 117, 0.12), 0 2px 6px rgba(15, 23, 42, 0.03);
+  }
+
+  .card-maternal {
+    background-color: #FFFDFB;
+    border: 1px solid #EADFD7;
+    box-shadow: 0 6px 20px -8px rgba(224, 122, 95, 0.14), 0 1px 4px rgba(15, 23, 42, 0.03);
+  }
+
+  .sanctuary-card {
+    background-color: #FFFFFF;
+    border: 1px solid rgba(230, 226, 218, 0.85);
+    box-shadow: 0 8px 24px -10px rgba(30, 41, 59, 0.07), 0 1px 3px rgba(15, 23, 42, 0.03);
+  }
+
+  .sanctuary-peach {
+    background: linear-gradient(155deg, #FFFDFB 0%, #FDF2EA 100%);
+    border: 1px solid rgba(224, 122, 95, 0.22);
+    box-shadow: 0 10px 26px -12px rgba(224, 122, 95, 0.2), 0 2px 6px rgba(15, 23, 42, 0.03);
+  }
+
+  .sanctuary-teal {
+    background: linear-gradient(155deg, #F7FCFA 0%, #EAF5F2 100%);
+    border: 1px solid rgba(15, 118, 110, 0.2);
+    box-shadow: 0 10px 26px -12px rgba(15, 118, 110, 0.16), 0 2px 6px rgba(15, 23, 42, 0.03);
+  }
+
+  .sanctuary-rose {
+    background: linear-gradient(155deg, #FFFDFD 0%, #FEF2F2 100%);
+    border: 1px solid rgba(220, 38, 38, 0.24);
+    box-shadow: 0 8px 22px -12px rgba(220, 38, 38, 0.16), 0 1px 3px rgba(15, 23, 42, 0.03);
+  }
+
+  .mother-canvas {
+    background-color: #FFF8F9;
+    background-image:
+      radial-gradient(circle at 10% 0%, rgba(232, 93, 117, 0.09) 0%, transparent 42%),
+      radial-gradient(circle at 92% 6%, rgba(244, 162, 97, 0.08) 0%, transparent 38%),
+      radial-gradient(circle at 50% 100%, rgba(15, 118, 110, 0.05) 0%, transparent 45%);
+  }
+
+  .bento-card {
+    background-color: #FFFFFF;
+    border: 1px solid rgba(232, 93, 117, 0.12);
+    box-shadow: 0 8px 24px -12px rgba(232, 93, 117, 0.14), 0 2px 6px rgba(15, 23, 42, 0.03);
+  }
+
+  .bento-blush {
+    background: linear-gradient(160deg, #FFFFFF 0%, #FFF1F4 100%);
+    border: 1px solid rgba(232, 93, 117, 0.16);
+    box-shadow: 0 10px 28px -12px rgba(232, 93, 117, 0.18), 0 2px 6px rgba(15, 23, 42, 0.03);
+  }
+
+  .bento-mint {
+    background: linear-gradient(160deg, #FFFFFF 0%, #EDF8F5 100%);
+    border: 1px solid rgba(15, 118, 110, 0.16);
+    box-shadow: 0 8px 24px -12px rgba(15, 118, 110, 0.14), 0 2px 6px rgba(15, 23, 42, 0.03);
+  }
+
+  .animate-leaf-sway {
+    animation: gentleSway 5s ease-in-out infinite;
+    transform-origin: center bottom;
+  }
+
+  .card-interactive {
+    transition: transform 220ms cubic-bezier(0.16, 1, 0.3, 1),
+      border-color 200ms ease,
+      box-shadow 220ms cubic-bezier(0.16, 1, 0.3, 1),
+      background-color 200ms ease;
+  }
+
+  .card-interactive:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 24px rgba(15, 118, 110, 0.08), 0 2px 6px rgba(15, 23, 42, 0.04);
+  }
+
+  .card-interactive:active {
+    transform: scale(0.965);
+  }
+
+  .touch-target {
+    min-height: 52px;
+    transition: transform 160ms cubic-bezier(0.16, 1, 0.3, 1),
+      background-color 180ms ease,
+      border-color 180ms ease,
+      box-shadow 180ms ease;
+  }
+
+  .touch-target:hover {
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
+  }
+
+  .touch-target:active {
+    transform: scale(0.97);
+  }
+
+  .animate-fade-slide {
+    animation: fadeSlideUp 420ms cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+
+  .animate-soft-pop {
+    animation: softPopIn 460ms cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+
+  .animate-sheet-in {
+    animation: sheetSlideUp 320ms cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+
+  .animate-fetal-float {
+    animation: fetalFloat 4.2s ease-in-out infinite;
+    transform-origin: center;
+  }
+
+  .animate-heartbeat {
+    animation: fetalHeartbeat 1.5s ease-in-out infinite;
+    transform-origin: center;
+  }
+
+  .animate-aura-breath {
+    animation: auraBreath 3s ease-in-out infinite;
+    transform-origin: center;
+  }
+
+  .animate-ripple {
+    animation: rippleExpand 2.4s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+    transform-origin: center;
+  }
+
+  .animate-acoustic {
+    animation: acousticWave 2.2s ease-in-out infinite;
+    transform-origin: center;
+  }
+
+  .animate-voice-bar {
+    animation: voiceEqualizer 0.72s ease-in-out infinite;
+    transform-origin: bottom;
+  }
+
+  .animate-bar-grow {
+    animation: barGrow 750ms cubic-bezier(0.16, 1, 0.3, 1) both;
+    transform-origin: left;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-slide,
+  .animate-soft-pop,
+  .animate-sheet-in,
+  .animate-fetal-float,
+  .animate-heartbeat,
+  .animate-aura-breath,
+  .animate-ripple,
+  .animate-acoustic,
+  .animate-voice-bar,
+  .animate-bar-grow {
+    animation: none !important;
+  }
+
+  .card-interactive,
+  .touch-target {
+    transition: none !important;
+  }
+}
+
+/* Global Bengali readability guardrails: prevent tight Tailwind tracking and cramped line-heights */
+html[lang='bn'] {
+  font-family: 'Noto Sans Bengali', 'Hind Siliguri', system-ui, sans-serif;
+}
+
+html[lang='bn'] h1,
+html[lang='bn'] h2,
+html[lang='bn'] h3,
+html[lang='bn'] h4,
+html[lang='bn'] p,
+html[lang='bn'] span,
+html[lang='bn'] button,
+html[lang='bn'] a,
+html[lang='bn'] li,
+html[lang='bn'] label,
+html[lang='bn'] input,
+html[lang='bn'] textarea,
+html[lang='bn'] select {
+  letter-spacing: 0.012em;
+  word-spacing: 0.04em;
+}
+
+html[lang='bn'] .tracking-tight,
+html[lang='bn'] .tracking-tighter {
+  letter-spacing: 0.01em !important;
+}
+
+html[lang='bn'] .text-xs {
+  line-height: 1.65;
+}
+
+html[lang='bn'] .text-sm {
+  line-height: 1.72;
+}
+
+html[lang='bn'] .text-base {
+  line-height: 1.75;
+}
+
+html[lang='bn'] .text-lg {
+  line-height: 1.62;
+}
+
+html[lang='bn'] .text-xl {
+  line-height: 1.52;
+}
+
+html[lang='bn'] .text-2xl {
+  line-height: 1.44;
+}
+
+html[lang='bn'] .text-3xl {
+  line-height: 1.38;
+}
+
+html[lang='bn'] .text-4xl {
+  line-height: 1.34;
+}
+
+html[lang='bn'] .clinical-num {
+  font-family: 'Noto Sans Bengali', 'Hind Siliguri', 'Plus Jakarta Sans', system-ui, sans-serif;
+  letter-spacing: 0.025em;
+  word-spacing: 0.05em;
+}
