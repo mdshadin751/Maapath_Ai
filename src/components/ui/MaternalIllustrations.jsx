@@ -1,13 +1,11 @@
-import motherHeroImg from '../../assets/illustrations/mother-hero.jpg';
-import nutritionThaliImg from '../../assets/illustrations/nutrition-thali.jpg';
-import familyCareImg from '../../assets/illustrations/family-care.jpg';
-import hospitalBagImg from '../../assets/illustrations/hospital-bag.jpg';
-import newbornPeaceImg from '../../assets/illustrations/newborn-peace.jpg';
+import motherHeroImg from '../../assets/illustrations/mother-hero.png';
+import nutritionThaliImg from '../../assets/illustrations/nutrition-thali.png';
+import familyCareImg from '../../assets/illustrations/family-care.png';
+import hospitalBagImg from '../../assets/illustrations/hospital-bag.png';
+import newbornPeaceImg from '../../assets/illustrations/newborn-peace.png';
 
 /**
- * Editorial spot-art illustrations generated on Warm Alabaster (#FAF9F6).
- * Uses `mix-blend-multiply` so cream backdrops dissolve seamlessly into
- * borderless editorial surfaces without rectangular image frames.
+ * Transparent editorial spot-art illustrations blended cleanly onto the dark canvas.
  */
 
 export function MotherWarmHeroArt({ className = 'w-48 sm:w-56', alt = '' }) {
@@ -16,7 +14,7 @@ export function MotherWarmHeroArt({ className = 'w-48 sm:w-56', alt = '' }) {
       src={motherHeroImg}
       alt={alt}
       aria-hidden={alt === ''}
-      className={`animate-fetal-float select-none object-contain mix-blend-multiply ${className}`}
+      className={`animate-fetal-float select-none object-contain ${className}`}
     />
   );
 }
@@ -27,7 +25,7 @@ export function NutritionPlateArt({ className = 'w-44 sm:w-52', alt = '' }) {
       src={nutritionThaliImg}
       alt={alt}
       aria-hidden={alt === ''}
-      className={`select-none object-contain mix-blend-multiply transition-transform duration-500 hover:scale-[1.03] ${className}`}
+      className={`select-none object-contain transition-transform duration-500 hover:scale-[1.03] ${className}`}
     />
   );
 }
@@ -38,7 +36,7 @@ export function FamilyLoopArt({ className = 'w-44 sm:w-52', alt = '' }) {
       src={familyCareImg}
       alt={alt}
       aria-hidden={alt === ''}
-      className={`select-none object-contain mix-blend-multiply ${className}`}
+      className={`select-none object-contain ${className}`}
     />
   );
 }
@@ -49,7 +47,7 @@ export function HospitalBagArt({ className = 'w-32 sm:w-40', alt = '' }) {
       src={hospitalBagImg}
       alt={alt}
       aria-hidden={alt === ''}
-      className={`select-none object-contain mix-blend-multiply ${className}`}
+      className={`select-none object-contain ${className}`}
     />
   );
 }
@@ -60,7 +58,7 @@ export function NewbornPeaceArt({ className = 'w-28 sm:w-36', alt = '' }) {
       src={newbornPeaceImg}
       alt={alt}
       aria-hidden={alt === ''}
-      className={`animate-fetal-float select-none object-contain mix-blend-multiply ${className}`}
+      className={`animate-fetal-float select-none object-contain ${className}`}
     />
   );
 }

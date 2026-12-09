@@ -18,6 +18,14 @@ const AppContext = createContext(null);
 
 export function AppProvider({ children }) {
   const [language, setLanguage] = useState('bn');
+  const [theme, setTheme] = useState(() => {
+    try {
+      const saved = window.localStorage.getItem('maapath_theme_v1');
+      return saved === 'light' ? 'light' : 'dark';
+    } catch {
+      return 'dark';
+    }
+  });
   const [activeRole, setActiveRole] = useState('mother');
   const [isOfflineMode, setIsOfflineMode] = useState(false);
   const [offlineQueue, setOfflineQueue] = useState(() => getChwOfflineQueue());
@@ -32,11 +40,27 @@ export function AppProvider({ children }) {
     setLanguage((prev) => (prev === 'bn' ? 'en' : 'bn'));
   }, []);
 
+  const toggleTheme = useCallback(() => {
+    setTheme((prev) => (prev === 'dark' ? 'light' : 'dark'));
+  }, []);
+
   useEffect(() => {
     if (typeof document !== 'undefined') {
       document.documentElement.lang = language === 'bn' ? 'bn' : 'en';
     }
   }, [language]);
+
+  useEffect(() => {
+    if (typeof document !== 'undefined') {
+      document.documentElement.classList.remove('theme-dark', 'theme-light');
+      document.documentElement.classList.add(theme === 'light' ? 'theme-light' : 'theme-dark');
+    }
+    try {
+      window.localStorage.setItem('maapath_theme_v1', theme);
+    } catch {
+      // Ignore storage quota errors
+    }
+  }, [theme]);
 
   const refreshMotherDashboard = useCallback(async (motherId) => {
     const targetId = motherId || getActiveMotherId();
@@ -110,6 +134,9 @@ export function AppProvider({ children }) {
     language,
     setLanguage,
     toggleLanguage,
+    theme,
+    setTheme,
+    toggleTheme,
     activeRole,
     setActiveRole,
     isOfflineMode,

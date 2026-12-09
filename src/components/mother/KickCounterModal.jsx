@@ -50,7 +50,7 @@ export default function KickCounterModal({ isOpen, onClose, onCheckDangerSigns }
 
   return (
     <div
-      className="fixed inset-0 z-40 flex items-end justify-center bg-ink-primary/40 sm:items-center sm:p-4"
+      className="fixed inset-0 z-40 flex items-end justify-center bg-black/65 sm:items-center sm:p-4"
       role="dialog"
       aria-modal="true"
       aria-labelledby="kick-counter-title"
@@ -61,13 +61,13 @@ export default function KickCounterModal({ isOpen, onClose, onCheckDangerSigns }
         onClick={(e) => e.stopPropagation()}
       >
         {/* Header */}
-        <div className="flex items-start justify-between gap-3 rounded-t-[30px] border-b border-[#E85D75]/12 bg-[#FFF8F9] px-5 py-4">
+        <div className="flex items-start justify-between gap-3 rounded-t-[30px] border-b border-rose-coral/12 bg-canvas-sub px-5 py-4">
           <div className="flex items-center gap-3">
-            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#FFEFF2] text-[#E85D75]">
+            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-blush-tint text-accent-text">
               <Footprints className="h-5 w-5" />
             </span>
             <div>
-              <p className="text-xs font-bold text-[#E85D75]">
+              <p className="text-xs font-bold text-accent-text">
                 {isBn ? 'দৈনিক বাচ্চার নড়াচড়া হিসাব' : 'Daily Fetal Movement Tracker'}
               </p>
               <h2
@@ -83,7 +83,7 @@ export default function KickCounterModal({ isOpen, onClose, onCheckDangerSigns }
             type="button"
             onClick={onClose}
             aria-label={isBn ? 'বন্ধ করুন' : 'Close'}
-            className="flex h-9 w-9 items-center justify-center rounded-full border border-[#E85D75]/15 bg-white text-ink-muted hover:text-ink-primary"
+            className="flex h-9 w-9 items-center justify-center rounded-full border border-rose-coral/15 bg-surface text-ink-muted hover:text-ink-primary"
           >
             <X className="h-4 w-4" />
           </button>
@@ -99,7 +99,7 @@ export default function KickCounterModal({ isOpen, onClose, onCheckDangerSigns }
             <div className="mt-2 flex items-baseline justify-center gap-1.5">
               <span
                 className={`clinical-num text-4xl font-bold transition-transform duration-200 ${
-                  pulseKick ? 'scale-110 text-[#E85D75]' : 'text-ink-primary'
+                  pulseKick ? 'scale-110 text-accent-text' : 'text-ink-primary'
                 }`}
               >
                 {formatNum(count, isBn)}
@@ -109,15 +109,15 @@ export default function KickCounterModal({ isOpen, onClose, onCheckDangerSigns }
               </span>
             </div>
 
-            <div className="mx-auto mt-3 h-2.5 max-w-xs overflow-hidden rounded-full bg-white">
+            <div className="mx-auto mt-3 h-2.5 max-w-xs overflow-hidden rounded-full bg-surface">
               <div
-                className="h-full rounded-full bg-[#E85D75] transition-all duration-300"
+                className="h-full rounded-full bg-rose-coral transition-all duration-300"
                 style={{ width: `${pct}%` }}
               />
             </div>
 
             {goalReached && (
-              <div className="mt-3 inline-flex items-center gap-1.5 rounded-full bg-[#EDF7F4] px-3 py-1 text-xs font-bold text-teal-brand">
+              <div className="mt-3 inline-flex items-center gap-1.5 rounded-full bg-sage px-3 py-1 text-xs font-bold text-teal-brand">
                 <CheckCircle2 className="h-4 w-4" />
                 <span>
                   {isBn
@@ -132,7 +132,7 @@ export default function KickCounterModal({ isOpen, onClose, onCheckDangerSigns }
               <button
                 type="button"
                 onClick={handleTapKick}
-                className="card-interactive mx-auto flex min-h-[60px] w-full max-w-xs items-center justify-center gap-2.5 rounded-full bg-[#E85D75] px-5 py-4 text-base font-bold text-white hover:bg-[#D64560]"
+                className="card-interactive mx-auto flex min-h-[60px] w-full max-w-xs items-center justify-center gap-2.5 rounded-full bg-rose-coral px-5 py-4 text-base font-bold text-white hover:bg-rose-coral"
               >
                 <Baby className="h-6 w-6" />
                 <span>{isBn ? 'বাচ্চা নড়েছে (ট্যাপ করুন)' : 'Baby Moved (Tap Here)'}</span>

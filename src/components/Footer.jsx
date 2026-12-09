@@ -7,12 +7,12 @@ export default function Footer() {
   const isBn = language === 'bn';
 
   return (
-    <footer className="border-t border-[#E85D75]/12 bg-white">
+    <footer className="border-t border-rose-coral/12 bg-surface">
       {/* Clinical Safety & Credibility Strip */}
-      <div className="border-b border-[#E85D75]/10 bg-[#FFF8F9]">
+      <div className="border-b border-rose-coral/10 bg-canvas-sub">
         <div className="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-5 sm:flex-row sm:items-center sm:justify-between sm:px-6">
           <div className="flex items-start gap-3">
-            <div className="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#EDF7F4] text-teal-brand">
+            <div className="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-sage text-teal-brand">
               <ShieldCheck className="h-4 w-4" />
             </div>
             <div>
@@ -32,14 +32,14 @@ export default function Footer() {
           <div className="flex shrink-0 items-center gap-2">
             <a
               href="tel:16263"
-              className="clinical-num inline-flex items-center gap-1.5 rounded-full border border-crimson-alert/25 bg-[#FEF2F2] px-3.5 py-1.5 text-xs font-bold text-crimson-alert hover:bg-crimson-alert hover:text-white transition-colors"
+              className="clinical-num inline-flex items-center gap-1.5 rounded-full border border-crimson-alert/25 bg-crimson-tint px-3.5 py-1.5 text-xs font-bold text-crimson-alert hover:bg-crimson-alert hover:text-white transition-colors"
             >
               <PhoneCall className="h-3.5 w-3.5" />
               {isBn ? '১৬২৬৩' : '16263'}
             </a>
             <a
               href="tel:999"
-              className="clinical-num inline-flex items-center gap-1.5 rounded-full border border-[#E85D75]/20 bg-white px-3.5 py-1.5 text-xs font-bold text-ink-primary hover:border-[#E85D75] transition-colors"
+              className="clinical-num inline-flex items-center gap-1.5 rounded-full border border-rose-coral/20 bg-surface px-3.5 py-1.5 text-xs font-bold text-ink-primary hover:border-rose-coral transition-colors"
             >
               {isBn ? '৯৯৯' : '999'}
             </a>
@@ -51,7 +51,7 @@ export default function Footer() {
       <div className="mx-auto flex max-w-6xl flex-col gap-4 px-4 py-6 sm:flex-row sm:items-center sm:justify-between sm:px-6">
         <div className="flex items-center gap-2 text-xs text-ink-muted">
           <span className="font-en font-bold text-ink-primary">
-            MaaPath <span className="text-[#E85D75]">AI</span>
+            MaaPath <span className="text-accent-text">AI</span>
           </span>
           <span>·</span>
           <span>
@@ -65,16 +65,16 @@ export default function Footer() {
           aria-label={isBn ? 'ফুটার লিংক' : 'Footer links'}
           className="flex flex-wrap items-center gap-x-5 gap-y-2 text-xs font-semibold text-ink-muted"
         >
-          <Link to="/guide" className="hover:text-[#E85D75]">
+          <Link to="/guide" className="hover:text-accent-text">
             {isBn ? 'গর্ভকালীন গাইড' : 'Maternal Guide'}
           </Link>
-          <Link to="/mother" className="hover:text-[#E85D75]">
+          <Link to="/mother" className="hover:text-accent-text">
             {isBn ? 'মায়ের অ্যাপ' : 'Mother App'}
           </Link>
-          <Link to="/chw" className="hover:text-[#E85D75]">
+          <Link to="/chw" className="hover:text-accent-text">
             {isBn ? 'স্বাস্থ্যকর্মী (CHW)' : 'CHW Portal'}
           </Link>
-          <Link to="/admin" className="hover:text-[#E85D75]">
+          <Link to="/admin" className="hover:text-accent-text">
             {isBn ? 'ডাক্তার ও অ্যাডমিন' : 'Doctor & Admin'}
           </Link>
         </nav>

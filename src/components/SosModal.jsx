@@ -69,7 +69,7 @@ export default function SosModal({ isOpen, onClose }) {
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-end justify-center bg-ink-primary/40 sm:items-center sm:p-4"
+      className="fixed inset-0 z-50 flex items-end justify-center bg-black/65 sm:items-center sm:p-4"
       role="dialog"
       aria-modal="true"
       aria-labelledby="sos-modal-title"
@@ -80,7 +80,7 @@ export default function SosModal({ isOpen, onClose }) {
         onClick={(e) => e.stopPropagation()}
       >
         {/* Header */}
-        <div className="flex items-start justify-between gap-3 border-b border-[#E85D75]/12 px-5 py-4">
+        <div className="flex items-start justify-between gap-3 border-b border-rose-coral/12 px-5 py-4">
           <div className="flex items-center gap-3">
             <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-crimson-alert/10 text-crimson-alert">
               <ShieldAlert className="h-6 w-6" />
@@ -101,7 +101,7 @@ export default function SosModal({ isOpen, onClose }) {
             type="button"
             onClick={onClose}
             aria-label={isBn ? 'বন্ধ করুন' : 'Close'}
-            className="flex h-9 w-9 items-center justify-center rounded-full border border-[#E85D75]/15 bg-[#FFF8F9] text-ink-muted hover:border-[#E85D75] hover:text-ink-primary"
+            className="flex h-9 w-9 items-center justify-center rounded-full border border-rose-coral/15 bg-canvas-sub text-ink-muted hover:border-rose-coral hover:text-ink-primary"
           >
             <X className="h-4 w-4" />
           </button>
@@ -203,7 +203,7 @@ export default function SosModal({ isOpen, onClose }) {
               {ambulances.map((amb) => (
                 <div
                   key={amb.id}
-                  className="rounded-2xl border border-[#E85D75]/12 bg-[#FFF8F9] p-3.5 text-xs"
+                  className="rounded-2xl border border-rose-coral/12 bg-canvas-sub p-3.5 text-xs"
                 >
                   <div className="flex items-start justify-between gap-2">
                     <div>
@@ -248,7 +248,7 @@ export default function SosModal({ isOpen, onClose }) {
           </section>
 
           {/* Nearest Hospital Box */}
-          <div className="rounded-2xl border border-[#E85D75]/12 bg-[#FFF8F9] p-3.5">
+          <div className="rounded-2xl border border-rose-coral/12 bg-canvas-sub p-3.5">
             <div className="flex items-start gap-3">
               <Building2 className="mt-0.5 h-5 w-5 shrink-0 text-teal-brand" />
               <div className="min-w-0 flex-1">
@@ -269,11 +269,11 @@ export default function SosModal({ isOpen, onClose }) {
         </div>
 
         {/* Footer CTA */}
-        <div className="border-t border-[#E85D75]/12 px-5 py-3.5">
+        <div className="border-t border-rose-coral/12 px-5 py-3.5">
           <Link
             to="/mother/chat"
             onClick={onClose}
-            className="touch-target flex w-full items-center justify-between rounded-full bg-[#FFEFF2] px-4 py-3 text-sm font-bold text-[#E85D75] hover:bg-[#E85D75] hover:text-white transition-colors"
+            className="touch-target flex w-full items-center justify-between rounded-full bg-blush-tint px-4 py-3 text-sm font-bold text-accent-text hover:bg-rose-coral hover:text-white transition-colors"
           >
             <span className="flex items-center gap-2">
               <AlertCircle className="h-4 w-4" />

@@ -85,7 +85,7 @@ export default function DangerSignCheckerModal({ isOpen, onClose, onTriggerEmerg
 
   return (
     <div
-      className="fixed inset-0 z-40 flex items-end justify-center bg-ink-primary/40 sm:items-center sm:p-4"
+      className="fixed inset-0 z-40 flex items-end justify-center bg-black/65 sm:items-center sm:p-4"
       role="dialog"
       aria-modal="true"
       aria-labelledby="danger-checker-title"
@@ -96,7 +96,7 @@ export default function DangerSignCheckerModal({ isOpen, onClose, onTriggerEmerg
         onClick={(e) => e.stopPropagation()}
       >
         {/* Header */}
-        <div className="flex items-start justify-between gap-3 border-b border-[#E85D75]/12 bg-[#FFF8F9] px-5 py-4 rounded-t-[30px]">
+        <div className="flex items-start justify-between gap-3 border-b border-rose-coral/12 bg-canvas-sub px-5 py-4 rounded-t-[30px]">
           <div>
             <p className="text-xs font-semibold uppercase tracking-wide text-crimson-alert">
               {isBn ? 'দ্রুত লক্ষণ যাচাই (৮টি বিপদচিহ্ন)' : 'Quick Check (8 Danger Signs)'}
@@ -115,7 +115,7 @@ export default function DangerSignCheckerModal({ isOpen, onClose, onTriggerEmerg
             type="button"
             onClick={onClose}
             aria-label={isBn ? 'বন্ধ করুন' : 'Close'}
-            className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-[#E85D75]/15 bg-white text-ink-muted hover:border-[#E85D75] hover:text-ink-primary"
+            className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-rose-coral/15 bg-surface text-ink-muted hover:border-rose-coral hover:text-ink-primary"
           >
             <X className="h-4 w-4" />
           </button>

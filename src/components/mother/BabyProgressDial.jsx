@@ -1,7 +1,7 @@
 import { useApp } from '../../context/AppContext';
 import { toBnDigits } from '../../utils/locale';
-import babyWombImg from '../../assets/illustrations/baby-womb.jpg';
-import newbornPeaceImg from '../../assets/illustrations/newborn-peace.jpg';
+import babyWombImg from '../../assets/illustrations/baby-womb.png';
+import newbornPeaceImg from '../../assets/illustrations/newborn-peace.png';
 import { getStageMeta } from './FetalStageIllustration';
 
 /**
@@ -31,17 +31,17 @@ export default function BabyProgressDial({
 
   const arcColor =
     condition === 'RED'
-      ? '#DC2626'
+      ? 'rgb(var(--mp-crimson))'
       : condition === 'YELLOW'
-        ? '#E07A5F'
-        : '#E85D75';
+        ? 'rgb(var(--mp-amber))'
+        : 'rgb(var(--mp-accent))';
 
   const haloBg =
     condition === 'RED'
-      ? 'rgba(220, 38, 38, 0.08)'
+      ? 'rgba(225, 29, 72, 0.14)'
       : condition === 'YELLOW'
-        ? 'rgba(224, 122, 95, 0.12)'
-        : 'rgba(232, 93, 117, 0.11)';
+        ? 'rgba(245, 158, 11, 0.14)'
+        : 'rgba(20, 184, 166, 0.14)';
 
   // 40 subtle week tick marks around the dial perimeter
   const ticks = Array.from({ length: 40 }, (_, i) => {
@@ -89,7 +89,7 @@ export default function BabyProgressDial({
               y1={y1}
               x2={x2}
               y2={y2}
-              stroke={t.isCompleted ? arcColor : '#E8D8DC'}
+              stroke={t.isCompleted ? arcColor : 'rgb(var(--mp-border))'}
               strokeOpacity={t.isCompleted ? 0.55 : 0.7}
               strokeWidth={t.isMajor ? 2 : 1.2}
               strokeLinecap="round"
@@ -102,7 +102,7 @@ export default function BabyProgressDial({
           cx="110"
           cy="110"
           r={radius}
-          stroke="#F6E4E8"
+          stroke="rgb(var(--mp-border))"
           strokeWidth="9"
         />
 
@@ -123,19 +123,19 @@ export default function BabyProgressDial({
 
       {/* Pure White Soft Inner Disc + Blended Artwork */}
       <div
-        className="relative flex items-center justify-center overflow-hidden rounded-full bg-white"
+        className="relative flex items-center justify-center overflow-hidden rounded-full bg-surface"
         style={{ width: Math.round(size * 0.74), height: Math.round(size * 0.74) }}
       >
         <img
           src={isNewborn ? newbornPeaceImg : babyWombImg}
           alt=""
           aria-hidden="true"
-          className="animate-fetal-float h-[88%] w-[88%] select-none object-contain mix-blend-multiply"
+          className="animate-fetal-float h-[88%] w-[88%] select-none object-contain"
         />
       </div>
 
       {/* Bottom Pill Readout Overlaid Cleanly on Dial Rim */}
-      <div className="absolute -bottom-1.5 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full border border-[#F2D9DF] bg-white px-3.5 py-1 shadow-hairline">
+      <div className="absolute -bottom-1.5 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full border border-[#243247] bg-surface px-3.5 py-1 shadow-hairline">
         <span className="clinical-num text-xs font-bold" style={{ color: arcColor }}>
           {isNewborn
             ? isBn

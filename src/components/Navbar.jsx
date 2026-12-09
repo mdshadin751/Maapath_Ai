@@ -1,11 +1,11 @@
 import { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Menu, PhoneCall, X } from 'lucide-react';
+import { Menu, Moon, PhoneCall, Sun, X } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import SosModal from './SosModal';
 
 export default function Navbar() {
-  const { language, toggleLanguage } = useApp();
+  const { language, toggleLanguage, theme, toggleTheme } = useApp();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [sosOpen, setSosOpen] = useState(false);
   const location = useLocation();
@@ -13,7 +13,7 @@ export default function Navbar() {
 
   return (
     <>
-      <header className="sticky top-0 z-40 border-b border-[#E85D75]/12 bg-[#FFF8F9]/90 backdrop-blur-md">
+      <header className="sticky top-0 z-40 border-b border-rose-coral/12 bg-alabaster/90 backdrop-blur-md">
         <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-3 sm:px-6">
           {/* Item 1: MaaPath AI wordmark + friendly heart/care emblem */}
           <Link
@@ -23,7 +23,7 @@ export default function Navbar() {
           >
             <span
               aria-hidden="true"
-              className="flex h-10 w-10 items-center justify-center rounded-2xl bg-[#E85D75] text-white transition-transform duration-300 group-hover:scale-105 group-hover:-rotate-3"
+              className="flex h-10 w-10 items-center justify-center rounded-2xl bg-rose-coral text-white transition-transform duration-300 group-hover:scale-105 group-hover:-rotate-3"
             >
               <svg
                 viewBox="0 0 24 24"
@@ -40,18 +40,18 @@ export default function Navbar() {
               </svg>
             </span>
             <span className="font-en text-lg font-bold tracking-tight text-ink-primary">
-              MaaPath <span className="text-[#E85D75]">AI</span>
+              MaaPath <span className="text-accent-text">AI</span>
             </span>
           </Link>
 
           {/* Items 2 & 3 (Desktop Center): Pill Navigation */}
           <nav
             aria-label={isBn ? 'প্রধান নেভিগেশন' : 'Primary navigation'}
-            className="hidden items-center gap-1.5 rounded-full border border-[#E85D75]/15 bg-white/90 p-1 md:flex"
+            className="hidden items-center gap-1.5 rounded-full border border-rose-coral/15 bg-surface/90 p-1 md:flex"
           >
             <Link
               to="/#how-it-works"
-              className="font-bn-body rounded-full px-4 py-1.5 text-sm font-medium text-ink-muted transition-all hover:text-[#E85D75]"
+              className="font-bn-body rounded-full px-4 py-1.5 text-sm font-medium text-ink-muted transition-all hover:text-accent-text"
             >
               {isBn ? 'কীভাবে কাজ করে' : 'How it works'}
             </Link>
@@ -59,8 +59,8 @@ export default function Navbar() {
               to="/guide"
               className={`font-bn-body rounded-full px-4 py-1.5 text-sm font-semibold transition-all ${
                 location.pathname === '/guide'
-                  ? 'bg-[#E85D75] text-white'
-                  : 'text-ink-muted hover:text-[#E85D75]'
+                  ? 'bg-rose-coral text-white'
+                  : 'text-ink-muted hover:text-accent-text'
               }`}
             >
               {isBn ? 'গর্ভকালীন গাইড' : 'Maternal Guide'}
@@ -71,13 +71,43 @@ export default function Navbar() {
           <div className="flex items-center gap-2 sm:gap-2.5">
             <button
               type="button"
+              onClick={toggleTheme}
+              aria-label={
+                theme === 'dark'
+                  ? isBn
+                    ? 'হোয়াইট মোডে দেখুন'
+                    : 'Switch to light mode'
+                  : isBn
+                    ? 'ডার্ক মোডে দেখুন'
+                    : 'Switch to dark mode'
+              }
+              title={
+                theme === 'dark'
+                  ? isBn
+                    ? 'হোয়াইট মোড'
+                    : 'Light mode'
+                  : isBn
+                    ? 'ডার্ক মোড'
+                    : 'Dark mode'
+              }
+              className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-border-warm bg-surface text-terracotta transition-all hover:border-rose-coral active:scale-[0.97]"
+            >
+              {theme === 'dark' ? (
+                <Sun className="h-4 w-4" />
+              ) : (
+                <Moon className="h-4 w-4 text-ink-primary" />
+              )}
+            </button>
+
+            <button
+              type="button"
               onClick={toggleLanguage}
               aria-label={isBn ? 'Switch to English' : 'বাংলায় পরিবর্তন করুন'}
-              className="hidden h-10 items-center rounded-full border border-[#E85D75]/15 bg-white px-3.5 text-xs font-semibold text-ink-primary transition-all hover:border-[#E85D75] active:scale-[0.97] sm:inline-flex"
+              className="hidden h-10 items-center rounded-full border border-rose-coral/15 bg-surface px-3.5 text-xs font-semibold text-ink-primary transition-all hover:border-rose-coral active:scale-[0.97] sm:inline-flex"
             >
-              <span className={isBn ? 'text-[#E85D75]' : 'text-ink-muted'}>বাংলা</span>
+              <span className={isBn ? 'text-accent-text' : 'text-ink-muted'}>বাংলা</span>
               <span className="mx-1.5 text-border-warm">/</span>
-              <span className={!isBn ? 'font-en text-[#E85D75]' : 'font-en text-ink-muted'}>EN</span>
+              <span className={!isBn ? 'font-en text-accent-text' : 'font-en text-ink-muted'}>EN</span>
             </button>
 
             <button
@@ -97,7 +127,7 @@ export default function Navbar() {
               onClick={() => setMobileMenuOpen((prev) => !prev)}
               aria-label={isBn ? 'মেনু খুলুন' : 'Toggle menu'}
               aria-expanded={mobileMenuOpen}
-              className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-[#E85D75]/15 bg-white text-ink-primary transition-colors hover:border-[#E85D75] md:hidden"
+              className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-rose-coral/15 bg-surface text-ink-primary transition-colors hover:border-rose-coral md:hidden"
             >
               {mobileMenuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
             </button>
@@ -106,20 +136,20 @@ export default function Navbar() {
 
         {/* Mobile slide-down menu */}
         {mobileMenuOpen && (
-          <div className="animate-fade-slide border-t border-[#E85D75]/10 bg-white px-4 py-3 md:hidden">
+          <div className="animate-fade-slide border-t border-rose-coral/10 bg-surface px-4 py-3 md:hidden">
             <div className="flex flex-col gap-1.5">
               <Link
                 to="/#how-it-works"
                 onClick={() => setMobileMenuOpen(false)}
-                className="touch-target flex items-center rounded-2xl px-3.5 text-sm font-medium text-ink-primary hover:bg-[#FFF8F9]"
+                className="touch-target flex items-center rounded-2xl px-3.5 text-sm font-medium text-ink-primary hover:bg-canvas-sub"
               >
                 {isBn ? 'কীভাবে কাজ করে' : 'How it works'}
               </Link>
               <Link
                 to="/guide"
                 onClick={() => setMobileMenuOpen(false)}
-                className={`touch-target flex items-center rounded-2xl px-3.5 text-sm font-medium hover:bg-[#FFF8F9] ${
-                  location.pathname === '/guide' ? 'bg-[#FFEFF2] text-[#E85D75] font-semibold' : 'text-ink-primary'
+                className={`touch-target flex items-center rounded-2xl px-3.5 text-sm font-medium hover:bg-canvas-sub ${
+                  location.pathname === '/guide' ? 'bg-blush-tint text-accent-text font-semibold' : 'text-ink-primary'
                 }`}
               >
                 {isBn ? 'গর্ভকালীন গাইড' : 'Maternal Guide'}
@@ -130,11 +160,30 @@ export default function Navbar() {
                   toggleLanguage();
                   setMobileMenuOpen(false);
                 }}
-                className="touch-target mt-1 flex items-center justify-between rounded-2xl border border-[#E85D75]/15 bg-[#FFF8F9] px-3.5 text-sm font-medium text-ink-primary"
+                className="touch-target mt-1 flex items-center justify-between rounded-2xl border border-rose-coral/15 bg-canvas-sub px-3.5 text-sm font-medium text-ink-primary"
               >
                 <span>{isBn ? 'ভাষা পরিবর্তন করুন' : 'Change Language'}</span>
-                <span className="font-semibold text-[#E85D75]">
+                <span className="font-semibold text-accent-text">
                   {isBn ? 'বাংলা / EN' : 'EN / বাংলা'}
+                </span>
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  toggleTheme();
+                  setMobileMenuOpen(false);
+                }}
+                className="touch-target flex items-center justify-between rounded-2xl border border-border-warm bg-canvas-sub px-3.5 text-sm font-medium text-ink-primary"
+              >
+                <span>{isBn ? 'থিম পরিবর্তন করুন' : 'Switch Theme'}</span>
+                <span className="font-semibold text-accent-text">
+                  {theme === 'dark'
+                    ? isBn
+                      ? 'হোয়াইট মোড'
+                      : 'Light Mode'
+                    : isBn
+                      ? 'ডার্ক মোড'
+                      : 'Dark Mode'}
                 </span>
               </button>
             </div>

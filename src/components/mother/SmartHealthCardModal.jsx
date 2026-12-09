@@ -64,7 +64,7 @@ export default function SmartHealthCardModal({ isOpen, onClose }) {
 
   return (
     <div
-      className="fixed inset-0 z-40 flex items-end justify-center bg-ink-primary/40 sm:items-center sm:p-4"
+      className="fixed inset-0 z-40 flex items-end justify-center bg-black/65 sm:items-center sm:p-4"
       role="dialog"
       aria-modal="true"
       aria-labelledby="smart-card-title"
@@ -75,13 +75,13 @@ export default function SmartHealthCardModal({ isOpen, onClose }) {
         onClick={(e) => e.stopPropagation()}
       >
         {/* Header */}
-        <div className="flex items-start justify-between gap-3 border-b border-[#E85D75]/12 bg-[#FFF8F9] px-5 py-4 rounded-t-[30px]">
+        <div className="flex items-start justify-between gap-3 border-b border-rose-coral/12 bg-canvas-sub px-5 py-4 rounded-t-[30px]">
           <div className="flex items-center gap-3">
-            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#FFEFF2] text-[#E85D75]">
+            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-blush-tint text-accent-text">
               <QrCode className="h-5 w-5" />
             </span>
             <div>
-              <p className="text-xs font-bold text-[#E85D75]">
+              <p className="text-xs font-bold text-accent-text">
                 {isBn ? 'ডিজিটাল স্বাস্থ্য কার্ড ও প্রসব প্রস্তুতি ভল্ট' : 'Smart Health Card & Birth Readiness'}
               </p>
               <h2
@@ -97,7 +97,7 @@ export default function SmartHealthCardModal({ isOpen, onClose }) {
             type="button"
             onClick={onClose}
             aria-label={isBn ? 'বন্ধ করুন' : 'Close'}
-            className="flex h-9 w-9 items-center justify-center rounded-full border border-[#E85D75]/15 bg-white text-ink-muted hover:text-ink-primary"
+            className="flex h-9 w-9 items-center justify-center rounded-full border border-rose-coral/15 bg-surface text-ink-muted hover:text-ink-primary"
           >
             <X className="h-4 w-4" />
           </button>

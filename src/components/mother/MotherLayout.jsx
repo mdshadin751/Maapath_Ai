@@ -1,11 +1,11 @@
 import { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { ArrowLeft, BookOpen, FileText, Home, Mic, PhoneCall } from 'lucide-react';
+import { ArrowLeft, BookOpen, FileText, Home, Mic, Moon, PhoneCall, Sun } from 'lucide-react';
 import { useApp } from '../../context/AppContext';
 import SosModal from '../SosModal';
 
 export default function MotherLayout({ children }) {
-  const { language, toggleLanguage } = useApp();
+  const { language, toggleLanguage, theme, toggleTheme } = useApp();
   const [sosOpen, setSosOpen] = useState(false);
   const location = useLocation();
   const isBn = language === 'bn';
@@ -17,20 +17,20 @@ export default function MotherLayout({ children }) {
   return (
     <div className="mother-canvas min-h-screen text-ink-primary flex flex-col">
       {/* Warm Blush Frosted Header */}
-      <header className="sticky top-0 z-40 border-b border-[#E85D75]/12 bg-[#FFF8F9]/88 backdrop-blur-md">
+      <header className="sticky top-0 z-40 border-b border-rose-coral/12 bg-alabaster/90 backdrop-blur-md">
         <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-3 sm:px-6">
           <div className="flex items-center gap-2.5">
             <Link
               to="/"
               aria-label={isBn ? 'মূল পাতায় ফিরে যান' : 'Back to landing'}
-              className="flex h-9 w-9 items-center justify-center rounded-full border border-[#E85D75]/15 bg-white text-ink-primary transition-all hover:border-[#E85D75] hover:text-[#E85D75] active:scale-[0.96]"
+              className="flex h-9 w-9 items-center justify-center rounded-full border border-rose-coral/15 bg-surface text-ink-primary transition-all hover:border-rose-coral hover:text-accent-text active:scale-[0.96]"
             >
               <ArrowLeft className="h-4 w-4" />
             </Link>
             <Link to="/mother" className="group flex items-center gap-2">
               <span
                 aria-hidden="true"
-                className="flex h-9 w-9 items-center justify-center rounded-2xl bg-[#E85D75] text-white transition-transform duration-300 group-hover:scale-105 group-hover:-rotate-3"
+                className="flex h-9 w-9 items-center justify-center rounded-2xl bg-rose-coral text-white transition-transform duration-300 group-hover:scale-105 group-hover:-rotate-3"
               >
                 <svg
                   viewBox="0 0 24 24"
@@ -45,7 +45,7 @@ export default function MotherLayout({ children }) {
                 </svg>
               </span>
               <span className="font-en text-base font-bold tracking-tight text-ink-primary sm:text-lg">
-                MaaPath <span className="text-[#E85D75]">AI</span>
+                MaaPath <span className="text-accent-text">AI</span>
               </span>
             </Link>
           </div>
@@ -53,13 +53,13 @@ export default function MotherLayout({ children }) {
           {/* Desktop Center Pill Navigation */}
           <nav
             aria-label={isBn ? 'মায়ের ডেস্কটপ নেভিগেশন' : 'Desktop mother navigation'}
-            className="hidden items-center gap-1.5 rounded-full border border-[#E85D75]/15 bg-white/90 p-1 md:flex"
+            className="hidden items-center gap-1.5 rounded-full border border-rose-coral/15 bg-surface/90 p-1 md:flex"
           >
             <Link
               to="/mother"
               className={`inline-flex items-center gap-1.5 rounded-full px-3.5 py-1.5 text-sm font-semibold transition-all ${
                 isHome
-                  ? 'bg-[#E85D75] text-white'
+                  ? 'bg-rose-coral text-white'
                   : 'text-ink-muted hover:text-ink-primary'
               }`}
             >
@@ -71,7 +71,7 @@ export default function MotherLayout({ children }) {
               to="/mother/chat"
               className={`inline-flex items-center gap-1.5 rounded-full px-3.5 py-1.5 text-sm font-semibold transition-all ${
                 isChat
-                  ? 'bg-[#E85D75] text-white'
+                  ? 'bg-rose-coral text-white'
                   : 'text-ink-muted hover:text-ink-primary'
               }`}
             >
@@ -83,7 +83,7 @@ export default function MotherLayout({ children }) {
               to="/mother/records"
               className={`inline-flex items-center gap-1.5 rounded-full px-3.5 py-1.5 text-sm font-semibold transition-all ${
                 isRecords
-                  ? 'bg-[#E85D75] text-white'
+                  ? 'bg-rose-coral text-white'
                   : 'text-ink-muted hover:text-ink-primary'
               }`}
             >
@@ -93,24 +93,45 @@ export default function MotherLayout({ children }) {
 
             <Link
               to="/guide"
-              className="inline-flex items-center gap-1.5 rounded-full px-3.5 py-1.5 text-sm font-semibold text-ink-muted transition-all hover:text-[#E85D75]"
+              className="inline-flex items-center gap-1.5 rounded-full px-3.5 py-1.5 text-sm font-semibold text-ink-muted transition-all hover:text-accent-text"
             >
               <BookOpen className="h-4 w-4" />
               <span>{isBn ? 'গাইড' : 'Guide'}</span>
             </Link>
           </nav>
 
-          {/* Right Controls: Language Pill Toggle + Desktop SOS */}
+          {/* Right Controls: Theme Toggle + Language Pill Toggle + Desktop SOS */}
           <div className="flex items-center gap-2">
+            <button
+              type="button"
+              onClick={toggleTheme}
+              aria-label={
+                theme === 'dark'
+                  ? isBn
+                    ? 'হোয়াইট মোডে দেখুন'
+                    : 'Switch to light mode'
+                  : isBn
+                    ? 'ডার্ক মোডে দেখুন'
+                    : 'Switch to dark mode'
+              }
+              className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-border-warm bg-surface text-terracotta transition-all hover:border-rose-coral active:scale-[0.97]"
+            >
+              {theme === 'dark' ? (
+                <Sun className="h-4 w-4" />
+              ) : (
+                <Moon className="h-4 w-4 text-ink-primary" />
+              )}
+            </button>
+
             <button
               type="button"
               onClick={toggleLanguage}
               aria-label={isBn ? 'Switch to English' : 'বাংলায় দেখুন'}
-              className="inline-flex h-9 items-center rounded-full border border-[#E85D75]/15 bg-white px-3 text-xs font-semibold text-ink-primary transition-all hover:border-[#E85D75] active:scale-[0.97]"
+              className="inline-flex h-9 items-center rounded-full border border-rose-coral/15 bg-surface px-3 text-xs font-semibold text-ink-primary transition-all hover:border-rose-coral active:scale-[0.97]"
             >
-              <span className={isBn ? 'text-[#E85D75]' : 'text-ink-muted'}>বাংলা</span>
+              <span className={isBn ? 'text-accent-text' : 'text-ink-muted'}>বাংলা</span>
               <span className="mx-1.5 text-border-warm">/</span>
-              <span className={!isBn ? 'font-en text-[#E85D75]' : 'font-en text-ink-muted'}>
+              <span className={!isBn ? 'font-en text-accent-text' : 'font-en text-ink-muted'}>
                 EN
               </span>
             </button>
@@ -138,12 +159,12 @@ export default function MotherLayout({ children }) {
         aria-label={isBn ? 'মায়ের মোবাইল নেভিগেশন' : 'Mobile mother navigation'}
         className="fixed bottom-3 left-3 right-3 z-30 md:hidden"
       >
-        <div className="grid min-h-[64px] grid-cols-4 items-center gap-1 rounded-[24px] border border-[#E85D75]/15 bg-white/95 p-1.5 backdrop-blur-md shadow-[0_10px_28px_-8px_rgba(232,93,117,0.18)]">
+        <div className="grid min-h-[64px] grid-cols-4 items-center gap-1 rounded-[24px] border border-rose-coral/15 bg-surface/95 p-1.5 backdrop-blur-md shadow-[0_10px_28px_-8px_rgba(20,184,166,0.22)]">
           <Link
             to="/mother"
             className={`flex flex-col items-center justify-center gap-0.5 rounded-2xl py-2 text-[11px] font-semibold transition-all active:scale-[0.96] ${
               isHome
-                ? 'bg-[#FFEFF2] text-[#E85D75]'
+                ? 'bg-blush-tint text-accent-text'
                 : 'text-ink-muted hover:text-ink-primary'
             }`}
           >
@@ -155,7 +176,7 @@ export default function MotherLayout({ children }) {
             to="/mother/chat"
             className={`flex flex-col items-center justify-center gap-0.5 rounded-2xl py-2 text-[11px] font-semibold transition-all active:scale-[0.96] ${
               isChat
-                ? 'bg-[#FFEFF2] text-[#E85D75]'
+                ? 'bg-blush-tint text-accent-text'
                 : 'text-ink-muted hover:text-ink-primary'
             }`}
           >
@@ -167,7 +188,7 @@ export default function MotherLayout({ children }) {
             to="/mother/records"
             className={`flex flex-col items-center justify-center gap-0.5 rounded-2xl py-2 text-[11px] font-semibold transition-all active:scale-[0.96] ${
               isRecords
-                ? 'bg-[#FFEFF2] text-[#E85D75]'
+                ? 'bg-blush-tint text-accent-text'
                 : 'text-ink-muted hover:text-ink-primary'
             }`}
           >

@@ -11,10 +11,12 @@ import {
   Clock,
   Loader2,
   MapPin,
+  Moon,
   Phone,
   QrCode,
   RefreshCw,
   Search,
+  Sun,
   UserPlus,
   Wifi,
   WifiOff,
@@ -31,6 +33,8 @@ export default function ChwPortal() {
   const {
     language,
     toggleLanguage,
+    theme,
+    toggleTheme,
     isOfflineMode,
     setIsOfflineMode,
     offlineQueue,
@@ -210,19 +214,19 @@ export default function ChwPortal() {
   return (
     <div className="mother-canvas min-h-screen text-ink-primary">
       {/* Top CHW Navigation Bar */}
-      <header className="sticky top-0 z-30 border-b border-[#E85D75]/12 bg-[#FFF8F9]/90 backdrop-blur-md">
+      <header className="sticky top-0 z-30 border-b border-rose-coral/12 bg-alabaster/90 backdrop-blur-md">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-4 py-3 sm:px-6">
           <div className="flex items-center gap-3">
             <Link
               to="/"
               aria-label={isBn ? 'হোমে ফিরে যান' : 'Back to landing'}
-              className="flex h-9 w-9 items-center justify-center rounded-full border border-[#E85D75]/15 bg-white text-ink-primary hover:border-[#E85D75] hover:text-[#E85D75]"
+              className="flex h-9 w-9 items-center justify-center rounded-full border border-rose-coral/15 bg-surface text-ink-primary hover:border-rose-coral hover:text-accent-text"
             >
               <ArrowLeft className="h-4 w-4" />
             </Link>
             <div>
               <p className="font-bn-heading text-sm font-bold text-ink-primary sm:text-base">
-                <span className="font-en text-[#E85D75]">MaaPath</span> ·{' '}
+                <span className="font-en text-accent-text">MaaPath</span> ·{' '}
                 {isBn ? 'স্বাস্থ্যকর্মী পোর্টাল' : 'CHW Field Portal'}
               </p>
               <p className="text-xs text-ink-muted">
@@ -245,8 +249,8 @@ export default function ChwPortal() {
               aria-pressed={isOfflineMode}
               className={`inline-flex h-10 items-center gap-1.5 rounded-full border px-3.5 text-xs font-bold transition-colors ${
                 isOfflineMode
-                  ? 'border-terracotta bg-[#FFF3EC] text-ink-primary'
-                  : 'border-teal-brand/25 bg-[#EDF7F4] text-teal-brand'
+                  ? 'border-terracotta bg-peach-soft text-ink-primary'
+                  : 'border-teal-brand/25 bg-sage text-teal-brand'
               }`}
             >
               {isOfflineMode ? (
@@ -264,12 +268,33 @@ export default function ChwPortal() {
 
             <button
               type="button"
-              onClick={toggleLanguage}
-              className="inline-flex h-10 items-center rounded-full border border-[#E85D75]/15 bg-white px-3.5 text-xs font-semibold text-ink-primary hover:border-[#E85D75]"
+              onClick={toggleTheme}
+              aria-label={
+                theme === 'dark'
+                  ? isBn
+                    ? 'হোয়াইট মোডে দেখুন'
+                    : 'Switch to light mode'
+                  : isBn
+                    ? 'ডার্ক মোডে দেখুন'
+                    : 'Switch to dark mode'
+              }
+              className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-border-warm bg-surface text-terracotta transition-all hover:border-rose-coral"
             >
-              <span className={isBn ? 'text-[#E85D75]' : 'text-ink-muted'}>বাংলা</span>
+              {theme === 'dark' ? (
+                <Sun className="h-4 w-4" />
+              ) : (
+                <Moon className="h-4 w-4 text-ink-primary" />
+              )}
+            </button>
+
+            <button
+              type="button"
+              onClick={toggleLanguage}
+              className="inline-flex h-10 items-center rounded-full border border-rose-coral/15 bg-surface px-3.5 text-xs font-semibold text-ink-primary hover:border-rose-coral"
+            >
+              <span className={isBn ? 'text-accent-text' : 'text-ink-muted'}>বাংলা</span>
               <span className="mx-1.5 text-border-warm">/</span>
-              <span className={!isBn ? 'font-en text-[#E85D75]' : 'font-en text-ink-muted'}>
+              <span className={!isBn ? 'font-en text-accent-text' : 'font-en text-ink-muted'}>
                 EN
               </span>
             </button>
@@ -381,7 +406,7 @@ export default function ChwPortal() {
           <button
             type="button"
             onClick={() => setRegisterOpen(true)}
-            className="touch-target flex min-h-[76px] items-center justify-center gap-2 rounded-[24px] bg-[#E85D75] px-4 py-3 text-center text-sm font-bold text-white shadow-[0_10px_24px_-8px_rgba(232,93,117,0.4)] transition-all hover:bg-[#D64560] sm:col-span-2 lg:col-span-1"
+            className="touch-target flex min-h-[76px] items-center justify-center gap-2 rounded-[24px] bg-teal-brand px-4 py-3 text-center text-sm font-bold text-white shadow-[0_10px_24px_-8px_rgba(232,93,117,0.4)] transition-all hover:bg-rose-coral sm:col-span-2 lg:col-span-1"
           >
             <UserPlus className="h-5 w-5 shrink-0" />
             <span>
@@ -406,8 +431,8 @@ export default function ChwPortal() {
                       active
                         ? isRedTab
                           ? 'border-crimson-alert bg-crimson-alert text-white'
-                          : 'border-[#E85D75] bg-[#E85D75] text-white'
-                        : 'border-[#E85D75]/15 bg-[#FFF8F9] text-ink-primary hover:border-[#E85D75]'
+                          : 'border-rose-coral bg-teal-brand text-white'
+                        : 'border-rose-coral/15 bg-canvas-sub text-ink-primary hover:border-rose-coral'
                     }`}
                   >
                     {isBn ? tab.labelBn : tab.labelEn}
@@ -425,7 +450,7 @@ export default function ChwPortal() {
                 placeholder={
                   isBn ? 'নাম বা ID (MP-BD-...) দিয়ে খুঁজুন' : 'Search by name or ID...'
                 }
-                className="h-10 w-full rounded-full border border-[#E85D75]/15 bg-[#FFF8F9] pl-10 pr-4 text-xs text-ink-primary placeholder:text-ink-muted focus:border-[#E85D75] focus:bg-white focus:outline-none"
+                className="h-10 w-full rounded-full border border-rose-coral/15 bg-canvas-sub pl-10 pr-4 text-xs text-ink-primary placeholder:text-ink-muted focus:border-rose-coral focus:bg-surface focus:outline-none"
               />
             </div>
           </div>
@@ -434,7 +459,7 @@ export default function ChwPortal() {
         {/* Patient Roster Cards */}
         {loading ? (
           <div className="bento-card flex items-center justify-center gap-2 rounded-[26px] p-8 text-sm text-ink-muted">
-            <Loader2 className="h-5 w-5 animate-spin text-[#E85D75]" />
+            <Loader2 className="h-5 w-5 animate-spin text-accent-text" />
             <span>{isBn ? 'মায়েদের তালিকা লোড হচ্ছে...' : 'Loading mother roster...'}</span>
           </div>
         ) : filteredPatients.length === 0 ? (
@@ -574,15 +599,15 @@ export default function ChwPortal() {
                   </div>
 
                   {/* Quick Actions */}
-                  <div className="mt-4 space-y-2 border-t border-[#E85D75]/12 pt-3">
+                  <div className="mt-4 space-y-2 border-t border-rose-coral/12 pt-3">
                     <button
                       type="button"
                       onClick={() => handleToggleVisitBrief(patient)}
                       aria-expanded={Boolean(briefState?.open)}
                       className={`touch-target flex min-h-[42px] w-full items-center justify-between rounded-full border px-4 py-2 text-xs font-bold transition-all active:scale-[0.99] ${
                         briefState?.open
-                          ? 'border-teal-brand bg-[#EDF7F4] text-teal-brand'
-                          : 'border-teal-brand/20 bg-[#EDF7F4]/60 text-teal-brand hover:border-teal-brand'
+                          ? 'border-teal-brand bg-sage text-teal-brand'
+                          : 'border-teal-brand/20 bg-sage/60 text-teal-brand hover:border-teal-brand'
                       }`}
                     >
                       <span className="inline-flex items-center gap-1.5">
@@ -600,7 +625,7 @@ export default function ChwPortal() {
                       <button
                         type="button"
                         onClick={() => setVitalsPatient(patient)}
-                        className="touch-target flex min-h-[44px] items-center justify-center gap-1.5 rounded-full border border-[#E85D75]/15 bg-[#FFF8F9] px-3 py-2 text-xs font-bold text-ink-primary transition-colors hover:border-[#E85D75] hover:text-[#E85D75]"
+                        className="touch-target flex min-h-[44px] items-center justify-center gap-1.5 rounded-full border border-rose-coral/15 bg-canvas-sub px-3 py-2 text-xs font-bold text-ink-primary transition-colors hover:border-rose-coral hover:text-accent-text"
                       >
                         <Activity className="h-3.5 w-3.5" />
                         <span>{isBn ? 'ভাইটালস আপডেট' : 'Update Vitals'}</span>
@@ -612,7 +637,7 @@ export default function ChwPortal() {
                         className={`touch-target flex min-h-[44px] items-center justify-center gap-1.5 rounded-full px-3 py-2 text-xs font-bold text-white transition-colors ${
                           isRed
                             ? 'bg-crimson-alert hover:bg-crimson-alert/90'
-                            : 'bg-[#E85D75] hover:bg-[#D64560]'
+                            : 'bg-teal-brand hover:bg-rose-coral'
                         }`}
                       >
                         <QrCode className="h-3.5 w-3.5" />

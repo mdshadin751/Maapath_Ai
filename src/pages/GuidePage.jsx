@@ -464,7 +464,7 @@ export default function GuidePage() {
         <section className="mx-auto max-w-5xl px-4 pb-6 pt-8 sm:px-6 sm:pt-12">
           <div className="grid items-center gap-8 md:grid-cols-12">
             <div className="animate-fade-slide md:col-span-7">
-              <p className="inline-flex items-center gap-2 rounded-full border border-[#E85D75]/20 bg-white px-3.5 py-1 text-xs font-bold tracking-wide text-[#E85D75] shadow-hairline">
+              <p className="inline-flex items-center gap-2 rounded-full border border-rose-coral/20 bg-surface px-3.5 py-1 text-xs font-bold tracking-wide text-accent-text shadow-hairline">
                 <ShieldCheck className="h-3.5 w-3.5 shrink-0" />
                 <span>{isBn ? 'ডাক্তার-ভেরিফায়েড গাইড' : 'Doctor-Verified Guide'}</span>
               </p>
@@ -487,8 +487,8 @@ export default function GuidePage() {
                   onClick={() => handleSpeakText(getTabAudioSummary())}
                   className={`touch-target inline-flex min-h-[46px] items-center gap-2 rounded-full px-5 py-2.5 text-sm font-bold transition-all active:scale-[0.97] ${
                     speakingGuide
-                      ? 'bg-teal-brand text-white'
-                      : 'bg-[#E85D75] text-white hover:bg-[#D64560]'
+                      ? 'bg-rose-coral text-white'
+                      : 'bg-rose-coral text-white hover:bg-rose-coral'
                   }`}
                 >
                   {speakingGuide ? (
@@ -509,7 +509,7 @@ export default function GuidePage() {
 
                 <Link
                   to="/mother/chat"
-                  className="inline-flex items-center gap-1.5 rounded-full bg-white px-4 py-2.5 text-sm font-bold text-[#E85D75] shadow-hairline transition-colors hover:bg-[#FFEFF2]"
+                  className="inline-flex items-center gap-1.5 rounded-full bg-surface px-4 py-2.5 text-sm font-bold text-accent-text shadow-hairline transition-colors hover:bg-blush-tint"
                 >
                   <span>{isBn ? 'স্বাস্থ্য সঙ্গীকে প্রশ্ন করুন' : 'Ask Companion'}</span>
                   <ArrowRight className="h-4 w-4" />
@@ -524,7 +524,7 @@ export default function GuidePage() {
         </section>
 
         {/* Clean Underline Tab Navigation */}
-        <div className="sticky top-[65px] z-30 border-b border-[#E85D75]/12 bg-[#FFF8F9]/92 backdrop-blur-md">
+        <div className="sticky top-[65px] z-30 border-b border-rose-coral/12 bg-canvas-sub/92 backdrop-blur-md">
           <div className="mx-auto max-w-5xl px-4 sm:px-6">
             <div
               role="tablist"
@@ -545,7 +545,7 @@ export default function GuidePage() {
                       isActive
                         ? isDangerTab
                           ? 'border-crimson-alert text-crimson-alert'
-                          : 'border-[#E85D75] text-[#E85D75]'
+                          : 'border-rose-coral text-accent-text'
                         : isDangerTab
                           ? 'border-transparent text-crimson-alert/75 hover:text-crimson-alert'
                           : 'border-transparent text-ink-muted hover:text-ink-primary'
@@ -576,8 +576,8 @@ export default function GuidePage() {
                         onClick={() => setSelectedMonth(m.month)}
                         className={`shrink-0 rounded-full px-4 py-2 text-xs font-bold transition-all active:scale-[0.96] ${
                           active
-                            ? 'bg-[#E85D75] text-white'
-                            : 'bg-white text-ink-muted hover:text-[#E85D75]'
+                            ? 'bg-rose-coral text-white'
+                            : 'bg-surface text-ink-muted hover:text-accent-text'
                         }`}
                       >
                         {isBn ? m.pillBn : m.pillEn}
@@ -592,7 +592,7 @@ export default function GuidePage() {
                     disabled={selectedMonth <= 1}
                     onClick={() => setSelectedMonth((m) => Math.max(1, m - 1))}
                     aria-label={isBn ? 'আগের মাস' : 'Previous month'}
-                    className="flex h-9 w-9 items-center justify-center rounded-full bg-white text-ink-primary transition-colors hover:text-[#E85D75] disabled:opacity-35"
+                    className="flex h-9 w-9 items-center justify-center rounded-full bg-surface text-ink-primary transition-colors hover:text-accent-text disabled:opacity-35"
                   >
                     <ChevronLeft className="h-4 w-4" />
                   </button>
@@ -601,7 +601,7 @@ export default function GuidePage() {
                     disabled={selectedMonth >= 9}
                     onClick={() => setSelectedMonth((m) => Math.min(9, m + 1))}
                     aria-label={isBn ? 'পরের মাস' : 'Next month'}
-                    className="flex h-9 w-9 items-center justify-center rounded-full bg-white text-ink-primary transition-colors hover:text-[#E85D75] disabled:opacity-35"
+                    className="flex h-9 w-9 items-center justify-center rounded-full bg-surface text-ink-primary transition-colors hover:text-accent-text disabled:opacity-35"
                   >
                     <ChevronRight className="h-4 w-4" />
                   </button>
@@ -620,14 +620,14 @@ export default function GuidePage() {
                       condition="GREEN"
                       size={188}
                     />
-                    <p className="clinical-num mt-4 text-xs font-bold text-[#E85D75]">
+                    <p className="clinical-num mt-4 text-xs font-bold text-accent-text">
                       {isBn ? currentStage.statsBn : currentStage.statsEn}
                     </p>
                   </div>
 
                   <div className="md:col-span-7">
                     <div className="flex flex-wrap items-center justify-between gap-2">
-                      <span className="rounded-full bg-white px-3 py-1 text-xs font-bold text-[#E85D75]">
+                      <span className="rounded-full bg-surface px-3 py-1 text-xs font-bold text-accent-text">
                         {isBn ? currentStage.pillBn : currentStage.pillEn}
                       </span>
                       <button
@@ -639,7 +639,7 @@ export default function GuidePage() {
                             }`
                           )
                         }
-                        className="inline-flex items-center gap-1.5 text-xs font-bold text-[#E85D75] hover:underline"
+                        className="inline-flex items-center gap-1.5 text-xs font-bold text-accent-text hover:underline"
                       >
                         <Volume2 className="h-3.5 w-3.5" />
                         <span>{isBn ? 'গল্পটি শুনুন' : 'Listen'}</span>
@@ -655,14 +655,14 @@ export default function GuidePage() {
                     </p>
 
                     {/* Clean Hairline Care Rows */}
-                    <div className="mt-6 divide-y divide-[#F2DCE0]">
+                    <div className="mt-6 divide-y divide-border-warm">
                       {(isBn ? currentStage.caresBn : currentStage.caresEn).map((care, idx) => (
                         <div
                           key={idx}
                           style={{ animationDelay: `${idx * 65}ms` }}
                           className="animate-fade-slide flex items-start gap-3 py-3"
                         >
-                          <span className="clinical-num mt-0.5 text-xs font-bold text-[#E85D75]">
+                          <span className="clinical-num mt-0.5 text-xs font-bold text-accent-text">
                             {formatNum(`0${idx + 1}`, isBn)}
                           </span>
                           <p className="font-bn-body text-sm text-ink-primary">{care}</p>
@@ -716,7 +716,7 @@ export default function GuidePage() {
                     onClick={() => setNutritionFilter(f.id)}
                     className={`rounded-full px-4 py-1.5 text-xs font-bold transition-colors ${
                       nutritionFilter === f.id
-                        ? 'bg-teal-brand text-white'
+                        ? 'bg-rose-coral text-white'
                         : 'bg-surface text-ink-muted hover:text-ink-primary'
                     }`}
                   >
@@ -773,7 +773,7 @@ export default function GuidePage() {
           {/* TAB 3: Standardized 8 Danger Signs */}
           {activeTab === 'danger' && (
             <div key="tab-danger" className="animate-fade-slide space-y-8">
-              <div className="rounded-[28px] bg-[#FEF4F4] p-6 sm:p-8">
+              <div className="rounded-[28px] bg-crimson-tint p-6 sm:p-8">
                 <div className="flex items-start gap-3.5">
                   <HeartPulse className="mt-1 h-6 w-6 shrink-0 text-crimson-alert animate-heartbeat" />
                   <div>
@@ -845,7 +845,7 @@ export default function GuidePage() {
               <div className="rounded-[32px] bento-blush p-6 sm:p-8">
                 <div className="flex flex-col items-center justify-between gap-6 sm:flex-row">
                   <div className="max-w-lg">
-                    <span className="clinical-num text-xs font-bold text-[#E85D75]">
+                    <span className="clinical-num text-xs font-bold text-accent-text">
                       {formatNum(checkedBagIds.length, isBn)} /{' '}
                       {formatNum(HOSPITAL_BAG_ITEMS.length, isBn)} ({formatNum(bagProgressPct, isBn)}%)
                     </span>
@@ -863,9 +863,9 @@ export default function GuidePage() {
                         ? 'আগে থেকেই ব্যাগ গোছানো থাকলে প্রসবের দিন তাড়াহুড়ো হয় না।'
                         : 'Preparing early keeps delivery day calm and stress-free.'}
                     </p>
-                    <div className="mt-4 h-2 w-full max-w-sm overflow-hidden rounded-full bg-white">
+                    <div className="mt-4 h-2 w-full max-w-sm overflow-hidden rounded-full bg-surface">
                       <div
-                        className="h-full rounded-full bg-[#E85D75] transition-all duration-500"
+                        className="h-full rounded-full bg-rose-coral transition-all duration-500"
                         style={{ width: `${bagProgressPct}%` }}
                       />
                     </div>

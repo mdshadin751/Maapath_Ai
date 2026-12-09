@@ -137,8 +137,8 @@ export default function LandingPage() {
           <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-12">
             {/* Left Column: Copy + 3 Clean Role Bento Cards */}
             <div className="lg:col-span-7">
-              <p className="animate-fade-slide inline-flex items-center gap-2 rounded-full border border-[#E85D75]/20 bg-white px-4 py-1.5 text-xs font-bold text-[#E85D75] shadow-hairline">
-                <span className="h-2 w-2 rounded-full bg-[#E85D75] animate-heartbeat" aria-hidden="true" />
+              <p className="animate-fade-slide inline-flex items-center gap-2 rounded-full border border-rose-coral/20 bg-surface px-4 py-1.5 text-xs font-bold text-accent-text shadow-hairline">
+                <span className="h-2 w-2 rounded-full bg-rose-coral animate-heartbeat" aria-hidden="true" />
                 <HeartHandshake className="h-3.5 w-3.5" />
                 <span>
                   {isBn
@@ -167,10 +167,10 @@ export default function LandingPage() {
 
               {/* 3 Soft Bento Role Entry Cards */}
               <div className="mt-7 space-y-3.5">
-                {/* 1. Primary Mother Rose-Coral Bento Card */}
+                {/* 1. Primary Mother Bento Card */}
                 <div
                   style={{ animationDelay: '170ms' }}
-                  className="animate-fade-slide card-interactive rounded-[28px] bg-[#E85D75] p-1.5 text-white shadow-[0_12px_28px_-10px_rgba(232,93,117,0.42)]"
+                  className="animate-fade-slide card-interactive hero-mother-card rounded-[28px] p-1.5 text-white"
                 >
                   <button
                     type="button"
@@ -206,7 +206,7 @@ export default function LandingPage() {
                       type="button"
                       disabled={switchingRole !== null}
                       onClick={() => handleRoleEnter('mother', '/mother/onboarding')}
-                      className="min-h-[40px] rounded-full bg-[#C9415A] px-3 py-1.5 text-xs font-bold text-white transition-all hover:bg-[#B8374F] active:scale-[0.97]"
+                      className="hero-mother-subbtn min-h-[40px] rounded-full px-3 py-1.5 text-xs font-bold text-white transition-all active:scale-[0.97]"
                     >
                       {isBn ? 'লগইন / নতুন অ্যাকাউন্ট' : 'Sign In / New Account'}
                     </button>
@@ -217,7 +217,7 @@ export default function LandingPage() {
                         await switchMotherProfile(PRIMARY_MOTHER_ID);
                         await handleRoleEnter('mother', '/mother');
                       }}
-                      className="min-h-[40px] rounded-full bg-white px-3 py-1.5 text-xs font-bold text-[#E85D75] transition-all hover:bg-[#FFF8F9] active:scale-[0.97]"
+                      className="min-h-[40px] rounded-full border border-white/20 bg-surface px-3 py-1.5 text-xs font-bold text-accent-text transition-all hover:bg-alabaster active:scale-[0.97]"
                     >
                       {isBn ? 'ডেমো প্রোফাইল দেখুন' : 'View Demo Profile'}
                     </button>
@@ -233,7 +233,7 @@ export default function LandingPage() {
                   className="animate-fade-slide bento-card card-interactive touch-target group flex w-full items-center justify-between gap-4 rounded-[26px] px-5 py-4 text-left disabled:opacity-75"
                 >
                   <div className="flex items-center gap-3.5">
-                    <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#EDF7F4] text-teal-brand transition-transform duration-300 group-hover:scale-110 group-hover:rotate-3">
+                    <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-sage text-teal-brand transition-transform duration-300 group-hover:scale-110 group-hover:rotate-3">
                       <ClipboardPlus className="h-5 w-5" />
                     </span>
                     <div>
@@ -259,7 +259,7 @@ export default function LandingPage() {
                   className="animate-fade-slide bento-card card-interactive touch-target group flex w-full items-center justify-between gap-4 rounded-[24px] px-5 py-3.5 text-left disabled:opacity-75"
                 >
                   <div className="flex items-center gap-3.5">
-                    <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#FFEFF2] text-[#E85D75] transition-transform duration-300 group-hover:scale-110">
+                    <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-blush-tint text-accent-text transition-transform duration-300 group-hover:scale-110">
                       <Stethoscope className="h-4 w-4" />
                     </span>
                     <div>
@@ -273,7 +273,7 @@ export default function LandingPage() {
                       </p>
                     </div>
                   </div>
-                  <ArrowRight className="h-4 w-4 shrink-0 text-[#E85D75] transition-transform duration-300 group-hover:translate-x-1" />
+                  <ArrowRight className="h-4 w-4 shrink-0 text-accent-text transition-transform duration-300 group-hover:translate-x-1" />
                 </button>
               </div>
             </div>
@@ -284,14 +284,14 @@ export default function LandingPage() {
                 style={{ animationDelay: '140ms' }}
                 className="animate-soft-pop mx-auto max-w-[362px]"
               >
-                <div className="rounded-[38px] border-[6px] border-ink-primary bg-[#FFF8F9] p-3.5 shadow-[0_14px_34px_-12px_rgba(30,41,59,0.22)]">
-                  <div className="mx-auto mb-2.5 h-1.5 w-16 rounded-full bg-ink-primary/15" />
+                <div className="phone-bezel rounded-[38px] border-[6px] bg-alabaster p-3.5">
+                  <div className="mx-auto mb-2.5 h-1.5 w-16 rounded-full bg-ink-muted/25" />
 
                   {/* 3-Tab Switcher inside Phone Frame */}
                   <div
                     role="tablist"
                     aria-label={isBn ? 'লাইভ অ্যাপ প্রিভিউ' : 'Live app preview tabs'}
-                    className="mb-3 grid grid-cols-3 gap-1 rounded-full border border-[#E85D75]/15 bg-white p-1"
+                    className="mb-3 grid grid-cols-3 gap-1 rounded-full border border-rose-coral/15 bg-surface p-1"
                   >
                     {[
                       { id: 'home', bn: 'হোম', en: 'Home' },
@@ -308,7 +308,7 @@ export default function LandingPage() {
                           onClick={() => setPreviewTab(tab.id)}
                           className={`rounded-full py-1.5 text-[11px] font-bold transition-all active:scale-[0.97] ${
                             active
-                              ? 'bg-[#E85D75] text-white'
+                              ? 'bg-rose-coral text-white'
                               : 'text-ink-muted hover:text-ink-primary'
                           }`}
                         >
@@ -323,14 +323,14 @@ export default function LandingPage() {
                       <div className="bento-card rounded-2xl p-3">
                         <div className="flex items-center justify-between gap-2">
                           <div>
-                            <p className="text-[10px] font-bold text-[#E85D75]">
+                            <p className="text-[10px] font-bold text-accent-text">
                               {isBn ? 'আসসালামু আলাইকুম' : 'Welcome'}
                             </p>
                             <p className="font-bn-heading text-sm font-bold text-ink-primary">
                               {isBn ? 'সামিয়া আপা' : 'Samia Apa'}
                             </p>
                           </div>
-                          <span className="inline-flex items-center gap-1 rounded-full bg-[#EDF7F4] px-2.5 py-1 text-[10px] font-bold text-teal-brand">
+                          <span className="inline-flex items-center gap-1 rounded-full bg-sage px-2.5 py-1 text-[10px] font-bold text-teal-brand">
                             <span className="h-1.5 w-1.5 rounded-full bg-teal-brand animate-heartbeat" />
                             {caregiverBadge}
                           </span>
@@ -347,7 +347,7 @@ export default function LandingPage() {
                         <p className="font-bn-heading mt-3 text-sm font-bold text-ink-primary">
                           {monthLabel}
                         </p>
-                        <p className="clinical-num mt-0.5 text-[11px] font-bold text-[#E85D75]">
+                        <p className="clinical-num mt-0.5 text-[11px] font-bold text-accent-text">
                           {growthSummary} · {eddLabel}
                         </p>
                       </div>
@@ -377,7 +377,7 @@ export default function LandingPage() {
                       <button
                         type="button"
                         onClick={() => handleRoleEnter('mother', '/mother/chat')}
-                        className="touch-target group flex w-full items-center justify-between rounded-full bg-[#E85D75] px-4 py-2.5 text-xs font-bold text-white transition-all hover:bg-[#D64560]"
+                        className="touch-target group flex w-full items-center justify-between rounded-full bg-rose-coral px-4 py-2.5 text-xs font-bold text-white transition-all hover:bg-rose-coral"
                       >
                         <span className="flex items-center gap-2">
                           <Mic className="h-4 w-4 transition-transform group-hover:scale-110" />
@@ -392,7 +392,7 @@ export default function LandingPage() {
                     <div key="preview-voice" className="animate-fade-slide space-y-3">
                       <div className="bento-card rounded-2xl p-3.5">
                         <div className="flex items-center justify-between">
-                          <span className="inline-flex items-center gap-1.5 text-xs font-bold text-[#E85D75]">
+                          <span className="inline-flex items-center gap-1.5 text-xs font-bold text-accent-text">
                             <Volume2 className="h-4 w-4" />
                             <span>{isBn ? 'সহজ বাংলা ভয়েস সঙ্গী' : 'Bangla Voice Companion'}</span>
                           </span>
@@ -401,7 +401,7 @@ export default function LandingPage() {
                               <span
                                 key={idx}
                                 style={{ animationDelay: `${d}ms` }}
-                                className="h-3 w-1 rounded-full bg-[#E85D75] animate-voice-bar"
+                                className="h-3 w-1 rounded-full bg-rose-coral animate-voice-bar"
                               />
                             ))}
                           </span>
@@ -414,7 +414,7 @@ export default function LandingPage() {
                       </div>
 
                       <div className="flex justify-end">
-                        <div className="max-w-[85%] rounded-2xl rounded-br-sm bg-[#E85D75] px-3.5 py-2.5 text-xs text-white">
+                        <div className="max-w-[85%] rounded-2xl rounded-br-sm bg-rose-coral px-3.5 py-2.5 text-xs text-white">
                           <p className="font-bn-body">
                             {isBn
                               ? '“বাচ্চার নড়াচড়া দিনে কতবার হওয়া স্বাভাবিক?”'
@@ -437,7 +437,7 @@ export default function LandingPage() {
                       <button
                         type="button"
                         onClick={() => handleRoleEnter('mother', '/mother/chat')}
-                        className="touch-target group flex w-full items-center justify-between rounded-full bg-[#E85D75] px-4 py-2.5 text-xs font-bold text-white transition-all hover:bg-[#D64560]"
+                        className="touch-target group flex w-full items-center justify-between rounded-full bg-rose-coral px-4 py-2.5 text-xs font-bold text-white transition-all hover:bg-rose-coral"
                       >
                         <span className="flex items-center gap-2">
                           <Mic className="h-4 w-4 transition-transform group-hover:scale-110" />
@@ -450,7 +450,7 @@ export default function LandingPage() {
 
                   {previewTab === 'safety' && (
                     <div key="preview-safety" className="animate-fade-slide space-y-3">
-                      <div className="bento-card rounded-2xl border-crimson-alert/25 bg-[#FEF4F4] p-3.5">
+                      <div className="bento-card rounded-2xl border-crimson-alert/25 bg-crimson-tint p-3.5">
                         <div className="flex items-center gap-2 text-crimson-alert">
                           <ShieldCheck className="h-4 w-4 shrink-0" />
                           <p className="font-bn-heading text-xs font-bold">
@@ -468,7 +468,7 @@ export default function LandingPage() {
                         <p className="text-[10px] font-bold uppercase tracking-wide text-teal-brand">
                           {isBn ? 'স্বামী রাফির ফোনে অটো SMS' : 'Auto SMS to Husband Rafi'}
                         </p>
-                        <p className="font-bn-body mt-1.5 rounded-xl bg-[#FFF8F9] p-2.5 text-[11px] leading-relaxed text-ink-primary">
+                        <p className="font-bn-body mt-1.5 rounded-xl bg-canvas-sub p-2.5 text-[11px] leading-relaxed text-ink-primary">
                           {isBn
                             ? '“[MaaPath সতর্কতা] সামিয়ার জরুরি লক্ষণ পাওয়া গেছে। ১৬২৬৩-এ কল করুন বা সাভার হাসপাতালে নিয়ে যান।”'
                             : '“[MaaPath Alert] Urgent symptom flagged for Samia. Please call 16263 or visit Savar hospital.”'}
@@ -491,7 +491,7 @@ export default function LandingPage() {
                           await switchMotherProfile(PRIMARY_MOTHER_ID);
                           await handleRoleEnter('mother', '/mother');
                         }}
-                        className="touch-target group flex w-full items-center justify-between rounded-full bg-[#E85D75] px-4 py-2.5 text-xs font-bold text-white transition-all hover:bg-[#D64560]"
+                        className="touch-target group flex w-full items-center justify-between rounded-full bg-rose-coral px-4 py-2.5 text-xs font-bold text-white transition-all hover:bg-rose-coral"
                       >
                         <span>{isBn ? 'সামিয়ার ড্যাশবোর্ড খুলুন' : 'Open Samia Dashboard'}</span>
                         <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
@@ -511,12 +511,12 @@ export default function LandingPage() {
         {/* How It Works (#how-it-works) — Illustrated Family Safety Story */}
         <section
           id="how-it-works"
-          className="border-t border-[#E85D75]/12 bg-white py-14 sm:py-16"
+          className="border-t border-rose-coral/12 bg-surface py-14 sm:py-16"
         >
           <div className="mx-auto max-w-6xl px-4 sm:px-6">
             <div className="grid items-center gap-8 md:grid-cols-12">
               <div className="md:col-span-7">
-                <p className="text-xs font-bold uppercase tracking-wider text-[#E85D75]">
+                <p className="text-xs font-bold uppercase tracking-wider text-accent-text">
                   {isBn ? 'কীভাবে কাজ করে' : 'How it works'}
                 </p>
                 <h2 className="font-bn-heading mt-2 text-2xl font-bold text-ink-primary sm:text-3xl">
@@ -540,10 +540,10 @@ export default function LandingPage() {
                 const StepIcon = idx === 0 ? Mic : idx === 1 ? HeartHandshake : QrCode;
                 const badgeClass =
                   idx === 0
-                    ? 'bg-[#FFEFF2] text-[#E85D75]'
+                    ? 'bg-blush-tint text-accent-text'
                     : idx === 1
-                      ? 'bg-[#FFF3EC] text-terracotta'
-                      : 'bg-[#EDF7F4] text-teal-brand';
+                      ? 'bg-peach-soft text-terracotta'
+                      : 'bg-sage text-teal-brand';
 
                 return (
                   <article

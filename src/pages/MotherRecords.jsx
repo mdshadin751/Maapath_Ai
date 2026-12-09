@@ -215,7 +215,7 @@ export default function MotherRecords() {
         <div
           role="tablist"
           aria-label={isBn ? 'রিপোর্ট ও সূচি ট্যাব' : 'Records and schedule tabs'}
-          className="grid max-w-md grid-cols-2 gap-1.5 rounded-full border border-[#E85D75]/15 bg-white p-1.5 shadow-hairline"
+          className="grid max-w-md grid-cols-2 gap-1.5 rounded-full border border-rose-coral/15 bg-surface p-1.5 shadow-hairline"
         >
           <button
             type="button"
@@ -224,7 +224,7 @@ export default function MotherRecords() {
             onClick={() => switchMainTab('ocr')}
             className={`min-h-[44px] rounded-full px-3 py-2 text-xs font-bold transition-all sm:text-sm ${
               activeTab === 'ocr'
-                ? 'bg-[#E85D75] text-white'
+                ? 'bg-rose-coral text-white'
                 : 'text-ink-muted hover:text-ink-primary'
             }`}
           >
@@ -237,7 +237,7 @@ export default function MotherRecords() {
             onClick={() => switchMainTab('schedule')}
             className={`min-h-[44px] rounded-full px-3 py-2 text-xs font-bold transition-all sm:text-sm ${
               activeTab === 'schedule'
-                ? 'bg-[#E85D75] text-white'
+                ? 'bg-rose-coral text-white'
                 : 'text-ink-muted hover:text-ink-primary'
             }`}
           >
@@ -262,9 +262,9 @@ export default function MotherRecords() {
               <button
                 type="button"
                 onClick={() => fileInputRef.current?.click()}
-                className="flex min-h-[140px] w-full flex-col items-center justify-center rounded-3xl border-2 border-dashed border-[#E85D75]/35 bg-[#FFF8F9] px-4 py-5 text-center transition-all active:scale-[0.99] hover:border-[#E85D75] hover:bg-[#FFEFF2]/50"
+                className="flex min-h-[140px] w-full flex-col items-center justify-center rounded-3xl border-2 border-dashed border-rose-coral/35 bg-canvas-sub px-4 py-5 text-center transition-all active:scale-[0.99] hover:border-rose-coral hover:bg-blush-tint/50"
               >
-                <span className="flex h-12 w-12 items-center justify-center rounded-full bg-[#FFEFF2] text-[#E85D75]">
+                <span className="flex h-12 w-12 items-center justify-center rounded-full bg-blush-tint text-accent-text">
                   <Camera className="h-6 w-6" />
                 </span>
                 <p className="font-bn-heading mt-3 text-sm font-bold text-ink-primary">
@@ -272,14 +272,14 @@ export default function MotherRecords() {
                     ? 'ডাক্তারের প্রেসক্রিপশন বা টেস্ট রিপোর্টের ছবি তুলুন বা আপলোড করুন'
                     : 'Take a photo or upload a prescription / lab report'}
                 </p>
-                <span className="mt-2 inline-flex items-center gap-1.5 rounded-full bg-white px-3.5 py-1.5 text-xs font-bold text-[#E85D75] shadow-hairline">
+                <span className="mt-2 inline-flex items-center gap-1.5 rounded-full bg-surface px-3.5 py-1.5 text-xs font-bold text-accent-text shadow-hairline">
                   <Upload className="h-3.5 w-3.5" />
                   {isBn ? 'ছবি নির্বাচন করুন' : 'Choose Image'}
                 </span>
               </button>
 
               {uploadedPreviewUrl && (
-                <div className="mt-3 overflow-hidden rounded-2xl bg-[#FFF8F9] p-2">
+                <div className="mt-3 overflow-hidden rounded-2xl bg-canvas-sub p-2">
                   <img
                     src={uploadedPreviewUrl}
                     alt={isBn ? 'আপলোড করা প্রেসক্রিপশন' : 'Uploaded prescription'}
@@ -289,7 +289,7 @@ export default function MotherRecords() {
               )}
 
               {/* 1-Click Demo Prescription Buttons */}
-              <div className="mt-4 border-t border-[#E85D75]/12 pt-3.5">
+              <div className="mt-4 border-t border-rose-coral/12 pt-3.5">
                 <p className="mb-2 text-xs font-semibold text-ink-muted">
                   {isBn
                     ? 'দ্রুত যাচাইয়ের জন্য নমুনা প্রেসক্রিপশন ব্যবহার করুন:'
@@ -302,10 +302,10 @@ export default function MotherRecords() {
                       type="button"
                       disabled={ocrLoading}
                       onClick={() => handleSampleClick(sample.sample_id)}
-                      className="touch-target flex items-center justify-between rounded-2xl border border-[#E85D75]/15 bg-[#FFF8F9] px-3.5 py-2.5 text-left text-xs font-semibold text-ink-primary transition-colors hover:border-[#E85D75] disabled:opacity-60"
+                      className="touch-target flex items-center justify-between rounded-2xl border border-rose-coral/15 bg-canvas-sub px-3.5 py-2.5 text-left text-xs font-semibold text-ink-primary transition-colors hover:border-rose-coral disabled:opacity-60"
                     >
                       <span>{isBn ? sample.label_bn : sample.label_en}</span>
-                      <span className="shrink-0 font-bold text-[#E85D75]">
+                      <span className="shrink-0 font-bold text-accent-text">
                         {isBn ? 'পড়ুন →' : 'Scan →'}
                       </span>
                     </button>
@@ -317,7 +317,7 @@ export default function MotherRecords() {
             <div className="space-y-4 lg:col-span-7">
             {/* Calm Loading State */}
             {ocrLoading && (
-              <div className="bento-card flex items-center justify-center gap-2.5 rounded-[28px] p-6 text-sm font-semibold text-[#E85D75]">
+              <div className="bento-card flex items-center justify-center gap-2.5 rounded-[28px] p-6 text-sm font-semibold text-accent-text">
                 <Loader2 className="h-5 w-5 animate-spin" />
                 <span>{isBn ? 'প্রেসক্রিপশন পড়া হচ্ছে...' : 'Reading prescription...'}</span>
               </div>
@@ -565,7 +565,7 @@ export default function MotherRecords() {
                   return (
                     <div
                       key={item.record_id}
-                      className="rounded-2xl bg-[#FFF8F9] p-3.5"
+                      className="rounded-2xl bg-canvas-sub p-3.5"
                     >
                       <div className="flex items-start justify-between gap-2">
                         <div>
@@ -611,13 +611,13 @@ export default function MotherRecords() {
         {activeTab === 'schedule' && (
           <div className="space-y-4">
             {/* Segmented Toggle: ANC vs EPI */}
-            <div className="grid max-w-md grid-cols-2 gap-1.5 rounded-full border border-[#E85D75]/15 bg-white p-1 shadow-hairline">
+            <div className="grid max-w-md grid-cols-2 gap-1.5 rounded-full border border-rose-coral/15 bg-surface p-1 shadow-hairline">
               <button
                 type="button"
                 onClick={() => setScheduleType('ANC')}
                 className={`flex min-h-[42px] items-center justify-center gap-1.5 rounded-full px-3 text-xs font-bold transition-all ${
                   scheduleType === 'ANC'
-                    ? 'bg-[#E85D75] text-white'
+                    ? 'bg-rose-coral text-white'
                     : 'text-ink-muted hover:text-ink-primary'
                 }`}
               >
@@ -629,7 +629,7 @@ export default function MotherRecords() {
                 onClick={() => setScheduleType('EPI')}
                 className={`flex min-h-[42px] items-center justify-center gap-1.5 rounded-full px-3 text-xs font-bold transition-all ${
                   scheduleType === 'EPI'
-                    ? 'bg-[#E85D75] text-white'
+                    ? 'bg-rose-coral text-white'
                     : 'text-ink-muted hover:text-ink-primary'
                 }`}
               >
@@ -640,7 +640,7 @@ export default function MotherRecords() {
 
             {scheduleLoading ? (
               <div className="bento-card flex items-center justify-center gap-2 rounded-[26px] p-6 text-sm text-ink-muted">
-                <Loader2 className="h-4 w-4 animate-spin text-[#E85D75]" />
+                <Loader2 className="h-4 w-4 animate-spin text-accent-text" />
                 <span>{isBn ? 'তালিকা লোড হচ্ছে...' : 'Loading schedules...'}</span>
               </div>
             ) : (

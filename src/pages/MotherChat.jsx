@@ -437,7 +437,7 @@ export default function MotherChat() {
             className="bento-card rounded-[28px] p-4 sm:p-5"
             aria-label={isBn ? 'দ্রুত প্রশ্ন' : 'Quick questions'}
           >
-            <p className="mb-3 text-xs font-bold text-[#E85D75]">
+            <p className="mb-3 text-xs font-bold text-accent-text">
               {isBn ? 'টাইপ না করে এক ট্যাপে জিজ্ঞেস করুন:' : 'Tap a question to ask immediately:'}
             </p>
             <div className="flex flex-wrap gap-2 lg:flex-col">
@@ -451,8 +451,8 @@ export default function MotherChat() {
                     onClick={() => submitMessage(label, 'text')}
                     className={`rounded-2xl border px-3.5 py-2.5 text-left text-xs font-semibold transition-all active:scale-[0.98] disabled:opacity-60 ${
                       chip.isDangerDemo
-                        ? 'border-crimson-alert/30 bg-[#FEF2F2] text-crimson-alert hover:bg-crimson-alert/10'
-                        : 'border-[#E85D75]/15 bg-[#FFF8F9] text-ink-primary hover:border-[#E85D75] hover:bg-[#FFEFF2]/60'
+                        ? 'border-crimson-alert/30 bg-crimson-tint text-crimson-alert hover:bg-crimson-alert/10'
+                        : 'border-rose-coral/15 bg-canvas-sub text-ink-primary hover:border-rose-coral hover:bg-blush-tint/60'
                     }`}
                   >
                     {label}
@@ -464,7 +464,7 @@ export default function MotherChat() {
         </aside>
 
         {/* Right Chat Workspace on Desktop / Main Thread on Mobile */}
-        <div className="flex flex-col lg:col-span-8 lg:rounded-[30px] lg:border lg:border-[#E85D75]/15 lg:bg-white lg:shadow-[0_8px_24px_-12px_rgba(232,93,117,0.14)]">
+        <div className="flex flex-col lg:col-span-8 lg:rounded-[30px] lg:border lg:border-rose-coral/15 lg:bg-surface lg:shadow-[0_8px_24px_-12px_rgba(232,93,117,0.14)]">
           <section
             className="space-y-3.5 lg:max-h-[calc(100vh-250px)] lg:min-h-[440px] lg:overflow-y-auto lg:p-5"
             aria-label={isBn ? 'কথোপকথন' : 'Conversation'}
@@ -473,7 +473,7 @@ export default function MotherChat() {
               if (msg.role === 'mother') {
                 return (
                   <div key={msg.id} className="animate-fade-slide flex justify-end">
-                    <div className="max-w-[85%] rounded-3xl rounded-br-md bg-[#E85D75] px-4 py-3 text-sm text-white shadow-hairline">
+                    <div className="max-w-[85%] rounded-3xl rounded-br-md bg-rose-coral px-4 py-3 text-sm text-white shadow-hairline">
                       <p className="font-bn-body">{msg.text}</p>
                     </div>
                   </div>
@@ -546,7 +546,7 @@ export default function MotherChat() {
               return (
                 <div key={msg.id} className="flex justify-start">
                   <div className="animate-soft-pop bento-card max-w-[92%] rounded-3xl rounded-bl-md p-4 sm:max-w-[82%]">
-                    <p className="text-[11px] font-bold text-[#E85D75]">
+                    <p className="text-[11px] font-bold text-accent-text">
                       {isBn ? 'স্বাস্থ্য সঙ্গী' : 'Health Companion'}
                     </p>
                     <p className="font-bn-body mt-1 text-sm text-ink-primary">
@@ -554,14 +554,14 @@ export default function MotherChat() {
                     </p>
                     {msg.emotionalSupport && <InlineBreathingWidget isBn={isBn} />}
 
-                    <div className="mt-3 flex flex-wrap items-center justify-between gap-2 border-t border-[#E85D75]/10 pt-2.5">
+                    <div className="mt-3 flex flex-wrap items-center justify-between gap-2 border-t border-rose-coral/10 pt-2.5">
                       <button
                         type="button"
                         onClick={() => handleSpeakToggle(msg)}
                         className={`inline-flex min-h-[36px] items-center gap-1.5 rounded-full border px-3 py-1 text-xs font-bold transition-all active:scale-[0.97] ${
                           isSpeaking
-                            ? 'border-[#E85D75] bg-[#E85D75] text-white'
-                            : 'border-[#E85D75]/20 bg-[#FFF8F9] text-ink-primary hover:border-[#E85D75]'
+                            ? 'border-rose-coral bg-rose-coral text-white'
+                            : 'border-rose-coral/20 bg-canvas-sub text-ink-primary hover:border-rose-coral'
                         }`}
                       >
                         {isSpeaking ? (
@@ -571,7 +571,7 @@ export default function MotherChat() {
                           </>
                         ) : (
                           <>
-                            <Volume2 className="h-3.5 w-3.5 text-[#E85D75]" />
+                            <Volume2 className="h-3.5 w-3.5 text-accent-text" />
                             <span>{isBn ? 'শুনুন' : 'Listen'}</span>
                           </>
                         )}
@@ -604,25 +604,25 @@ export default function MotherChat() {
           </section>
 
           {/* Responsive Voice-First Input Bar: Floating cleanly above mobile dock, docked cleanly on desktop */}
-          <div className="fixed bottom-[82px] left-3 right-3 z-20 rounded-[24px] border border-[#E85D75]/15 bg-white/95 px-3 py-2.5 backdrop-blur-md shadow-[0_8px_24px_-8px_rgba(232,93,117,0.2)] md:static md:rounded-t-none md:rounded-b-[30px] md:border-x-0 md:border-b-0 md:border-t md:px-4 md:py-3 md:shadow-none">
+          <div className="fixed bottom-[82px] left-3 right-3 z-20 rounded-[24px] border border-rose-coral/15 bg-surface/95 px-3 py-2.5 backdrop-blur-md shadow-[0_8px_24px_-8px_rgba(232,93,117,0.2)] md:static md:rounded-t-none md:rounded-b-[30px] md:border-x-0 md:border-b-0 md:border-t md:px-4 md:py-3 md:shadow-none">
             {isListening && (
-              <div className="animate-fade-slide mb-2 flex items-center justify-between rounded-2xl border border-[#E85D75]/25 bg-[#FFEFF2] px-3 py-2 text-xs font-bold text-[#E85D75]">
+              <div className="animate-fade-slide mb-2 flex items-center justify-between rounded-2xl border border-rose-coral/25 bg-blush-tint px-3 py-2 text-xs font-bold text-accent-text">
                 <span className="flex items-center gap-2.5">
                   <span className="flex h-4 items-end gap-0.5" aria-hidden="true">
                     <span
-                      className="animate-voice-bar h-3.5 w-1 rounded-full bg-[#E85D75]"
+                      className="animate-voice-bar h-3.5 w-1 rounded-full bg-rose-coral"
                       style={{ animationDelay: '0ms' }}
                     />
                     <span
-                      className="animate-voice-bar h-4 w-1 rounded-full bg-[#E85D75]"
+                      className="animate-voice-bar h-4 w-1 rounded-full bg-rose-coral"
                       style={{ animationDelay: '150ms' }}
                     />
                     <span
-                      className="animate-voice-bar h-2.5 w-1 rounded-full bg-[#E85D75]"
+                      className="animate-voice-bar h-2.5 w-1 rounded-full bg-rose-coral"
                       style={{ animationDelay: '300ms' }}
                     />
                     <span
-                      className="animate-voice-bar h-4 w-1 rounded-full bg-[#E85D75]"
+                      className="animate-voice-bar h-4 w-1 rounded-full bg-rose-coral"
                       style={{ animationDelay: '450ms' }}
                     />
                   </span>
@@ -639,7 +639,7 @@ export default function MotherChat() {
             )}
 
             {voiceNotice && (
-              <p className="font-bn-body mb-2 rounded-xl border border-terracotta/30 bg-[#FFF3EC] px-3 py-1.5 text-xs text-ink-primary">
+              <p className="font-bn-body mb-2 rounded-xl border border-terracotta/30 bg-peach-soft px-3 py-1.5 text-xs text-ink-primary">
                 {voiceNotice}
               </p>
             )}
@@ -652,7 +652,7 @@ export default function MotherChat() {
                 className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-full border transition-all active:scale-95 ${
                   isListening
                     ? 'border-crimson-alert bg-crimson-alert text-white'
-                    : 'border-[#E85D75]/25 bg-[#FFEFF2] text-[#E85D75] hover:bg-[#E85D75] hover:text-white'
+                    : 'border-rose-coral/25 bg-blush-tint text-accent-text hover:bg-rose-coral hover:text-white'
                 }`}
               >
                 {isListening ? <MicOff className="h-5 w-5" /> : <Mic className="h-5 w-5" />}
@@ -665,14 +665,14 @@ export default function MotherChat() {
                 placeholder={
                   isBn ? 'এখানে লিখুন বা মাইকে বলুন...' : 'Type here or tap mic to speak...'
                 }
-                className="font-bn-body h-11 min-w-0 flex-1 rounded-full border border-[#E85D75]/15 bg-[#FFF8F9] px-4 text-sm text-ink-primary placeholder:text-ink-muted focus:border-[#E85D75] focus:bg-white focus:outline-none"
+                className="font-bn-body h-11 min-w-0 flex-1 rounded-full border border-rose-coral/15 bg-canvas-sub px-4 text-sm text-ink-primary placeholder:text-ink-muted focus:border-rose-coral focus:bg-surface focus:outline-none"
               />
 
               <button
                 type="submit"
                 disabled={!inputText.trim() || sending}
                 aria-label={isBn ? 'পাঠান' : 'Send'}
-                className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#E85D75] text-white transition-all active:scale-95 disabled:opacity-45 hover:bg-[#D64560]"
+                className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-rose-coral text-white transition-all active:scale-95 disabled:opacity-45 hover:bg-rose-coral"
               >
                 <SendHorizontal className="h-5 w-5" />
               </button>

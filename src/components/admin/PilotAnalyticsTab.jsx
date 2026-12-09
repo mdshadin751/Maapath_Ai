@@ -10,9 +10,9 @@ function RiskDistributionSvg({ distribution = [], isBn }) {
   const circumference = 2 * Math.PI * radius;
 
   const colorMap = {
-    GREEN: '#0F766E',
-    YELLOW: '#E07A5F',
-    RED: '#DC2626',
+    GREEN: 'rgb(var(--mp-accent))',
+    YELLOW: 'rgb(var(--mp-amber))',
+    RED: 'rgb(var(--mp-crimson))',
   };
 
   let cumulativeOffset = 0;
@@ -26,7 +26,7 @@ function RiskDistributionSvg({ distribution = [], isBn }) {
             cy={size / 2}
             r={radius}
             fill="none"
-            stroke="#EDE9E0"
+            stroke="rgb(var(--mp-border))"
             strokeWidth={stroke}
           />
           {distribution.map((item) => {
@@ -42,7 +42,7 @@ function RiskDistributionSvg({ distribution = [], isBn }) {
                 cy={size / 2}
                 r={radius}
                 fill="none"
-                stroke={colorMap[item.level] || '#0F766E'}
+                stroke={colorMap[item.level] || 'rgb(var(--mp-accent))'}
                 strokeWidth={stroke}
                 strokeDasharray={dashArray}
                 strokeDashoffset={dashOffset}
@@ -67,7 +67,7 @@ function RiskDistributionSvg({ distribution = [], isBn }) {
             <span className="flex items-center gap-2 font-semibold text-ink-primary">
               <span
                 className="h-2.5 w-2.5 rounded-full"
-                style={{ backgroundColor: colorMap[item.level] || '#0F766E' }}
+                style={{ backgroundColor: colorMap[item.level] || 'rgb(var(--mp-accent))' }}
               />
               {isBn ? item.label_bn : item.label_en}
             </span>

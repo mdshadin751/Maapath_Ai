@@ -128,16 +128,16 @@ export default function DietPlannerModal({ isOpen, onClose }) {
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-end justify-center bg-ink-primary/45 p-0 backdrop-blur-[2px] sm:items-center sm:p-4"
+      className="fixed inset-0 z-50 flex items-end justify-center bg-black/65 p-0 backdrop-blur-[2px] sm:items-center sm:p-4"
       role="dialog"
       aria-modal="true"
       aria-labelledby="diet-planner-title"
     >
       <div className="animate-sheet-in bento-card flex max-h-[90vh] w-full max-w-xl flex-col overflow-hidden rounded-t-[30px] sm:rounded-[30px]">
         {/* Header */}
-        <div className="flex items-start justify-between gap-3 border-b border-[#E85D75]/12 bg-[#FFF8F9] px-5 py-4">
+        <div className="flex items-start justify-between gap-3 border-b border-rose-coral/12 bg-canvas-sub px-5 py-4">
           <div className="flex items-center gap-3">
-            <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#FFEFF2] text-[#E85D75]">
+            <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-blush-tint text-accent-text">
               <Utensils className="h-5 w-5" />
             </span>
             <div>
@@ -159,7 +159,7 @@ export default function DietPlannerModal({ isOpen, onClose }) {
             type="button"
             onClick={onClose}
             aria-label={isBn ? 'বন্ধ করুন' : 'Close'}
-            className="touch-target flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-[#E85D75]/15 bg-white text-ink-muted transition-colors hover:border-[#E85D75] hover:text-ink-primary"
+            className="touch-target flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-rose-coral/15 bg-surface text-ink-muted transition-colors hover:border-rose-coral hover:text-ink-primary"
           >
             <X className="h-4 w-4" />
           </button>
@@ -318,11 +318,11 @@ export default function DietPlannerModal({ isOpen, onClose }) {
         </div>
 
         {/* Footer */}
-        <div className="border-t border-[#E85D75]/12 bg-white px-5 py-3">
+        <div className="border-t border-rose-coral/12 bg-surface px-5 py-3">
           <button
             type="button"
             onClick={onClose}
-            className="touch-target flex min-h-[48px] w-full items-center justify-center rounded-full bg-[#E85D75] px-4 py-2.5 text-sm font-bold text-white transition-all hover:bg-[#D64560] active:scale-[0.99]"
+            className="touch-target flex min-h-[48px] w-full items-center justify-center rounded-full bg-teal-brand px-4 py-2.5 text-sm font-bold text-white transition-all hover:bg-rose-coral active:scale-[0.99]"
           >
             {isBn ? 'ঠিক আছে' : 'Done'}
           </button>

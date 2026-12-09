@@ -74,11 +74,11 @@ function VitalsTrendSvg({ history = [], isBn }) {
           y1={thresholdSysY}
           x2={width - padX}
           y2={thresholdSysY}
-          stroke="#DC2626"
-          strokeOpacity="0.5"
+          stroke="rgb(var(--mp-crimson-text))"
+          strokeOpacity="0.55"
           strokeDasharray="4 4"
         />
-        <text x={2} y={thresholdSysY + 3} fontSize="9" fill="#DC2626" className="clinical-num">
+        <text x={2} y={thresholdSysY + 3} fontSize="9" fill="rgb(var(--mp-crimson-text))" className="clinical-num">
           {formatNum('140', isBn)}
         </text>
 
@@ -87,22 +87,22 @@ function VitalsTrendSvg({ history = [], isBn }) {
           y1={thresholdDiaY}
           x2={width - padX}
           y2={thresholdDiaY}
-          stroke="#DC2626"
-          strokeOpacity="0.3"
+          stroke="rgb(var(--mp-crimson-text))"
+          strokeOpacity="0.35"
           strokeDasharray="3 3"
         />
-        <text x={4} y={thresholdDiaY + 3} fontSize="9" fill="#DC2626" className="clinical-num">
+        <text x={4} y={thresholdDiaY + 3} fontSize="9" fill="rgb(var(--mp-crimson-text))" className="clinical-num">
           {formatNum('90', isBn)}
         </text>
 
         {/* Trend Lines */}
         {history.length > 1 && (
           <>
-            <polyline fill="none" stroke="#DC2626" strokeWidth="2.2" points={sysPoints} />
-            <polyline fill="none" stroke="#0F766E" strokeWidth="2.2" points={diaPoints} />
+            <polyline fill="none" stroke="rgb(var(--mp-crimson-text))" strokeWidth="2.2" points={sysPoints} />
+            <polyline fill="none" stroke="rgb(var(--mp-accent))" strokeWidth="2.2" points={diaPoints} />
             <polyline
               fill="none"
-              stroke="#E07A5F"
+              stroke="rgb(var(--mp-amber))"
               strokeWidth="1.8"
               strokeDasharray="3 2"
               points={hbPoints}
@@ -118,24 +118,24 @@ function VitalsTrendSvg({ history = [], isBn }) {
                 cx={x}
                 cy={toY(h.systolic)}
                 r="4"
-                fill="#DC2626"
-                stroke="#FFFFFF"
+                fill="rgb(var(--mp-crimson-text))"
+                stroke="rgb(var(--mp-surface))"
                 strokeWidth="1.5"
               />
               <circle
                 cx={x}
                 cy={toY(h.diastolic)}
                 r="4"
-                fill="#0F766E"
-                stroke="#FFFFFF"
+                fill="rgb(var(--mp-accent))"
+                stroke="rgb(var(--mp-surface))"
                 strokeWidth="1.5"
               />
               <circle
                 cx={x}
                 cy={toHbY(h.hemoglobin)}
                 r="3.5"
-                fill="#E07A5F"
-                stroke="#FFFFFF"
+                fill="rgb(var(--mp-amber))"
+                stroke="rgb(var(--mp-surface))"
                 strokeWidth="1.5"
               />
               <text
@@ -143,7 +143,7 @@ function VitalsTrendSvg({ history = [], isBn }) {
                 y={height - 4}
                 textAnchor="middle"
                 fontSize="9"
-                fill="#64748B"
+                fill="rgb(var(--mp-ink-muted))"
                 className="clinical-num"
               >
                 {formatNum(h.date.slice(5), isBn)}

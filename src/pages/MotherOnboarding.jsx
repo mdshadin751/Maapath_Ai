@@ -8,9 +8,11 @@ import {
   HeartHandshake,
   Loader2,
   LockOpen,
+  Moon,
   Phone,
   ShieldCheck,
   Square,
+  Sun,
   UserRound,
   Volume2,
 } from 'lucide-react';
@@ -91,7 +93,7 @@ function OtpPinInput({ value, onChange, isBn }) {
           aria-label={isBn ? `OTP অঙ্ক ${idx + 1}` : `OTP digit ${idx + 1}`}
           onChange={(e) => handleDigitChange(idx, e.target.value)}
           onKeyDown={(e) => handleKeyDown(idx, e)}
-          className="clinical-num h-14 w-full rounded-2xl border-2 border-[#E85D75]/20 bg-white text-center text-xl font-bold text-ink-primary transition-colors focus:border-[#E85D75] focus:outline-none"
+          className="clinical-num h-14 w-full rounded-2xl border-2 border-rose-coral/20 bg-surface text-center text-xl font-bold text-ink-primary transition-colors focus:border-rose-coral focus:outline-none"
         />
       ))}
     </div>
@@ -102,6 +104,8 @@ export default function MotherOnboarding() {
   const {
     language,
     toggleLanguage,
+    theme,
+    toggleTheme,
     completeMotherOnboarding,
     loginReturningMother,
     switchMotherProfile,
@@ -325,32 +329,55 @@ export default function MotherOnboarding() {
   return (
     <div className="mother-canvas flex min-h-screen flex-col text-ink-primary">
       {/* Blush Frosted Header */}
-      <header className="sticky top-0 z-30 border-b border-[#E85D75]/12 bg-[#FFF8F9]/90 backdrop-blur-md">
+      <header className="sticky top-0 z-30 border-b border-rose-coral/12 bg-alabaster/90 backdrop-blur-md">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6">
           <div className="flex items-center gap-2.5">
             <Link
               to="/"
               aria-label={isBn ? 'হোমে ফিরে যান' : 'Back to landing'}
-              className="flex h-9 w-9 items-center justify-center rounded-full border border-[#E85D75]/15 bg-white text-ink-primary transition-all hover:border-[#E85D75] hover:text-[#E85D75] active:scale-95"
+              className="flex h-9 w-9 items-center justify-center rounded-full border border-rose-coral/15 bg-surface text-ink-primary transition-all hover:border-rose-coral hover:text-accent-text active:scale-95"
             >
               <ArrowLeft className="h-4 w-4" />
             </Link>
             <span className="font-en text-base font-bold tracking-tight text-ink-primary sm:text-lg">
-              MaaPath <span className="text-[#E85D75]">AI</span>
+              MaaPath <span className="text-accent-text">AI</span>
             </span>
           </div>
 
-          <button
-            type="button"
-            onClick={toggleLanguage}
-            className="inline-flex h-9 items-center rounded-full border border-[#E85D75]/15 bg-white px-3.5 text-xs font-semibold text-ink-primary transition-all hover:border-[#E85D75] active:scale-95"
-          >
-            <span className={isBn ? 'text-[#E85D75]' : 'text-ink-muted'}>বাংলা</span>
-            <span className="mx-1.5 text-border-warm">/</span>
-            <span className={!isBn ? 'font-en text-[#E85D75]' : 'font-en text-ink-muted'}>
-              EN
-            </span>
-          </button>
+          <div className="flex items-center gap-2">
+            <button
+              type="button"
+              onClick={toggleTheme}
+              aria-label={
+                theme === 'dark'
+                  ? isBn
+                    ? 'হোয়াইট মোডে দেখুন'
+                    : 'Switch to light mode'
+                  : isBn
+                    ? 'ডার্ক মোডে দেখুন'
+                    : 'Switch to dark mode'
+              }
+              className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-border-warm bg-surface text-terracotta transition-all hover:border-rose-coral active:scale-95"
+            >
+              {theme === 'dark' ? (
+                <Sun className="h-4 w-4" />
+              ) : (
+                <Moon className="h-4 w-4 text-ink-primary" />
+              )}
+            </button>
+
+            <button
+              type="button"
+              onClick={toggleLanguage}
+              className="inline-flex h-9 items-center rounded-full border border-border-warm bg-surface px-3.5 text-xs font-semibold text-ink-primary transition-all hover:border-rose-coral active:scale-95"
+            >
+              <span className={isBn ? 'text-accent-text' : 'text-ink-muted'}>বাংলা</span>
+              <span className="mx-1.5 text-border-warm">/</span>
+              <span className={!isBn ? 'font-en text-accent-text' : 'font-en text-ink-muted'}>
+                EN
+              </span>
+            </button>
+          </div>
         </div>
       </header>
 
@@ -361,7 +388,7 @@ export default function MotherOnboarding() {
             <div className="bento-blush animate-fade-slide rounded-[32px] p-6">
               <div className="flex flex-col items-center text-center">
                 <MotherWarmHeroArt className="w-44" />
-                <span className="mt-2 inline-block rounded-full bg-white px-3.5 py-1 text-[11px] font-bold text-[#E85D75] shadow-hairline">
+                <span className="mt-2 inline-block rounded-full bg-surface px-3.5 py-1 text-[11px] font-bold text-accent-text shadow-hairline">
                   {isBn ? 'পাসওয়ার্ড ছাড়া নিরাপদ প্রবেশ' : 'Passwordless Safe Entry'}
                 </span>
                 <h2 className="font-bn-heading mt-2.5 text-xl font-bold text-ink-primary">
@@ -371,9 +398,9 @@ export default function MotherOnboarding() {
                 </h2>
               </div>
 
-              <div className="mt-5 divide-y divide-[#F2DCE0] text-xs">
+              <div className="mt-5 divide-y divide-border-warm text-xs">
                 <div className="flex items-start gap-3 py-3">
-                  <LockOpen className="mt-0.5 h-4 w-4 shrink-0 text-[#E85D75]" />
+                  <LockOpen className="mt-0.5 h-4 w-4 shrink-0 text-accent-text" />
                   <div>
                     <p className="font-bold text-ink-primary">
                       {isBn ? 'কোনো পাসওয়ার্ড মনে রাখার ঝামেলা নেই' : 'No password to remember'}
@@ -421,7 +448,7 @@ export default function MotherOnboarding() {
           <div className="mx-auto w-full max-w-xl lg:col-span-7">
             {/* Pill Mode Toggle + Audio Button */}
             <div className="mb-4 flex flex-wrap items-center justify-between gap-2.5">
-              <div className="grid flex-1 grid-cols-2 gap-1 rounded-full border border-[#E85D75]/15 bg-white p-1 shadow-hairline">
+              <div className="grid flex-1 grid-cols-2 gap-1 rounded-full border border-rose-coral/15 bg-surface p-1 shadow-hairline">
                 <button
                   type="button"
                   onClick={() => {
@@ -430,7 +457,7 @@ export default function MotherOnboarding() {
                   }}
                   className={`min-h-[42px] rounded-full px-3 text-xs font-bold transition-all sm:text-sm ${
                     authMode === 'new'
-                      ? 'bg-[#E85D75] text-white'
+                      ? 'bg-rose-coral text-white'
                       : 'text-ink-muted hover:text-ink-primary'
                   }`}
                 >
@@ -444,7 +471,7 @@ export default function MotherOnboarding() {
                   }}
                   className={`min-h-[42px] rounded-full px-3 text-xs font-bold transition-all sm:text-sm ${
                     authMode === 'returning'
-                      ? 'bg-[#E85D75] text-white'
+                      ? 'bg-rose-coral text-white'
                       : 'text-ink-muted hover:text-ink-primary'
                   }`}
                 >
@@ -457,8 +484,8 @@ export default function MotherOnboarding() {
                 onClick={() => speakGuidance(stepAudioText.bn, stepAudioText.en)}
                 className={`inline-flex min-h-[46px] items-center gap-1.5 rounded-full border px-4 text-xs font-bold transition-all active:scale-95 ${
                   speaking
-                    ? 'border-[#E85D75] bg-[#E85D75] text-white'
-                    : 'border-[#E85D75]/20 bg-white text-[#E85D75] hover:border-[#E85D75]'
+                    ? 'border-rose-coral bg-rose-coral text-white'
+                    : 'border-rose-coral/20 bg-surface text-accent-text hover:border-rose-coral'
                 }`}
               >
                 {speaking ? (
@@ -476,7 +503,7 @@ export default function MotherOnboarding() {
             </div>
 
             {errorMsg && (
-              <div className="animate-fade-slide mb-4 rounded-2xl border border-crimson-alert/35 bg-[#FEF2F2] px-4 py-3 text-xs font-semibold text-crimson-alert">
+              <div className="animate-fade-slide mb-4 rounded-2xl border border-crimson-alert/35 bg-crimson-tint px-4 py-3 text-xs font-semibold text-crimson-alert">
                 {errorMsg}
               </div>
             )}
@@ -485,7 +512,7 @@ export default function MotherOnboarding() {
             {authMode === 'returning' && (
               <section className="bento-card animate-fade-slide rounded-[30px] p-5 sm:p-7">
                 <div className="flex items-center gap-3.5">
-                  <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-[#FFEFF2] text-[#E85D75]">
+                  <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-blush-tint text-accent-text">
                     <Phone className="h-5 w-5" />
                   </span>
                   <div>
@@ -510,7 +537,7 @@ export default function MotherOnboarding() {
                       value={loginPhone}
                       onChange={(e) => setLoginPhone(e.target.value)}
                       placeholder="01711-000412"
-                      className="clinical-num h-12 w-full rounded-2xl border border-[#E85D75]/15 bg-[#FFF8F9] px-4 text-sm focus:border-[#E85D75] focus:bg-white focus:outline-none"
+                      className="clinical-num h-12 w-full rounded-2xl border border-rose-coral/15 bg-canvas-sub px-4 text-sm focus:border-rose-coral focus:bg-surface focus:outline-none"
                     />
                   </div>
 
@@ -518,7 +545,7 @@ export default function MotherOnboarding() {
                     <button
                       type="button"
                       onClick={handleReturningSendOtp}
-                      className="touch-target flex min-h-[52px] w-full items-center justify-center gap-2 rounded-full bg-[#E85D75] px-5 text-sm font-bold text-white transition-all hover:bg-[#D64560]"
+                      className="touch-target flex min-h-[52px] w-full items-center justify-center gap-2 rounded-full bg-rose-coral px-5 text-sm font-bold text-white transition-all hover:bg-rose-coral"
                     >
                       <Phone className="h-4 w-4" />
                       <span>{isBn ? 'কোড পাঠান (OTP)' : 'Send OTP Code'}</span>
@@ -526,7 +553,7 @@ export default function MotherOnboarding() {
                   ) : (
                     <div className="bento-blush animate-fade-slide space-y-3.5 rounded-3xl p-4">
                       <div className="flex items-center justify-between text-xs">
-                        <span className="font-bold text-[#E85D75]">
+                        <span className="font-bold text-accent-text">
                           {isBn ? '৪ সংখ্যার পিন কোড দিন' : 'Enter 4-Digit OTP Pin'}
                         </span>
                         <span className="text-ink-muted">
@@ -539,7 +566,7 @@ export default function MotherOnboarding() {
                       <button
                         type="submit"
                         disabled={submitting}
-                        className="touch-target flex min-h-[52px] w-full items-center justify-center gap-2 rounded-full bg-[#E85D75] px-5 text-sm font-bold text-white transition-all hover:bg-[#D64560] disabled:opacity-65"
+                        className="touch-target flex min-h-[52px] w-full items-center justify-center gap-2 rounded-full bg-rose-coral px-5 text-sm font-bold text-white transition-all hover:bg-rose-coral disabled:opacity-65"
                       >
                         {submitting && <Loader2 className="h-4 w-4 animate-spin" />}
                         <span>{isBn ? 'প্রবেশ করুন' : 'Sign In to My Profile'}</span>
@@ -555,7 +582,7 @@ export default function MotherOnboarding() {
               <>
                 <div className="mb-4">
                   <div className="mb-2 flex items-center justify-between text-xs font-bold">
-                    <span className="text-[#E85D75]">
+                    <span className="text-accent-text">
                       {isBn ? `ধাপ ${toBnDigits(step)} / ৩` : `Step ${step} of 3`}
                     </span>
                     <span className="text-ink-muted">
@@ -572,9 +599,9 @@ export default function MotherOnboarding() {
                             : 'Family Safety Link'}
                     </span>
                   </div>
-                  <div className="h-2 w-full overflow-hidden rounded-full bg-white">
+                  <div className="h-2 w-full overflow-hidden rounded-full bg-surface">
                     <div
-                      className="h-full rounded-full bg-[#E85D75] transition-all duration-300"
+                      className="h-full rounded-full bg-rose-coral transition-all duration-300"
                       style={{ width: `${progressPct}%` }}
                     />
                   </div>
@@ -584,7 +611,7 @@ export default function MotherOnboarding() {
                 {step === 1 && (
                   <section className="bento-card animate-fade-slide rounded-[30px] p-5 sm:p-7">
                     <div className="flex items-center gap-3.5">
-                      <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#FFEFF2] text-[#E85D75]">
+                      <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-blush-tint text-accent-text">
                         <UserRound className="h-5 w-5" />
                       </span>
                       <div>
@@ -609,7 +636,7 @@ export default function MotherOnboarding() {
                           value={nameBn}
                           onChange={(e) => setNameBn(e.target.value)}
                           placeholder={isBn ? 'যেমন: তাসলিমা খাতুন' : 'e.g., Taslima Khatun'}
-                          className="h-12 w-full rounded-2xl border border-[#E85D75]/15 bg-[#FFF8F9] px-4 text-sm text-ink-primary focus:border-[#E85D75] focus:bg-white focus:outline-none"
+                          className="h-12 w-full rounded-2xl border border-rose-coral/15 bg-canvas-sub px-4 text-sm text-ink-primary focus:border-rose-coral focus:bg-surface focus:outline-none"
                         />
                       </div>
 
@@ -624,7 +651,7 @@ export default function MotherOnboarding() {
                             max="50"
                             value={age}
                             onChange={(e) => setAge(e.target.value)}
-                            className="clinical-num h-12 w-full rounded-2xl border border-[#E85D75]/15 bg-[#FFF8F9] px-3.5 text-sm focus:border-[#E85D75] focus:bg-white focus:outline-none"
+                            className="clinical-num h-12 w-full rounded-2xl border border-rose-coral/15 bg-canvas-sub px-3.5 text-sm focus:border-rose-coral focus:bg-surface focus:outline-none"
                           />
                         </div>
                         <div className="col-span-2">
@@ -636,7 +663,7 @@ export default function MotherOnboarding() {
                             value={phone}
                             onChange={(e) => setPhone(e.target.value)}
                             placeholder="017XXXXXXXX"
-                            className="clinical-num h-12 w-full rounded-2xl border border-[#E85D75]/15 bg-[#FFF8F9] px-4 text-sm focus:border-[#E85D75] focus:bg-white focus:outline-none"
+                            className="clinical-num h-12 w-full rounded-2xl border border-rose-coral/15 bg-canvas-sub px-4 text-sm focus:border-rose-coral focus:bg-surface focus:outline-none"
                           />
                         </div>
                       </div>
@@ -645,7 +672,7 @@ export default function MotherOnboarding() {
                         <button
                           type="button"
                           onClick={handleSendOtp}
-                          className="touch-target flex min-h-[52px] w-full items-center justify-center gap-2 rounded-full bg-[#E85D75] px-5 text-sm font-bold text-white transition-all hover:bg-[#D64560]"
+                          className="touch-target flex min-h-[52px] w-full items-center justify-center gap-2 rounded-full bg-rose-coral px-5 text-sm font-bold text-white transition-all hover:bg-rose-coral"
                         >
                           <Phone className="h-4 w-4" />
                           <span>{isBn ? 'কোড পাঠান (OTP)' : 'Send OTP Code'}</span>
@@ -653,7 +680,7 @@ export default function MotherOnboarding() {
                       ) : (
                         <div className="bento-blush animate-fade-slide space-y-3.5 rounded-3xl p-4">
                           <div className="flex items-center justify-between text-xs">
-                            <span className="font-bold text-[#E85D75]">
+                            <span className="font-bold text-accent-text">
                               {isBn ? '৪ সংখ্যার OTP কোড লিখুন' : 'Enter 4-Digit OTP Code'}
                             </span>
                             <span className="text-ink-muted">
@@ -666,7 +693,7 @@ export default function MotherOnboarding() {
                           <button
                             type="button"
                             onClick={handleVerifyOtpAndContinue}
-                            className="touch-target flex min-h-[52px] w-full items-center justify-center gap-2 rounded-full bg-[#E85D75] px-5 text-sm font-bold text-white transition-all hover:bg-[#D64560]"
+                            className="touch-target flex min-h-[52px] w-full items-center justify-center gap-2 rounded-full bg-rose-coral px-5 text-sm font-bold text-white transition-all hover:bg-rose-coral"
                           >
                             <span>{isBn ? 'যাচাই করে পরের ধাপে যান' : 'Verify & Continue'}</span>
                             <ArrowRight className="h-4 w-4" />
@@ -681,7 +708,7 @@ export default function MotherOnboarding() {
                 {step === 2 && (
                   <section className="bento-card animate-fade-slide rounded-[30px] p-5 sm:p-7">
                     <div className="flex items-center gap-3.5">
-                      <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#FFF3EC] text-terracotta">
+                      <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-peach-soft text-terracotta">
                         <Calendar className="h-5 w-5" />
                       </span>
                       <div>
@@ -696,13 +723,13 @@ export default function MotherOnboarding() {
                       </div>
                     </div>
 
-                    <div className="mt-5 grid grid-cols-2 gap-1.5 rounded-full border border-[#E85D75]/15 bg-[#FFF8F9] p-1">
+                    <div className="mt-5 grid grid-cols-2 gap-1.5 rounded-full border border-rose-coral/15 bg-canvas-sub p-1">
                       <button
                         type="button"
                         onClick={() => setDateMode('lmp')}
                         className={`min-h-[42px] rounded-full px-2.5 py-2 text-xs font-bold transition-all ${
                           dateMode === 'lmp'
-                            ? 'bg-[#E85D75] text-white'
+                            ? 'bg-rose-coral text-white'
                             : 'text-ink-muted hover:text-ink-primary'
                         }`}
                       >
@@ -713,7 +740,7 @@ export default function MotherOnboarding() {
                         onClick={() => setDateMode('approx')}
                         className={`min-h-[42px] rounded-full px-2.5 py-2 text-xs font-bold transition-all ${
                           dateMode === 'approx'
-                            ? 'bg-[#E85D75] text-white'
+                            ? 'bg-rose-coral text-white'
                             : 'text-ink-muted hover:text-ink-primary'
                         }`}
                       >
@@ -731,7 +758,7 @@ export default function MotherOnboarding() {
                             type="date"
                             value={lmpDate}
                             onChange={(e) => setLmpDate(e.target.value)}
-                            className="clinical-num h-12 w-full rounded-2xl border border-[#E85D75]/15 bg-[#FFF8F9] px-4 text-sm focus:border-[#E85D75] focus:bg-white focus:outline-none"
+                            className="clinical-num h-12 w-full rounded-2xl border border-rose-coral/15 bg-canvas-sub px-4 text-sm focus:border-rose-coral focus:bg-surface focus:outline-none"
                           />
                         </div>
                       ) : (
@@ -740,7 +767,7 @@ export default function MotherOnboarding() {
                             <span className="text-ink-primary">
                               {isBn ? 'আনুমানিক মাস নির্বাচন করুন' : 'Select Approximate Month'}
                             </span>
-                            <span className="text-[#E85D75] font-bold">
+                            <span className="text-accent-text font-bold">
                               {isBn ? `${toBnDigits(approxMonth)} মাস` : `Month ${approxMonth}`}
                             </span>
                           </div>
@@ -753,8 +780,8 @@ export default function MotherOnboarding() {
                                 onClick={() => setApproxMonth(m.month)}
                                 className={`min-h-[42px] rounded-full border text-xs font-bold transition-all ${
                                   approxMonth === m.month
-                                    ? 'border-[#E85D75] bg-[#E85D75] text-white'
-                                    : 'border-[#E85D75]/15 bg-[#FFF8F9] text-ink-primary hover:border-[#E85D75]'
+                                    ? 'border-rose-coral bg-rose-coral text-white'
+                                    : 'border-rose-coral/15 bg-canvas-sub text-ink-primary hover:border-rose-coral'
                                 }`}
                               >
                                 {isBn ? `${m.bn} মাস` : m.en}
@@ -768,7 +795,7 @@ export default function MotherOnboarding() {
                             max="9"
                             value={approxMonth}
                             onChange={(e) => setApproxMonth(Number(e.target.value))}
-                            className="w-full accent-[#E85D75]"
+                            className="w-full accent-teal-brand"
                           />
                         </div>
                       )}
@@ -781,7 +808,7 @@ export default function MotherOnboarding() {
                           size={128}
                         />
                         <div className="min-w-0 flex-1 text-center sm:text-left">
-                          <p className="text-[11px] font-bold text-[#E85D75]">
+                          <p className="text-[11px] font-bold text-accent-text">
                             {isBn ? previewStageMeta.stageLabelBn : previewStageMeta.stageLabelEn}
                           </p>
                           <p className="font-bn-heading mt-0.5 text-base font-bold text-ink-primary">
@@ -804,7 +831,7 @@ export default function MotherOnboarding() {
                           <select
                             value={bloodGroup}
                             onChange={(e) => setBloodGroup(e.target.value)}
-                            className="h-11 w-full rounded-2xl border border-[#E85D75]/15 bg-[#FFF8F9] px-3 text-xs font-semibold focus:border-[#E85D75] focus:bg-white focus:outline-none"
+                            className="h-11 w-full rounded-2xl border border-rose-coral/15 bg-canvas-sub px-3 text-xs font-semibold focus:border-rose-coral focus:bg-surface focus:outline-none"
                           >
                             <option value="জানা নেই">{isBn ? 'জানা নেই' : 'Not known yet'}</option>
                             {['A+', 'A-', 'B+', 'B-', 'O+', 'O-', 'AB+', 'AB-'].map((bg) => (
@@ -823,7 +850,7 @@ export default function MotherOnboarding() {
                             type="text"
                             value={locationBn}
                             onChange={(e) => setLocationBn(e.target.value)}
-                            className="h-11 w-full rounded-2xl border border-[#E85D75]/15 bg-[#FFF8F9] px-3 text-xs font-medium focus:border-[#E85D75] focus:bg-white focus:outline-none"
+                            className="h-11 w-full rounded-2xl border border-rose-coral/15 bg-canvas-sub px-3 text-xs font-medium focus:border-rose-coral focus:bg-surface focus:outline-none"
                           />
                         </div>
                       </div>
@@ -832,14 +859,14 @@ export default function MotherOnboarding() {
                         <button
                           type="button"
                           onClick={() => setStep(1)}
-                          className="min-h-[52px] rounded-full border border-[#E85D75]/20 bg-white px-5 text-sm font-semibold text-ink-primary hover:border-[#E85D75]"
+                          className="min-h-[52px] rounded-full border border-rose-coral/20 bg-surface px-5 text-sm font-semibold text-ink-primary hover:border-rose-coral"
                         >
                           {isBn ? 'পেছনে' : 'Back'}
                         </button>
                         <button
                           type="button"
                           onClick={() => setStep(3)}
-                          className="touch-target flex min-h-[52px] flex-1 items-center justify-center gap-2 rounded-full bg-[#E85D75] px-5 text-sm font-bold text-white transition-all hover:bg-[#D64560]"
+                          className="touch-target flex min-h-[52px] flex-1 items-center justify-center gap-2 rounded-full bg-rose-coral px-5 text-sm font-bold text-white transition-all hover:bg-rose-coral"
                         >
                           <span>{isBn ? 'পরের ধাপে যান' : 'Next Step'}</span>
                           <ArrowRight className="h-4 w-4" />
@@ -853,7 +880,7 @@ export default function MotherOnboarding() {
                 {step === 3 && (
                   <section className="bento-card animate-fade-slide rounded-[30px] p-5 sm:p-7">
                     <div className="flex items-center gap-3.5">
-                      <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#EDF7F4] text-teal-brand">
+                      <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-sage text-teal-brand">
                         <HeartHandshake className="h-5 w-5" />
                       </span>
                       <div>
@@ -887,8 +914,8 @@ export default function MotherOnboarding() {
                               onClick={() => setCaregiverRelation(rel.id)}
                               className={`min-h-[44px] rounded-full border px-2 text-xs font-bold transition-all ${
                                 caregiverRelation === rel.id
-                                  ? 'border-[#E85D75] bg-[#E85D75] text-white'
-                                  : 'border-[#E85D75]/15 bg-[#FFF8F9] text-ink-primary hover:border-[#E85D75]'
+                                  ? 'border-rose-coral bg-rose-coral text-white'
+                                  : 'border-rose-coral/15 bg-canvas-sub text-ink-primary hover:border-rose-coral'
                               }`}
                             >
                               {isBn ? rel.bn : rel.en}
@@ -906,7 +933,7 @@ export default function MotherOnboarding() {
                           value={caregiverName}
                           onChange={(e) => setCaregiverName(e.target.value)}
                           placeholder={isBn ? 'যেমন: মোস্তফা কামাল' : 'e.g., Mostafa Kamal'}
-                          className="h-12 w-full rounded-2xl border border-[#E85D75]/15 bg-[#FFF8F9] px-4 text-sm focus:border-[#E85D75] focus:bg-white focus:outline-none"
+                          className="h-12 w-full rounded-2xl border border-rose-coral/15 bg-canvas-sub px-4 text-sm focus:border-rose-coral focus:bg-surface focus:outline-none"
                         />
                       </div>
 
@@ -919,7 +946,7 @@ export default function MotherOnboarding() {
                           value={caregiverPhone}
                           onChange={(e) => setCaregiverPhone(e.target.value)}
                           placeholder="018XXXXXXXX"
-                          className="clinical-num h-12 w-full rounded-2xl border border-[#E85D75]/15 bg-[#FFF8F9] px-4 text-sm focus:border-[#E85D75] focus:bg-white focus:outline-none"
+                          className="clinical-num h-12 w-full rounded-2xl border border-rose-coral/15 bg-canvas-sub px-4 text-sm focus:border-rose-coral focus:bg-surface focus:outline-none"
                         />
                       </div>
 
@@ -941,14 +968,14 @@ export default function MotherOnboarding() {
                         <button
                           type="button"
                           onClick={() => setStep(2)}
-                          className="min-h-[54px] rounded-full border border-[#E85D75]/20 bg-white px-5 text-sm font-semibold text-ink-primary"
+                          className="min-h-[54px] rounded-full border border-rose-coral/20 bg-surface px-5 text-sm font-semibold text-ink-primary"
                         >
                           {isBn ? 'পেছনে' : 'Back'}
                         </button>
                         <button
                           type="submit"
                           disabled={submitting}
-                          className="touch-target flex min-h-[54px] flex-1 items-center justify-center gap-2 rounded-full bg-[#E85D75] px-5 text-sm font-bold text-white transition-all hover:bg-[#D64560] disabled:opacity-65"
+                          className="touch-target flex min-h-[54px] flex-1 items-center justify-center gap-2 rounded-full bg-rose-coral px-5 text-sm font-bold text-white transition-all hover:bg-rose-coral disabled:opacity-65"
                         >
                           {submitting ? (
                             <Loader2 className="h-4 w-4 animate-spin" />
@@ -974,7 +1001,7 @@ export default function MotherOnboarding() {
                 type="button"
                 disabled={submitting}
                 onClick={handleDemoShortcut}
-                className="font-bn-body text-xs font-bold text-[#E85D75] hover:underline"
+                className="font-bn-body text-xs font-bold text-accent-text hover:underline"
               >
                 {isBn
                   ? 'অ্যাকাউন্ট না খুলে ডেমো দেখতে চান? সামিয়া আপার প্রোফাইলে প্রবেশ করুন →'

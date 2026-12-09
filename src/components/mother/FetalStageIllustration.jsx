@@ -1,6 +1,6 @@
 import { useApp } from '../../context/AppContext';
-import babyWombImg from '../../assets/illustrations/baby-womb.jpg';
-import newbornPeaceImg from '../../assets/illustrations/newborn-peace.jpg';
+import babyWombImg from '../../assets/illustrations/baby-womb.png';
+import newbornPeaceImg from '../../assets/illustrations/newborn-peace.png';
 
 export function getStageMeta({ weeks = 24, isNewborn = false, condition = 'GREEN' } = {}) {
   const w = Number(weeks) || 24;
@@ -32,23 +32,23 @@ export function getStageMeta({ weeks = 24, isNewborn = false, condition = 'GREEN
 
   const conditionStyles = {
     GREEN: {
-      stroke: '#0F766E',
-      auraFill: '#0F766E',
-      bgTint: '#F4FAF8',
+      stroke: 'rgb(var(--mp-accent))',
+      auraFill: 'rgb(var(--mp-accent))',
+      bgTint: 'rgb(var(--mp-tint-sage))',
       badgeBn: 'সব স্বাভাবিক',
       badgeEn: 'Stable Condition',
     },
     YELLOW: {
-      stroke: '#E07A5F',
-      auraFill: '#E07A5F',
-      bgTint: '#FDF5F1',
+      stroke: 'rgb(var(--mp-amber))',
+      auraFill: 'rgb(var(--mp-amber))',
+      bgTint: 'rgb(var(--mp-tint-amber))',
       badgeBn: 'বিশেষ যত্ন প্রয়োজন',
       badgeEn: 'Needs Attention',
     },
     RED: {
-      stroke: '#DC2626',
-      auraFill: '#DC2626',
-      bgTint: '#FEF2F2',
+      stroke: 'rgb(var(--mp-crimson))',
+      auraFill: 'rgb(var(--mp-crimson))',
+      bgTint: 'rgb(var(--mp-tint-crimson))',
       badgeBn: 'জরুরি সতর্কতা',
       badgeEn: 'Urgent Attention',
     },
@@ -119,7 +119,7 @@ export default function FetalStageIllustration({
           cx="60"
           cy="60"
           r={radius}
-          stroke="#E9E3D9"
+          stroke="rgb(var(--mp-border))"
           strokeWidth="3.5"
         />
         <circle
@@ -149,7 +149,7 @@ export default function FetalStageIllustration({
           src={isNewborn ? newbornPeaceImg : babyWombImg}
           alt=""
           aria-hidden="true"
-          className="h-full w-full select-none object-contain mix-blend-multiply"
+          className="h-full w-full select-none object-contain"
         />
       </div>
 

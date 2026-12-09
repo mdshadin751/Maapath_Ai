@@ -204,7 +204,7 @@ export default function MotherDashboard() {
     <MotherLayout>
       {(showCaregiverInfo || showProfileSwitcher) && (
         <div
-          className="fixed inset-0 z-10 bg-ink-primary/10 sm:bg-transparent"
+          className="fixed inset-0 z-10 bg-black/35 sm:bg-transparent"
           aria-hidden="true"
           onClick={() => {
             setShowCaregiverInfo(false);
@@ -217,7 +217,7 @@ export default function MotherDashboard() {
         {/* Zone 1: Warm Human Greeting + Profile & Caregiver Pill */}
         <section className="relative z-20 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
           <div>
-            <p className="text-xs font-bold tracking-wide text-[#E85D75]">
+            <p className="text-xs font-bold tracking-wide text-accent-text">
               {getTimeGreeting(isBn)}
             </p>
             <h1 className="font-bn-heading mt-0.5 text-2xl font-bold text-ink-primary sm:text-3xl">
@@ -238,7 +238,7 @@ export default function MotherDashboard() {
                   setShowCaregiverInfo((prev) => !prev);
                 }}
                 aria-expanded={showCaregiverInfo}
-                className="inline-flex min-h-[38px] items-center gap-2 rounded-full border border-teal-brand/20 bg-white px-3.5 py-1.5 text-xs font-semibold text-teal-brand shadow-hairline transition-all hover:border-teal-brand active:scale-[0.97]"
+                className="inline-flex min-h-[38px] items-center gap-2 rounded-full border border-teal-brand/20 bg-surface px-3.5 py-1.5 text-xs font-semibold text-teal-brand shadow-hairline transition-all hover:border-teal-brand active:scale-[0.97]"
               >
                 <span className="h-2 w-2 rounded-full bg-teal-brand animate-heartbeat" aria-hidden="true" />
                 <span>{caregiverBadge}</span>
@@ -270,7 +270,7 @@ export default function MotherDashboard() {
                   setShowProfileSwitcher((prev) => !prev);
                 }}
                 aria-expanded={showProfileSwitcher}
-                className="inline-flex min-h-[38px] items-center gap-1 rounded-full border border-[#E85D75]/15 bg-white px-3.5 py-1.5 text-xs font-semibold text-ink-primary shadow-hairline transition-all hover:border-[#E85D75]"
+                className="inline-flex min-h-[38px] items-center gap-1 rounded-full border border-rose-coral/15 bg-surface px-3.5 py-1.5 text-xs font-semibold text-ink-primary shadow-hairline transition-all hover:border-rose-coral"
               >
                 <span>{isBn ? 'অ্যাকাউন্ট বদল' : 'Switch'}</span>
                 <ChevronDown className="h-3.5 w-3.5 text-ink-muted" />
@@ -294,8 +294,8 @@ export default function MotherDashboard() {
                           }}
                           className={`flex w-full items-center justify-between rounded-xl px-2.5 py-2 text-left text-xs transition-colors ${
                             isCurrent
-                              ? 'bg-[#FFEFF2] font-bold text-[#E85D75]'
-                              : 'text-ink-primary hover:bg-[#FFF8F9]'
+                              ? 'bg-blush-tint font-bold text-accent-text'
+                              : 'text-ink-primary hover:bg-canvas-sub'
                           }`}
                         >
                           <span className="truncate">
@@ -314,7 +314,7 @@ export default function MotherDashboard() {
                     <Link
                       to="/mother/onboarding"
                       onClick={() => setShowProfileSwitcher(false)}
-                      className="flex w-full items-center gap-1.5 rounded-xl px-2.5 py-2 text-xs font-bold text-[#E85D75] hover:bg-[#FFEFF2]/60"
+                      className="flex w-full items-center gap-1.5 rounded-xl px-2.5 py-2 text-xs font-bold text-accent-text hover:bg-blush-tint/60"
                     >
                       <UserPlus className="h-3.5 w-3.5" />
                       <span>{isBn ? '+ নতুন মা অ্যাকাউন্ট' : '+ Register Mother'}</span>
@@ -336,7 +336,7 @@ export default function MotherDashboard() {
               type="button"
               onClick={() => navigate('/mother/chat')}
               aria-label={isBn ? 'মুখে বলে কথা বলুন' : 'Speak by voice'}
-              className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#E85D75] text-white transition-transform hover:scale-105 hover:bg-[#D64560] active:scale-95"
+              className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-rose-coral text-white transition-transform hover:scale-105 hover:bg-rose-coral active:scale-95"
             >
               <Mic className="h-5 w-5" />
             </button>
@@ -356,7 +356,7 @@ export default function MotherDashboard() {
             <button
               type="submit"
               aria-label={isBn ? 'জিজ্ঞেস করুন' : 'Ask'}
-              className="inline-flex h-11 shrink-0 items-center gap-1.5 rounded-full bg-ink-primary px-4 text-xs font-bold text-white transition-all hover:bg-[#E85D75] active:scale-95 sm:px-5"
+              className="inline-flex h-11 shrink-0 items-center gap-1.5 rounded-full bg-teal-brand px-4 text-xs font-bold text-white transition-all hover:bg-rose-coral active:scale-95 sm:px-5"
             >
               <span className="hidden sm:inline">{isBn ? 'জিজ্ঞেস করুন' : 'Ask'}</span>
               <SendHorizontal className="h-4 w-4" />
@@ -370,7 +370,7 @@ export default function MotherDashboard() {
               onClick={() =>
                 handleQuickAsk('আজ আমার কী কী পুষ্টিকর খাবার খাওয়া উচিত?', 'What nutritious foods should I eat today?')
               }
-              className="shrink-0 rounded-full bg-[#FFF8F9] px-3.5 py-1.5 text-xs font-semibold text-ink-primary transition-colors hover:bg-[#FFEFF2] hover:text-[#E85D75]"
+              className="shrink-0 rounded-full bg-canvas-sub px-3.5 py-1.5 text-xs font-semibold text-ink-primary transition-colors hover:bg-blush-tint hover:text-accent-text"
             >
               {isBn ? 'আজ কী খাব?' : 'What to eat today?'}
             </button>
@@ -379,21 +379,21 @@ export default function MotherDashboard() {
               onClick={() =>
                 handleQuickAsk('কোমর ব্যথা ও পা হালকা ফুলে গেলে কী করব?', 'What to do for mild back pain?')
               }
-              className="shrink-0 rounded-full bg-[#FFF8F9] px-3.5 py-1.5 text-xs font-semibold text-ink-primary transition-colors hover:bg-[#FFEFF2] hover:text-[#E85D75]"
+              className="shrink-0 rounded-full bg-canvas-sub px-3.5 py-1.5 text-xs font-semibold text-ink-primary transition-colors hover:bg-blush-tint hover:text-accent-text"
             >
               {isBn ? 'কোমর ব্যথা হলে?' : 'Back pain relief?'}
             </button>
             <button
               type="button"
               onClick={() => setMentalHealthOpen(true)}
-              className="shrink-0 rounded-full bg-[#FFF3EC] px-3.5 py-1.5 text-xs font-semibold text-ink-primary transition-colors hover:text-[#E85D75]"
+              className="shrink-0 rounded-full bg-peach-soft px-3.5 py-1.5 text-xs font-semibold text-ink-primary transition-colors hover:text-accent-text"
             >
               {isBn ? 'মন অস্থির লাগছে' : 'Feeling anxious'}
             </button>
             <button
               type="button"
               onClick={() => setCheckerOpen(true)}
-              className="shrink-0 rounded-full bg-[#FEF2F2] px-3.5 py-1.5 text-xs font-bold text-crimson-alert transition-colors hover:bg-crimson-alert hover:text-white"
+              className="shrink-0 rounded-full bg-crimson-tint px-3.5 py-1.5 text-xs font-bold text-crimson-alert transition-colors hover:bg-crimson-alert hover:text-white"
             >
               {isBn ? 'জরুরি বিপদচিহ্ন যাচাই' : 'Check danger signs'}
             </button>
@@ -434,7 +434,7 @@ export default function MotherDashboard() {
                 <button
                   type="button"
                   onClick={() => toggleNewbornMode(!isNewbornMode)}
-                  className="rounded-full bg-white px-3 py-1 text-[11px] font-bold text-[#E85D75] shadow-hairline transition-all hover:bg-[#FFEFF2] active:scale-95"
+                  className="rounded-full bg-surface px-3 py-1 text-[11px] font-bold text-accent-text shadow-hairline transition-all hover:bg-blush-tint active:scale-95"
                 >
                   {isNewbornMode
                     ? isBn
@@ -465,7 +465,7 @@ export default function MotherDashboard() {
                       : 'Newborn & Postpartum Care'
                     : monthHeading}
                 </h2>
-                <p className="clinical-num mt-0.5 text-xs font-bold text-[#E85D75]">
+                <p className="clinical-num mt-0.5 text-xs font-bold text-accent-text">
                   {isNewbornMode
                     ? isBn
                       ? 'মায়ের বিশ্রাম ও জন্ম-পরবর্তী টিকা'
@@ -482,8 +482,8 @@ export default function MotherDashboard() {
               </div>
 
               {/* Integrated Typographic Vitals Strip (Zero extra stacked boxes) */}
-              <div className="mt-5 rounded-2xl bg-white/90 px-4 py-3 shadow-hairline">
-                <div className="grid grid-cols-2 divide-x divide-[#F2E4E7]">
+              <div className="mt-5 rounded-2xl bg-surface/90 px-4 py-3 shadow-hairline">
+                <div className="grid grid-cols-2 divide-x divide-border-warm">
                   <div className="pr-3">
                     <p className="text-[11px] font-medium text-ink-muted">
                       {isBn ? 'সর্বশেষ রক্তচাপ' : 'Last Recorded BP'}
@@ -528,13 +528,13 @@ export default function MotherDashboard() {
                     )}
                   </div>
                 </div>
-                <p className="mt-1.5 border-t border-[#F4ECEE] pt-1.5 text-[10px] text-ink-muted">
+                <p className="mt-1.5 border-t border-border-warm pt-1.5 text-[10px] text-ink-muted">
                   {vitalsDateLabel}
                 </p>
               </div>
 
               {/* Next Checkup Inline Strip */}
-              <div className="mt-3 flex items-center justify-between rounded-2xl bg-[#EDF7F4] px-4 py-2.5 text-xs">
+              <div className="mt-3 flex items-center justify-between rounded-2xl bg-sage px-4 py-2.5 text-xs">
                 <span className="inline-flex items-center gap-1.5 font-semibold text-teal-brand">
                   <Calendar className="h-3.5 w-3.5 shrink-0" />
                   <span className="truncate">
@@ -553,7 +553,7 @@ export default function MotherDashboard() {
             {uploadedMedicines.length > 0 && (
               <section className="animate-fade-slide bento-card rounded-[26px] p-4">
                 <div className="flex items-center gap-2.5">
-                  <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#FFEFF2] text-[#E85D75]">
+                  <span className="flex h-8 w-8 items-center justify-center rounded-full bg-blush-tint text-accent-text">
                     <Pill className="h-4 w-4" />
                   </span>
                   <div>
@@ -571,7 +571,7 @@ export default function MotherDashboard() {
                   {uploadedMedicines.map((med, idx) => (
                     <li
                       key={`${med.name}-${idx}`}
-                      className="rounded-2xl bg-[#FFF8F9] px-3.5 py-2 text-xs"
+                      className="rounded-2xl bg-canvas-sub px-3.5 py-2 text-xs"
                     >
                       <p className="font-en font-bold text-ink-primary">{med.name}</p>
                       <p className="font-bn-body mt-0.5 text-ink-muted">
@@ -597,10 +597,10 @@ export default function MotherDashboard() {
                   className="group animate-fade-slide bento-card card-interactive flex min-h-[144px] flex-col justify-between rounded-[28px] p-4 text-left sm:min-h-[156px] sm:p-5"
                 >
                   <div className="flex w-full items-center justify-between">
-                    <span className="flex h-12 w-12 items-center justify-center rounded-full bg-[#FFEFF2] text-[#E85D75] transition-transform duration-300 group-hover:scale-110 group-hover:-rotate-3">
+                    <span className="flex h-12 w-12 items-center justify-center rounded-full bg-blush-tint text-accent-text transition-transform duration-300 group-hover:scale-110 group-hover:-rotate-3">
                       <Mic className="h-5 w-5" />
                     </span>
-                    <ArrowRight className="h-4 w-4 text-ink-muted transition-transform duration-300 group-hover:translate-x-1 group-hover:text-[#E85D75]" />
+                    <ArrowRight className="h-4 w-4 text-ink-muted transition-transform duration-300 group-hover:translate-x-1 group-hover:text-accent-text" />
                   </div>
                   <div className="mt-3">
                     <p className="font-bn-heading text-base font-bold text-ink-primary sm:text-lg">
@@ -620,7 +620,7 @@ export default function MotherDashboard() {
                   className="group animate-fade-slide bento-card card-interactive flex min-h-[144px] flex-col justify-between rounded-[28px] border-crimson-alert/20 p-4 text-left sm:min-h-[156px] sm:p-5"
                 >
                   <div className="flex w-full items-center justify-between">
-                    <span className="flex h-12 w-12 items-center justify-center rounded-full bg-[#FEECEC] text-crimson-alert transition-transform duration-300 group-hover:scale-110 group-hover:rotate-3">
+                    <span className="flex h-12 w-12 items-center justify-center rounded-full bg-crimson-tint text-crimson-alert transition-transform duration-300 group-hover:scale-110 group-hover:rotate-3">
                       <ShieldAlert className="h-5 w-5" />
                     </span>
                     <ArrowRight className="h-4 w-4 text-ink-muted transition-transform duration-300 group-hover:translate-x-1 group-hover:text-crimson-alert" />
@@ -643,7 +643,7 @@ export default function MotherDashboard() {
                   className="group animate-fade-slide bento-card card-interactive flex min-h-[144px] flex-col justify-between rounded-[28px] p-4 text-left sm:min-h-[156px] sm:p-5"
                 >
                   <div className="flex w-full items-center justify-between">
-                    <span className="flex h-12 w-12 items-center justify-center rounded-full bg-[#FFF3EC] text-terracotta transition-transform duration-300 group-hover:scale-110 group-hover:-rotate-3">
+                    <span className="flex h-12 w-12 items-center justify-center rounded-full bg-peach-soft text-terracotta transition-transform duration-300 group-hover:scale-110 group-hover:-rotate-3">
                       <Camera className="h-5 w-5" />
                     </span>
                     <ArrowRight className="h-4 w-4 text-ink-muted transition-transform duration-300 group-hover:translate-x-1 group-hover:text-terracotta" />
@@ -666,7 +666,7 @@ export default function MotherDashboard() {
                   className="group animate-fade-slide bento-card card-interactive flex min-h-[144px] flex-col justify-between rounded-[28px] p-4 text-left sm:min-h-[156px] sm:p-5"
                 >
                   <div className="flex w-full items-center justify-between">
-                    <span className="flex h-12 w-12 items-center justify-center rounded-full bg-[#EDF7F4] text-teal-brand transition-transform duration-300 group-hover:scale-110 group-hover:rotate-3">
+                    <span className="flex h-12 w-12 items-center justify-center rounded-full bg-sage text-teal-brand transition-transform duration-300 group-hover:scale-110 group-hover:rotate-3">
                       <Calendar className="h-5 w-5" />
                     </span>
                     <ArrowRight className="h-4 w-4 text-ink-muted transition-transform duration-300 group-hover:translate-x-1 group-hover:text-teal-brand" />
@@ -692,7 +692,7 @@ export default function MotherDashboard() {
               {/* Bento Widget 1: Interactive 1-Tap Hydration */}
               <div className="bento-mint flex flex-col justify-between rounded-[26px] p-4">
                 <div className="flex items-center justify-between">
-                  <span className="flex h-9 w-9 items-center justify-center rounded-full bg-white text-teal-brand shadow-hairline">
+                  <span className="flex h-9 w-9 items-center justify-center rounded-full bg-surface text-teal-brand shadow-hairline">
                     <Droplets className="h-4 w-4" />
                   </span>
                   <span className="clinical-num text-sm font-bold text-teal-brand">
@@ -704,9 +704,9 @@ export default function MotherDashboard() {
                   <p className="font-bn-heading text-sm font-bold text-ink-primary">
                     {isBn ? 'নিরাপদ পানি' : 'Daily Water'}
                   </p>
-                  <div className="mt-2 h-1.5 w-full overflow-hidden rounded-full bg-white">
+                  <div className="mt-2 h-1.5 w-full overflow-hidden rounded-full bg-surface">
                     <div
-                      className="h-full rounded-full bg-teal-brand transition-all duration-500"
+                      className="h-full rounded-full bg-rose-coral transition-all duration-500"
                       style={{ width: `${Math.round((waterGlasses / 8) * 100)}%` }}
                     />
                   </div>
@@ -727,7 +727,7 @@ export default function MotherDashboard() {
                       type="button"
                       onClick={() => handleSetWaterGlasses(waterGlasses - 1)}
                       aria-label={isBn ? '১ গ্লাস কমান' : 'Decrease 1 glass'}
-                      className="flex h-8 w-8 items-center justify-center rounded-full bg-white text-xs font-bold text-ink-muted hover:text-ink-primary"
+                      className="flex h-8 w-8 items-center justify-center rounded-full bg-surface text-xs font-bold text-ink-muted hover:text-ink-primary"
                     >
                       −
                     </button>
@@ -742,10 +742,10 @@ export default function MotherDashboard() {
                 className="group bento-card card-interactive flex flex-col justify-between rounded-[26px] p-4 text-left"
               >
                 <div className="flex w-full items-center justify-between">
-                  <span className="flex h-9 w-9 items-center justify-center rounded-full bg-[#FFEFF2] text-[#E85D75] transition-transform duration-300 group-hover:scale-110">
+                  <span className="flex h-9 w-9 items-center justify-center rounded-full bg-blush-tint text-accent-text transition-transform duration-300 group-hover:scale-110">
                     <Footprints className="h-4 w-4" />
                   </span>
-                  <span className="clinical-num text-sm font-bold text-[#E85D75]">
+                  <span className="clinical-num text-sm font-bold text-accent-text">
                     {formatNum(todayKicks, isBn)}/{formatNum(10, isBn)}
                   </span>
                 </div>
@@ -754,15 +754,15 @@ export default function MotherDashboard() {
                   <p className="font-bn-heading text-sm font-bold text-ink-primary">
                     {isBn ? 'বাচ্চার নড়াচড়া' : 'Baby Kicks'}
                   </p>
-                  <div className="mt-2 h-1.5 w-full overflow-hidden rounded-full bg-[#FFF8F9]">
+                  <div className="mt-2 h-1.5 w-full overflow-hidden rounded-full bg-canvas-sub">
                     <div
-                      className="h-full rounded-full bg-[#E85D75] transition-all duration-500"
+                      className="h-full rounded-full bg-rose-coral transition-all duration-500"
                       style={{ width: `${Math.min(100, todayKicks * 10)}%` }}
                     />
                   </div>
                 </div>
 
-                <p className="mt-3 text-xs font-bold text-[#E85D75]">
+                <p className="mt-3 text-xs font-bold text-accent-text">
                   {isBn ? 'গুনতে ট্যাপ করুন →' : 'Tap to count →'}
                 </p>
               </button>
@@ -777,7 +777,7 @@ export default function MotherDashboard() {
                   <button
                     type="button"
                     onClick={() => setDietPlannerOpen(true)}
-                    className="flex w-full items-center justify-between rounded-2xl bg-[#EDF7F4] px-3 py-2.5 text-left text-xs font-bold text-teal-brand transition-all hover:brightness-95 active:scale-95"
+                    className="flex w-full items-center justify-between rounded-2xl bg-sage px-3 py-2.5 text-left text-xs font-bold text-teal-brand transition-all hover:brightness-95 active:scale-95"
                   >
                     <span className="inline-flex items-center gap-2">
                       <Utensils className="h-3.5 w-3.5 shrink-0" />
@@ -789,7 +789,7 @@ export default function MotherDashboard() {
                   <button
                     type="button"
                     onClick={() => setMentalHealthOpen(true)}
-                    className="flex w-full items-center justify-between rounded-2xl bg-[#FFF8F9] px-3 py-2.5 text-left text-xs font-bold text-[#E85D75] transition-all hover:bg-[#FFEFF2] active:scale-95"
+                    className="flex w-full items-center justify-between rounded-2xl bg-canvas-sub px-3 py-2.5 text-left text-xs font-bold text-accent-text transition-all hover:bg-blush-tint active:scale-95"
                   >
                     <span className="inline-flex items-center gap-2">
                       <Heart className="h-3.5 w-3.5 shrink-0" />
@@ -817,16 +817,16 @@ export default function MotherDashboard() {
               <button
                 type="button"
                 onClick={() => setSmartCardOpen(true)}
-                className="inline-flex items-center gap-2 rounded-full bg-[#FFF8F9] px-3.5 py-2 text-xs font-bold text-ink-primary transition-colors hover:bg-[#FFEFF2] hover:text-[#E85D75] active:scale-95"
+                className="inline-flex items-center gap-2 rounded-full bg-canvas-sub px-3.5 py-2 text-xs font-bold text-ink-primary transition-colors hover:bg-blush-tint hover:text-accent-text active:scale-95"
               >
-                <QrCode className="h-4 w-4 text-[#E85D75]" />
+                <QrCode className="h-4 w-4 text-accent-text" />
                 <span>{isBn ? 'স্মার্ট কার্ড ও রক্তদাতা' : 'Smart Card & Blood'}</span>
               </button>
 
               <button
                 type="button"
                 onClick={() => setAmbulanceSosOpen(true)}
-                className="inline-flex items-center gap-2 rounded-full bg-[#FEF2F2] px-3.5 py-2 text-xs font-bold text-crimson-alert transition-colors hover:bg-crimson-alert hover:text-white active:scale-95"
+                className="inline-flex items-center gap-2 rounded-full bg-crimson-tint px-3.5 py-2 text-xs font-bold text-crimson-alert transition-colors hover:bg-crimson-alert hover:text-white active:scale-95"
               >
                 <Ambulance className="h-4 w-4" />
                 <span>{isBn ? '১-ট্যাপ অ্যাম্বুলেন্স' : '1-Tap Ambulance'}</span>
@@ -834,7 +834,7 @@ export default function MotherDashboard() {
 
               <Link
                 to="/guide"
-                className="inline-flex items-center gap-1.5 rounded-full bg-[#EDF7F4] px-3.5 py-2 text-xs font-bold text-teal-brand transition-colors hover:bg-teal-brand hover:text-white active:scale-95"
+                className="inline-flex items-center gap-1.5 rounded-full bg-sage px-3.5 py-2 text-xs font-bold text-teal-brand transition-colors hover:bg-teal-brand hover:text-white active:scale-95"
               >
                 <BookOpen className="h-3.5 w-3.5" />
                 <span>{isBn ? 'পূর্ণ গাইড' : 'Full Guide'}</span>

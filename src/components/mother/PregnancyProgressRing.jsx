@@ -35,7 +35,7 @@ export default function PregnancyProgressRing({ weeks = 24, totalWeeks = 40, siz
           cy={size / 2}
           r={radius}
           fill="none"
-          stroke="#EDE9E0"
+          stroke="rgb(var(--mp-border))"
           strokeWidth={strokeWidth}
         />
         {/* Deep Healing Teal Progress Stroke */}
@@ -44,7 +44,7 @@ export default function PregnancyProgressRing({ weeks = 24, totalWeeks = 40, siz
           cy={size / 2}
           r={radius}
           fill="none"
-          stroke="#0F766E"
+          stroke="rgb(var(--mp-accent))"
           strokeWidth={strokeWidth}
           strokeLinecap="round"
           strokeDasharray={circumference}

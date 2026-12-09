@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowLeft, BarChart3, Cpu, ShieldCheck, Stethoscope } from 'lucide-react';
+import { ArrowLeft, BarChart3, Cpu, Moon, ShieldCheck, Stethoscope, Sun } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import {
   getAiOpsStatus,
@@ -15,7 +15,7 @@ import AiOpsTab from '../components/admin/AiOpsTab';
 import PilotAnalyticsTab from '../components/admin/PilotAnalyticsTab';
 
 export default function AdminCommandCenter() {
-  const { language, toggleLanguage } = useApp();
+  const { language, toggleLanguage, theme, toggleTheme } = useApp();
   const isBn = language === 'bn';
 
   const [activeTab, setActiveTab] = useState('doctor');
@@ -103,19 +103,19 @@ export default function AdminCommandCenter() {
   return (
     <div className="mother-canvas min-h-screen text-ink-primary">
       {/* Top Clinical Command Header */}
-      <header className="sticky top-0 z-30 border-b border-[#E85D75]/12 bg-[#FFF8F9]/90 backdrop-blur-md">
+      <header className="sticky top-0 z-30 border-b border-rose-coral/12 bg-alabaster/90 backdrop-blur-md">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-4 py-3 sm:px-6">
           <div className="flex items-center gap-3">
             <Link
               to="/"
               aria-label={isBn ? 'হোমে ফিরে যান' : 'Back to landing'}
-              className="flex h-9 w-9 items-center justify-center rounded-full border border-[#E85D75]/15 bg-white text-ink-primary hover:border-[#E85D75] hover:text-[#E85D75]"
+              className="flex h-9 w-9 items-center justify-center rounded-full border border-rose-coral/15 bg-surface text-ink-primary hover:border-rose-coral hover:text-accent-text"
             >
               <ArrowLeft className="h-4 w-4" />
             </Link>
             <div>
               <p className="font-bn-heading text-sm font-bold text-ink-primary sm:text-base">
-                <span className="font-en text-[#E85D75]">MaaPath</span> ·{' '}
+                <span className="font-en text-accent-text">MaaPath</span> ·{' '}
                 {isBn ? 'ক্লিনিক্যাল ও AI কমান্ড সেন্টার' : 'Clinical & AI Command Center'}
               </p>
               <p className="text-xs text-ink-muted">
@@ -127,23 +127,44 @@ export default function AdminCommandCenter() {
           </div>
 
           <div className="flex flex-wrap items-center gap-2">
-            <span className="hidden items-center gap-1.5 rounded-full border border-teal-brand/20 bg-[#EDF7F4] px-3 py-1 text-xs font-semibold text-teal-brand sm:inline-flex">
+            <span className="hidden items-center gap-1.5 rounded-full border border-teal-brand/20 bg-sage px-3 py-1 text-xs font-semibold text-teal-brand sm:inline-flex">
               <ShieldCheck className="h-3.5 w-3.5" />
               Deterministic Safety: Active
             </span>
 
-            <span className="clinical-num rounded-full border border-[#E85D75]/15 bg-white px-2.5 py-1 text-[11px] font-bold text-ink-muted">
+            <span className="clinical-num rounded-full border border-rose-coral/15 bg-surface px-2.5 py-1 text-[11px] font-bold text-ink-muted">
               {USE_MOCK_DATA ? 'Mock Mode' : 'Live API'}
             </span>
 
             <button
               type="button"
-              onClick={toggleLanguage}
-              className="inline-flex h-9 items-center rounded-full border border-[#E85D75]/15 bg-white px-3.5 text-xs font-semibold text-ink-primary hover:border-[#E85D75]"
+              onClick={toggleTheme}
+              aria-label={
+                theme === 'dark'
+                  ? isBn
+                    ? 'হোয়াইট মোডে দেখুন'
+                    : 'Switch to light mode'
+                  : isBn
+                    ? 'ডার্ক মোডে দেখুন'
+                    : 'Switch to dark mode'
+              }
+              className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-border-warm bg-surface text-terracotta transition-all hover:border-rose-coral"
             >
-              <span className={isBn ? 'text-[#E85D75]' : 'text-ink-muted'}>বাংলা</span>
+              {theme === 'dark' ? (
+                <Sun className="h-4 w-4" />
+              ) : (
+                <Moon className="h-4 w-4 text-ink-primary" />
+              )}
+            </button>
+
+            <button
+              type="button"
+              onClick={toggleLanguage}
+              className="inline-flex h-9 items-center rounded-full border border-rose-coral/15 bg-surface px-3.5 text-xs font-semibold text-ink-primary hover:border-rose-coral"
+            >
+              <span className={isBn ? 'text-accent-text' : 'text-ink-muted'}>বাংলা</span>
               <span className="mx-1.5 text-border-warm">/</span>
-              <span className={!isBn ? 'font-en text-[#E85D75]' : 'font-en text-ink-muted'}>
+              <span className={!isBn ? 'font-en text-accent-text' : 'font-en text-ink-muted'}>
                 EN
               </span>
             </button>
@@ -151,7 +172,7 @@ export default function AdminCommandCenter() {
         </div>
 
         {/* 3 Clean Pill Tabs */}
-        <div className="border-t border-[#E85D75]/10 bg-white/75">
+        <div className="border-t border-border-warm bg-surface/75">
           <div className="mx-auto flex max-w-6xl gap-2 overflow-x-auto px-4 py-2.5 sm:px-6 no-scrollbar">
             {tabs.map((tab) => {
               const Icon = tab.icon;
@@ -163,8 +184,8 @@ export default function AdminCommandCenter() {
                   onClick={() => setActiveTab(tab.id)}
                   className={`inline-flex min-h-[40px] shrink-0 items-center gap-2 rounded-full border px-4 py-1.5 text-xs font-bold transition-all sm:text-sm ${
                     active
-                      ? 'border-[#E85D75] bg-[#E85D75] text-white'
-                      : 'border-[#E85D75]/15 bg-white text-ink-primary hover:border-[#E85D75]'
+                      ? 'border-rose-coral bg-teal-brand text-white'
+                      : 'border-rose-coral/15 bg-surface text-ink-primary hover:border-rose-coral'
                   }`}
                 >
                   <Icon className="h-4 w-4" />
