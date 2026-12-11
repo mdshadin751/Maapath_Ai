@@ -1,0 +1,41 @@
+{
+  "source_doc": "DGHS Bangladesh National Maternal Health Standard Operating Procedures (SOP 2023)",
+  "chunks": [
+    {
+      "chunk_id": "dghs_three_delays",
+      "section": "Section 1.1 · Eliminating the Three Delays in Bangladesh",
+      "page": 8,
+      "category": "protocol_overview",
+      "language": "bilingual",
+      "keywords": ["Three Delays", "delay", "referral", "16263", "সাভার", "রেফারেল", "১৬২৬৩"],
+      "content": "DGHS Maternal Health SOP prioritizes eliminating the Three Delays: (1) delay in deciding to seek care through early danger-sign recognition by mothers and husbands, (2) delay in reaching an Emergency Obstetric and Newborn Care (EmONC) facility via pre-arranged transport, and (3) delay in receiving care at Upazila Health Complexes (UHC) or District Hospitals through structured digital referrals. National Health Helpline 16263 operates 24/7. বাংলা নির্দেশিকা: বিপদচিহ্ন চেনা, আগে থেকে গাড়ি ও রক্তদাতা ঠিক রাখা এবং ১৬২৬৩ হেল্পলাইন বা উপজেলা স্বাস্থ্য কমপ্লেক্সে দ্রুত রেফারেলের মাধ্যমে মাতৃমৃত্যুর ঝুঁকি কমানো যায়।"
+    },
+    {
+      "chunk_id": "dghs_preeclampsia_escalation",
+      "section": "Section 4.2 · Severe Pre-eclampsia & Eclampsia Urgent Referral",
+      "page": 31,
+      "category": "emergency_protocol",
+      "language": "bilingual",
+      "keywords": ["pre-eclampsia", "eclampsia", "convulsions", "headache", "blurred vision", "BP 140/90", "খিঁচুনি", "মাথাব্যথা", "ঝাপসা", "রক্তচাপ"],
+      "content": "Any pregnant woman after 20 weeks with BP >= 140/90 mmHg and severe headache, blurred vision, epigastric pain, or convulsions must be treated as a RED obstetric emergency. Do not delay at home or wait for routine clinic hours. Keep the mother lying on her left side during transport, notify the husband/guardian immediately, and refer urgently to the nearest Upazila Health Complex or EmONC center. বাংলা নির্দেশিকা: গর্ভাবস্থায় উচ্চ রক্তচাপের সাথে তীব্র মাথাব্যথা, চোখে ঝাপসা দেখা বা খিঁচুনি হলে এটি মারাত্মক জরুরি অবস্থা—বাঁ কাতে শুইয়ে দ্রুত উপজেলা স্বাস্থ্য কমপ্লেক্স বা হাসপাতালে নিয়ে যান এবং ১৬২৬৩-এ কল করুন।"
+    },
+    {
+      "chunk_id": "dghs_hemorrhage_sop",
+      "section": "Section 4.3 · Antepartum & Postpartum Bleeding Referral Criteria",
+      "page": 35,
+      "category": "emergency_protocol",
+      "language": "bilingual",
+      "keywords": ["bleeding", "hemorrhage", "blood", "রক্তপাত", "ব্লিডিং", "রক্ত যাচ্ছে", "রক্তদাতা"],
+      "content": "Any amount of vaginal bleeding in the second or third trimester, or heavy bleeding at any stage of pregnancy or postpartum, requires immediate hospital transfer with blood donor readiness. Never attempt home management or wait to observe if bleeding stops. Prepare matched blood donors and contact 16263 or the CHW immediately. বাংলা নির্দেশিকা: গর্ভাবস্থায় যেকোনো সময় অতিরিক্ত রক্তপাত হলে বাড়িতে অপেক্ষা না করে দ্রুত রক্তদাতাসহ নিকটস্থ সরকারি হাসপাতালে নিয়ে যান।"
+    },
+    {
+      "chunk_id": "dghs_zero_rx_counseling",
+      "section": "Section 2.4 · Non-Pharmacological AI & CHW Counseling Boundary",
+      "page": 19,
+      "category": "safety_policy",
+      "language": "bilingual",
+      "keywords": ["medication", "prescription", "Zero-Rx", "ওষুধ", "প্রেসক্রিপশন", "ডাক্তার"],
+      "content": "Community-level digital assistants and CHWs must strictly follow a Zero-Medication Prescribing policy: never recommend specific prescription drugs, antibiotics, antihypertensives, or dosages. Provide evidence-based nutrition, hydration, rest, danger-sign education, and timely referral to a registered physician. বাংলা নির্দেশিকা: MaaPath AI বা স্বাস্থ্যকর্মী কোনো ওষুধ বা ডোজ লিখে দেন না; যেকোনো ওষুধ কেবল নিবন্ধিত চিকিৎসকের পরামর্শ ও প্রেসক্রিপশন অনুযায়ী খেতে হবে।"
+    }
+  ]
+}

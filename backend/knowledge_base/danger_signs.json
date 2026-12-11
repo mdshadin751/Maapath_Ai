@@ -1,0 +1,55 @@
+{
+  "version": "1.0.0",
+  "hotline": "16263",
+  "zero_medication_policy": true,
+  "danger_signs": [
+    {
+      "id": "heavy_bleeding",
+      "title_bn": "অতিরিক্ত রক্তপাত",
+      "title_en": "Heavy vaginal bleeding",
+      "keywords": ["রক্তপাত", "রক্ত যাচ্ছে", "ব্লিডিং", "bleeding", "hemorrhage"]
+    },
+    {
+      "id": "severe_abdominal_pain",
+      "title_bn": "তীব্র পেটব্যথা",
+      "title_en": "Severe abdominal pain",
+      "keywords": ["পেটব্যথা", "তলপেটে ব্যথা", "abdominal pain", "severe pain"]
+    },
+    {
+      "id": "severe_headache_vision",
+      "title_bn": "তীব্র মাথাব্যথা বা চোখে ঝাপসা দেখা",
+      "title_en": "Severe headache or blurred vision",
+      "keywords": ["মাথাব্যথা", "ঝাপসা", "headache", "blurred vision"]
+    },
+    {
+      "id": "convulsions",
+      "title_bn": "খিঁচুনি",
+      "title_en": "Convulsions or seizures",
+      "keywords": ["খিঁচুনি", "খিচুনি", "অজ্ঞান", "convulsion", "seizure"]
+    },
+    {
+      "id": "high_fever",
+      "title_bn": "অতিরিক্ত জ্বর",
+      "title_en": "High fever",
+      "keywords": ["অতিরিক্ত জ্বর", "তীব্র জ্বর", "জ্বর", "high fever", "fever"]
+    },
+    {
+      "id": "reduced_fetal_movement",
+      "title_bn": "বাচ্চার নড়াচড়া কমে যাওয়া",
+      "title_en": "Reduced fetal movement",
+      "keywords": ["নড়াচড়া কম", "নড়ছে না", "fetal movement", "stopped moving"]
+    },
+    {
+      "id": "face_hand_swelling",
+      "title_bn": "মুখ বা হাত-পা হঠাৎ ফুলে যাওয়া",
+      "title_en": "Sudden swelling of face, hands, or feet",
+      "keywords": ["ফুলে যাওয়া", "মুখ ফোলা", "হাত-পা ফুলে", "swelling", "edema"]
+    },
+    {
+      "id": "water_break_breathing",
+      "title_bn": "সময়ের আগে পানি ভাঙা বা তীব্র শ্বাসকষ্ট",
+      "title_en": "Premature water breaking or difficulty breathing",
+      "keywords": ["পানি ভাঙা", "শ্বাসকষ্ট", "water broke", "breathing"]
+    }
+  ]
+}

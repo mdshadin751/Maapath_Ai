@@ -4,13 +4,11 @@ import {
   ArrowRight,
   Calendar,
   CheckCircle2,
-  ClipboardPlus,
   HeartHandshake,
   Mic,
   PhoneCall,
   QrCode,
   ShieldCheck,
-  Stethoscope,
   UserRound,
   Volume2,
 } from 'lucide-react';
@@ -224,56 +222,30 @@ export default function LandingPage() {
                   </div>
                 </div>
 
-                {/* 2. CHW Bento Card */}
-                <button
-                  type="button"
-                  disabled={switchingRole !== null}
-                  onClick={() => handleRoleEnter('chw', '/chw')}
-                  style={{ animationDelay: '230ms' }}
-                  className="animate-fade-slide bento-card card-interactive touch-target group flex w-full items-center justify-between gap-4 rounded-[26px] px-5 py-4 text-left disabled:opacity-75"
-                >
-                  <div className="flex items-center gap-3.5">
-                    <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-sage text-teal-brand transition-transform duration-300 group-hover:scale-110 group-hover:rotate-3">
-                      <ClipboardPlus className="h-5 w-5" />
-                    </span>
-                    <div>
-                      <p className="font-bn-heading text-base font-bold text-ink-primary">
-                        {isBn ? 'স্বাস্থ্যকর্মী (CHW)' : 'Community Health Worker (CHW)'}
-                      </p>
-                      <p className="font-bn-body mt-0.5 text-xs text-ink-muted sm:text-sm">
-                        {isBn
-                          ? '৬০ সেকেন্ডে নিবন্ধন, অফলাইন ভাইটালস ও QR রেফারেল'
-                          : '60s registration, offline vitals & QR referral slip'}
-                      </p>
-                    </div>
-                  </div>
-                  <ArrowRight className="h-5 w-5 shrink-0 text-teal-brand transition-transform duration-300 group-hover:translate-x-1" />
-                </button>
-
-                {/* 3. Doctor & Admin Bento Pill Card */}
+                {/* 2. Admin Panel Card */}
                 <button
                   type="button"
                   disabled={switchingRole !== null}
                   onClick={() => handleRoleEnter('admin', '/admin')}
-                  style={{ animationDelay: '280ms' }}
-                  className="animate-fade-slide bento-card card-interactive touch-target group flex w-full items-center justify-between gap-4 rounded-[24px] px-5 py-3.5 text-left disabled:opacity-75"
+                  style={{ animationDelay: '230ms' }}
+                  className="animate-fade-slide bento-card card-interactive touch-target group flex w-full items-center justify-between gap-4 rounded-[26px] px-5 py-4 text-left disabled:opacity-75"
                 >
                   <div className="flex items-center gap-3.5">
-                    <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-blush-tint text-accent-text transition-transform duration-300 group-hover:scale-110">
-                      <Stethoscope className="h-4 w-4" />
+                    <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-blush-tint text-accent-text transition-transform duration-300 group-hover:scale-110">
+                      <ShieldCheck className="h-5 w-5" />
                     </span>
                     <div>
-                      <p className="font-bn-heading text-sm font-bold text-ink-primary">
-                        {isBn ? 'ডাক্তার ও অ্যাডমিন কমান্ড সেন্টার' : 'Doctor & Admin Portal'}
+                      <p className="font-bn-heading text-base font-bold text-ink-primary">
+                        {isBn ? 'অ্যাডমিন প্যানেল' : 'Admin Panel'}
                       </p>
-                      <p className="font-bn-body text-xs text-ink-muted">
+                      <p className="font-bn-body mt-0.5 text-xs text-ink-muted sm:text-sm">
                         {isBn
-                          ? 'রোগীর ৩৬০° ক্লিনিক্যাল ভিউ ও AI Ops মনিটরিং'
-                          : '360° patient clinical view & AI ops'}
+                          ? 'কয়জন মা লগইন ও নিবন্ধিত আছেন দেখুন ও সিস্টেম মনিটর করুন'
+                          : 'View how many users are logged in, registered mothers & system status'}
                       </p>
                     </div>
                   </div>
-                  <ArrowRight className="h-4 w-4 shrink-0 text-accent-text transition-transform duration-300 group-hover:translate-x-1" />
+                  <ArrowRight className="h-5 w-5 shrink-0 text-accent-text transition-transform duration-300 group-hover:translate-x-1" />
                 </button>
               </div>
             </div>

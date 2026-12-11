@@ -41,7 +41,7 @@ export default function BabyProgressDial({
       ? 'rgba(225, 29, 72, 0.14)'
       : condition === 'YELLOW'
         ? 'rgba(245, 158, 11, 0.14)'
-        : 'rgba(20, 184, 166, 0.14)';
+        : 'rgb(var(--mp-accent) / 0.14)';
 
   // 40 subtle week tick marks around the dial perimeter
   const ticks = Array.from({ length: 40 }, (_, i) => {

@@ -26,23 +26,23 @@ html.theme-dark {
 
 html.theme-light {
   --mp-bg: 255 248 249;
-  --mp-bg-subtle: 255 248 249;
+  --mp-bg-subtle: 247 244 245;
   --mp-surface: 255 255 255;
-  --mp-blush: 253 242 234;
-  --mp-tint-teal: 255 239 242;
-  --mp-tint-sage: 237 247 244;
-  --mp-tint-amber: 255 243 236;
+  --mp-blush: 255 241 244;
+  --mp-tint-teal: 255 241 244;
+  --mp-tint-sage: 255 241 244;
+  --mp-tint-amber: 255 245 242;
   --mp-tint-crimson: 254 242 242;
-  --mp-border: 230 226 218;
-  --mp-teal: 15 118 110;
+  --mp-border: 235 225 229;
+  --mp-teal: 232 93 117;
   --mp-accent: 232 93 117;
-  --mp-accent-text: 232 93 117;
-  --mp-accent-deep: 214 69 96;
-  --mp-amber: 224 122 95;
+  --mp-accent-text: 214 64 93;
+  --mp-accent-deep: 196 49 77;
+  --mp-amber: 217 119 6;
   --mp-crimson: 220 38 38;
-  --mp-crimson-text: 220 38 38;
+  --mp-crimson-text: 185 28 28;
   --mp-ink: 30 41 59;
-  --mp-ink-muted: 100 116 139;
+  --mp-ink-muted: 71 85 105;
 }
 
 @layer base {
@@ -68,9 +68,9 @@ html.theme-light {
 
   html.theme-light body {
     background-image:
-      radial-gradient(circle at 10% 0%, rgba(232, 93, 117, 0.085) 0%, transparent 42%),
-      radial-gradient(circle at 92% 5%, rgba(244, 162, 97, 0.075) 0%, transparent 38%),
-      radial-gradient(circle at 50% 100%, rgba(15, 118, 110, 0.045) 0%, transparent 45%);
+      radial-gradient(circle at 10% 0%, rgba(232, 93, 117, 0.06) 0%, transparent 42%),
+      radial-gradient(circle at 92% 5%, rgba(244, 162, 97, 0.05) 0%, transparent 38%),
+      radial-gradient(circle at 50% 100%, rgba(15, 118, 110, 0.03) 0%, transparent 45%);
   }
 
   html[lang='en'] body {
@@ -250,9 +250,9 @@ html.theme-light {
   }
 
   html.theme-light .card-maternal {
-    background-color: #FFFDFB;
-    border: 1px solid #EADFD7;
-    box-shadow: 0 6px 20px -8px rgba(224, 122, 95, 0.14), 0 1px 4px rgba(15, 23, 42, 0.03);
+    background-color: #FFFFFF;
+    border: 1px solid rgba(232, 93, 117, 0.16);
+    box-shadow: 0 6px 20px -8px rgba(232, 93, 117, 0.12), 0 1px 4px rgba(15, 23, 42, 0.03);
   }
 
   .sanctuary-card {
@@ -273,9 +273,9 @@ html.theme-light {
   }
 
   html.theme-light .sanctuary-peach {
-    background: linear-gradient(155deg, #FFFDFB 0%, #FDF2EA 100%);
-    border: 1px solid rgba(224, 122, 95, 0.22);
-    box-shadow: 0 10px 26px -12px rgba(224, 122, 95, 0.2), 0 2px 6px rgba(15, 23, 42, 0.03);
+    background: linear-gradient(155deg, #FFFFFF 0%, #FFF5F2 100%);
+    border: 1px solid rgba(232, 93, 117, 0.16);
+    box-shadow: 0 10px 26px -12px rgba(232, 93, 117, 0.14), 0 2px 6px rgba(15, 23, 42, 0.03);
   }
 
   .sanctuary-teal {
@@ -285,9 +285,9 @@ html.theme-light {
   }
 
   html.theme-light .sanctuary-teal {
-    background: linear-gradient(155deg, #F7FCFA 0%, #EAF5F2 100%);
-    border: 1px solid rgba(15, 118, 110, 0.2);
-    box-shadow: 0 10px 26px -12px rgba(15, 118, 110, 0.16), 0 2px 6px rgba(15, 23, 42, 0.03);
+    background: linear-gradient(155deg, #FFFFFF 0%, #FFF4F6 100%);
+    border: 1px solid rgba(232, 93, 117, 0.18);
+    box-shadow: 0 10px 26px -12px rgba(232, 93, 117, 0.14), 0 2px 6px rgba(15, 23, 42, 0.03);
   }
 
   .sanctuary-rose {
@@ -312,9 +312,9 @@ html.theme-light {
 
   html.theme-light .mother-canvas {
     background-image:
-      radial-gradient(circle at 10% 0%, rgba(232, 93, 117, 0.09) 0%, transparent 42%),
-      radial-gradient(circle at 92% 6%, rgba(244, 162, 97, 0.08) 0%, transparent 38%),
-      radial-gradient(circle at 50% 100%, rgba(15, 118, 110, 0.05) 0%, transparent 45%);
+      radial-gradient(circle at 10% 0%, rgba(232, 93, 117, 0.06) 0%, transparent 42%),
+      radial-gradient(circle at 92% 6%, rgba(244, 162, 97, 0.05) 0%, transparent 38%),
+      radial-gradient(circle at 50% 100%, rgba(15, 118, 110, 0.03) 0%, transparent 45%);
   }
 
   .bento-card {
@@ -324,8 +324,8 @@ html.theme-light {
   }
 
   html.theme-light .bento-card {
-    border: 1px solid rgba(232, 93, 117, 0.12);
-    box-shadow: 0 8px 24px -12px rgba(232, 93, 117, 0.14), 0 2px 6px rgba(15, 23, 42, 0.03);
+    border: 1px solid rgba(232, 93, 117, 0.15);
+    box-shadow: 0 8px 24px -12px rgba(232, 93, 117, 0.12), 0 2px 6px rgba(15, 23, 42, 0.03);
   }
 
   .bento-blush {
@@ -335,9 +335,9 @@ html.theme-light {
   }
 
   html.theme-light .bento-blush {
-    background: linear-gradient(160deg, #FFFFFF 0%, #FFF1F4 100%);
-    border: 1px solid rgba(232, 93, 117, 0.16);
-    box-shadow: 0 10px 28px -12px rgba(232, 93, 117, 0.18), 0 2px 6px rgba(15, 23, 42, 0.03);
+    background: linear-gradient(160deg, #FFFFFF 0%, #FFF3F5 100%);
+    border: 1px solid rgba(232, 93, 117, 0.18);
+    box-shadow: 0 10px 26px -12px rgba(232, 93, 117, 0.15), 0 2px 6px rgba(15, 23, 42, 0.03);
   }
 
   .bento-mint {
@@ -347,9 +347,9 @@ html.theme-light {
   }
 
   html.theme-light .bento-mint {
-    background: linear-gradient(160deg, #FFFFFF 0%, #EDF8F5 100%);
-    border: 1px solid rgba(15, 118, 110, 0.16);
-    box-shadow: 0 8px 24px -12px rgba(15, 118, 110, 0.14), 0 2px 6px rgba(15, 23, 42, 0.03);
+    background: linear-gradient(160deg, #FFFFFF 0%, #FFF4F6 100%);
+    border: 1px solid rgba(232, 93, 117, 0.16);
+    box-shadow: 0 8px 24px -12px rgba(232, 93, 117, 0.12), 0 2px 6px rgba(15, 23, 42, 0.03);
   }
 
   .hero-mother-card {
@@ -403,6 +403,10 @@ html.theme-light {
   .card-interactive:hover {
     transform: translateY(-3px);
     box-shadow: 0 12px 26px rgba(20, 184, 166, 0.14), 0 2px 8px rgba(0, 0, 0, 0.35);
+  }
+
+  html.theme-light .card-interactive:hover {
+    box-shadow: 0 12px 26px -6px rgba(232, 93, 117, 0.18), 0 2px 8px rgba(15, 23, 42, 0.05);
   }
 
   .card-interactive:active {

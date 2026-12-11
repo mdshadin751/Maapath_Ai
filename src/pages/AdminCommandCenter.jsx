@@ -1,16 +1,15 @@
 import { useCallback, useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowLeft, BarChart3, Cpu, Moon, ShieldCheck, Stethoscope, Sun } from 'lucide-react';
+import { ArrowLeft, BarChart3, Cpu, Moon, ShieldCheck, Sun, Users } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import {
+  getAdminLoginOverview,
   getAiOpsStatus,
-  getChwPatients,
-  getDoctorView,
   getPilotAnalytics,
   resolveHitlItem,
   USE_MOCK_DATA,
 } from '../services/api';
-import DoctorViewTab from '../components/admin/DoctorViewTab';
+import AdminLoginMonitorTab from '../components/admin/AdminLoginMonitorTab';
 import AiOpsTab from '../components/admin/AiOpsTab';
 import PilotAnalyticsTab from '../components/admin/PilotAnalyticsTab';
 
@@ -18,11 +17,9 @@ export default function AdminCommandCenter() {
   const { language, toggleLanguage, theme, toggleTheme } = useApp();
   const isBn = language === 'bn';
 
-  const [activeTab, setActiveTab] = useState('doctor');
-  const [roster, setRoster] = useState([]);
-  const [selectedMotherId, setSelectedMotherId] = useState('MP-BD-2026-0388');
-  const [doctorView, setDoctorView] = useState(null);
-  const [doctorLoading, setDoctorLoading] = useState(true);
+  const [activeTab, setActiveTab] = useState('users');
+  const [loginOverview, setLoginOverview] = useState(null);
+  const [loginLoading, setLoginLoading] = useState(true);
 
   const [aiOps, setAiOps] = useState(null);
   const [aiOpsLoading, setAiOpsLoading] = useState(true);
@@ -30,11 +27,18 @@ export default function AdminCommandCenter() {
   const [analytics, setAnalytics] = useState(null);
   const [analyticsLoading, setAnalyticsLoading] = useState(true);
 
+  const fetchLoginOverview = useCallback(async () => {
+    const data = await getAdminLoginOverview();
+    setLoginOverview(data);
+    setLoginLoading(false);
+  }, []);
+
   useEffect(() => {
     let mounted = true;
-    getChwPatients().then((data) => {
-      if (mounted && data?.patients) {
-        setRoster(data.patients);
+    getAdminLoginOverview().then((data) => {
+      if (mounted) {
+        setLoginOverview(data);
+        setLoginLoading(false);
       }
     });
     getAiOpsStatus().then((data) => {
@@ -54,37 +58,22 @@ export default function AdminCommandCenter() {
     };
   }, []);
 
-  useEffect(() => {
-    let mounted = true;
-    setDoctorLoading(true);
-    getDoctorView(selectedMotherId).then((data) => {
-      if (mounted) {
-        setDoctorView(data);
-        setDoctorLoading(false);
-      }
-    });
-    return () => {
-      mounted = false;
-    };
-  }, [selectedMotherId]);
-
   const handleResolveHitl = useCallback(async (hitlId, decision) => {
     await resolveHitlItem(hitlId, decision);
     const updated = await getAiOpsStatus();
     setAiOps(updated);
   }, []);
 
-  const handleInspectMother = useCallback((motherId) => {
-    setSelectedMotherId(motherId);
-    setActiveTab('doctor');
+  const handleInspectMother = useCallback(() => {
+    setActiveTab('users');
   }, []);
 
   const tabs = [
     {
-      id: 'doctor',
-      icon: Stethoscope,
-      labelBn: 'ডাক্তার ৩৬০° ভিউ',
-      labelEn: 'Doctor 360° View',
+      id: 'users',
+      icon: Users,
+      labelBn: 'লগইন ও ইউজার মনিটর',
+      labelEn: 'Logged-In Users',
     },
     {
       id: 'ai-ops',
@@ -95,8 +84,8 @@ export default function AdminCommandCenter() {
     {
       id: 'analytics',
       icon: BarChart3,
-      labelBn: 'সাভার পাইলট অ্যানালিটিক্স',
-      labelEn: 'Savar Pilot Analytics',
+      labelBn: 'সিস্টেম অ্যানালিটিক্স',
+      labelEn: 'System Analytics',
     },
   ];
 
@@ -116,12 +105,12 @@ export default function AdminCommandCenter() {
             <div>
               <p className="font-bn-heading text-sm font-bold text-ink-primary sm:text-base">
                 <span className="font-en text-accent-text">MaaPath</span> ·{' '}
-                {isBn ? 'ক্লিনিক্যাল ও AI কমান্ড সেন্টার' : 'Clinical & AI Command Center'}
+                {isBn ? 'অ্যাডমিন প্যানেল' : 'Admin Panel'}
               </p>
               <p className="text-xs text-ink-muted">
                 {isBn
-                  ? 'ডা. ফারহানা ইয়াসমিন · সাভার উপজেলা স্বাস্থ্য কমপ্লেক্স'
-                  : 'Dr. Farhana Yasmin · Savar Upazila Health Complex'}
+                  ? 'লগইনকৃত ইউজার সংখ্যা, নিবন্ধিত মা ও AI সিস্টেম মনিটর'
+                  : 'Logged-in user count, registered mothers & AI system monitor'}
               </p>
             </div>
           </div>
@@ -184,7 +173,7 @@ export default function AdminCommandCenter() {
                   onClick={() => setActiveTab(tab.id)}
                   className={`inline-flex min-h-[40px] shrink-0 items-center gap-2 rounded-full border px-4 py-1.5 text-xs font-bold transition-all sm:text-sm ${
                     active
-                      ? 'border-rose-coral bg-teal-brand text-white'
+                      ? 'border-rose-coral bg-rose-coral text-white'
                       : 'border-rose-coral/15 bg-surface text-ink-primary hover:border-rose-coral'
                   }`}
                 >
@@ -198,13 +187,11 @@ export default function AdminCommandCenter() {
       </header>
 
       <main className="mx-auto max-w-6xl px-4 py-6 sm:px-6">
-        {activeTab === 'doctor' && (
-          <DoctorViewTab
-            roster={roster}
-            selectedMotherId={selectedMotherId}
-            onSelectMother={setSelectedMotherId}
-            doctorView={doctorView}
-            loading={doctorLoading}
+        {activeTab === 'users' && (
+          <AdminLoginMonitorTab
+            overview={loginOverview}
+            loading={loginLoading}
+            onRefresh={fetchLoginOverview}
           />
         )}
 

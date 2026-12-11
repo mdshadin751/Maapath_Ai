@@ -1,0 +1,23 @@
+{
+  "source_doc": "DGHS Bangladesh Expanded Programme on Immunization (EPI) National Schedule",
+  "chunks": [
+    {
+      "chunk_id": "epi_birth_6_10_14_weeks",
+      "section": "Newborn & Infant EPI Schedule (At Birth to 14 Weeks)",
+      "page": 6,
+      "category": "epi_schedule",
+      "language": "bilingual",
+      "keywords": ["EPI", "vaccine", "BCG", "OPV", "Pentavalent", "PCV", "IPV", "টিকা", "বিসিজি", "পোলিও", "নবজাতক"],
+      "content": "Bangladesh EPI Infant Immunization Schedule: At Birth (জন্মের পরপরই): BCG + OPV-0; At 6 Weeks (৬ সপ্তাহ): Pentavalent-1 + PCV-1 + OPV-1 + fIPV-1; At 10 Weeks (১০ সপ্তাহ): Pentavalent-2 + PCV-2 + OPV-2; At 14 Weeks (১৪ সপ্তাহ): Pentavalent-3 + PCV-3 + OPV-3 + fIPV-2. All vaccines are provided free at government EPI centers, community clinics, and Upazila Health Complexes. বাংলা নির্দেশিকা: জন্মের পরপরই বিসিজি ও পোলিও-০ এবং ৬, ১০ ও ১৪ সপ্তাহ বয়সে পেন্টাভ্যালেন্ট, পিসিভি ও পোলিও টিকা শিশুকে মারাত্মক রোগ থেকে সুরক্ষা দেয়।"
+    },
+    {
+      "chunk_id": "epi_9_15_months_and_td",
+      "section": "Measles-Rubella (MR) & Maternal Td Immunization",
+      "page": 9,
+      "category": "epi_schedule",
+      "language": "bilingual",
+      "keywords": ["MR", "measles", "rubella", "Td", "TT", "tetanus", "হাম", "রুবেলা", "টিটি", "টিডি", "৯ মাস", "১৫ মাস"],
+      "content": "At 9 Months (৯ মাস): MR-1 (Measles-Rubella) vaccine; At 15 Months (১৫ মাস): MR-2 booster dose. For pregnant women, DGHS EPI provides Tetanus-Diphtheria (Td) vaccination according to prior immunization status (at least 2 doses spaced 4 weeks apart if unimmunized) to protect both mother and newborn against neonatal tetanus. বাংলা নির্দেশিকা: শিশুর ৯ ও ১৫ মাসে হাম-রুবেলা (MR) টিকা দিন এবং গর্ভাবস্থায় মায়ের টিডি/টিটি টিকার ডোজ সম্পন্ন আছে কি না স্বাস্থ্যকেন্দ্রে যাচাই করুন।"
+    }
+  ]
+}

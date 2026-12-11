@@ -1,0 +1,5525 @@
+[
+  {
+    "id": "31490",
+    "name": "A Bit Different  Breakfast Pizza",
+    "minutes": 30,
+    "ingredients": [
+      "prepared pizza crust",
+      "sausage patty",
+      "eggs",
+      "milk",
+      "salt and pepper",
+      "cheese"
+    ],
+    "calories": 173.4,
+    "sodium_pdv": 17.0,
+    "protein_pdv": 22.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "23933",
+    "name": "Chinese  Candy",
+    "minutes": 15,
+    "ingredients": [
+      "butterscotch chips",
+      "chinese noodles",
+      "salted peanuts"
+    ],
+    "calories": 232.7,
+    "sodium_pdv": 4.0,
+    "protein_pdv": 6.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "8559",
+    "name": "Chinese  Chop Suey",
+    "minutes": 70,
+    "ingredients": [
+      "celery",
+      "onion",
+      "ground pork",
+      "soy sauce",
+      "beef broth",
+      "cooking oil",
+      "hamburger buns"
+    ],
+    "calories": 395.4,
+    "sodium_pdv": 29.0,
+    "protein_pdv": 51.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "83873",
+    "name": "Crispy Crunchy  Chicken",
+    "minutes": 35,
+    "ingredients": [
+      "boneless skinless chicken breast halves",
+      "condensed cream of chicken soup",
+      "egg",
+      "seasoning salt",
+      "all-purpose flour",
+      "cornstarch",
+      "garlic powder",
+      "paprika"
+    ],
+    "calories": 335.8,
+    "sodium_pdv": 24.0,
+    "protein_pdv": 64.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "48156",
+    "name": "Emotional Balance  Spice Mixture",
+    "minutes": 10,
+    "ingredients": [
+      "ground black pepper",
+      "ground ginger",
+      "ground coriander",
+      "ground cumin",
+      "ground turmeric",
+      "black cumin"
+    ],
+    "calories": 182.7,
+    "sodium_pdv": 1.0,
+    "protein_pdv": 13.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "37073",
+    "name": "Fried  Potatoes",
+    "minutes": 40,
+    "ingredients": [
+      "red potatoes",
+      "margarine",
+      "rosemary"
+    ],
+    "calories": 132.6,
+    "sodium_pdv": 3.0,
+    "protein_pdv": 4.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "27087",
+    "name": "Get The Sensation  Brownies",
+    "minutes": 70,
+    "ingredients": [
+      "butter",
+      "sugar",
+      "vanilla",
+      "eggs",
+      "all-purpose flour",
+      "baking cocoa",
+      "baking powder",
+      "salt"
+    ],
+    "calories": 174.4,
+    "sodium_pdv": 5.0,
+    "protein_pdv": 4.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "54100",
+    "name": "Grilled  Venison Burgers",
+    "minutes": 26,
+    "ingredients": [
+      "ground venison",
+      "egg substitute",
+      "non-fat powdered milk",
+      "water",
+      "fresh breadcrumb",
+      "onion",
+      "salt",
+      "black pepper"
+    ],
+    "calories": 190.9,
+    "sodium_pdv": 10.0,
+    "protein_pdv": 45.0,
+    "low_sodium": true,
+    "high_protein": true
+  },
+  {
+    "id": "67664",
+    "name": "Healthy For Them  Yogurt Popsicles",
+    "minutes": 10,
+    "ingredients": [
+      "milk",
+      "frozen juice concentrate",
+      "plain yogurt"
+    ],
+    "calories": 164.6,
+    "sodium_pdv": 1.0,
+    "protein_pdv": 4.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "87098",
+    "name": "Homemade  Vegetable Soup From A Can",
+    "minutes": 12,
+    "ingredients": [
+      "low sodium chicken broth",
+      "diced tomatoes",
+      "zucchini",
+      "corn",
+      "potatoes",
+      "wax beans",
+      "green beans",
+      "carrots"
+    ],
+    "calories": 276.2,
+    "sodium_pdv": 18.0,
+    "protein_pdv": 23.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "22123",
+    "name": "I Don T Feel Like Cooking Tonight  Casserole",
+    "minutes": 45,
+    "ingredients": [
+      "ground beef",
+      "onion",
+      "frozen vegetables",
+      "cream of mushroom soup",
+      "condensed cream of mushroom & garlic soup",
+      "salt & pepper",
+      "cooking oil",
+      "cornbread mix"
+    ],
+    "calories": 647.6,
+    "sodium_pdv": 58.0,
+    "protein_pdv": 54.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "90921",
+    "name": "I Stole The Idea From Mirj  Sesame Noodles",
+    "minutes": 18,
+    "ingredients": [
+      "angel hair pasta",
+      "toasted sesame oil",
+      "soy sauce",
+      "honey",
+      "garlic",
+      "green onions",
+      "toasted sesame seeds",
+      "stir fry vegetables"
+    ],
+    "calories": 783.4,
+    "sodium_pdv": 56.0,
+    "protein_pdv": 36.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "58224",
+    "name": "Immoral  Sandwich Filling  Loose Meat",
+    "minutes": 35,
+    "ingredients": [
+      "ground beef",
+      "sugar",
+      "prepared yellow mustard",
+      "beer",
+      "cayenne",
+      "garlic",
+      "salt & pepper",
+      "american cheese"
+    ],
+    "calories": 223.2,
+    "sodium_pdv": 7.0,
+    "protein_pdv": 35.0,
+    "low_sodium": true,
+    "high_protein": true
+  },
+  {
+    "id": "35173",
+    "name": "Italian  Gut Busters",
+    "minutes": 45,
+    "ingredients": [
+      "sandwich bun",
+      "good seasonings italian salad dressing mix",
+      "butter",
+      "deli turkey",
+      "ham",
+      "pepperoni",
+      "cheddar cheese",
+      "swiss cheese"
+    ],
+    "calories": 816.9,
+    "sodium_pdv": 97.0,
+    "protein_pdv": 98.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "108414",
+    "name": "Jiffy  Roasted Corn And Jalapeno Cornbread",
+    "minutes": 35,
+    "ingredients": [
+      "whole kernel corn",
+      "onion",
+      "red bell pepper",
+      "butter",
+      "jiffy corn muffin mix",
+      "egg",
+      "heavy cream",
+      "jalapenos"
+    ],
+    "calories": 400.2,
+    "sodium_pdv": 31.0,
+    "protein_pdv": 21.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "22526",
+    "name": "Land Of Nod  Cinnamon Buns",
+    "minutes": 35,
+    "ingredients": [
+      "rolls",
+      "brown sugar",
+      "instant vanilla pudding",
+      "cinnamon",
+      "raisins",
+      "butter"
+    ],
+    "calories": 575.3,
+    "sodium_pdv": 34.0,
+    "protein_pdv": 28.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "35653",
+    "name": "Make It Your Way  Shortcakes",
+    "minutes": 25,
+    "ingredients": [
+      "flour",
+      "salt",
+      "baking powder",
+      "sugar",
+      "butter",
+      "egg",
+      "milk"
+    ],
+    "calories": 175.2,
+    "sodium_pdv": 8.0,
+    "protein_pdv": 7.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "60219",
+    "name": "Mexican Pasta",
+    "minutes": 25,
+    "ingredients": [
+      "fettuccine pasta",
+      "cheddar cheese soup",
+      "milk",
+      "picante sauce",
+      "black olives",
+      "jalapeno"
+    ],
+    "calories": 325.3,
+    "sodium_pdv": 39.0,
+    "protein_pdv": 26.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "30131",
+    "name": "Momma S Special  Marinade",
+    "minutes": 10,
+    "ingredients": [
+      "lemon juice",
+      "oil",
+      "worcestershire sauce",
+      "basil",
+      "soy sauce",
+      "garlic powder",
+      "pepper"
+    ],
+    "calories": 199.2,
+    "sodium_pdv": 10.0,
+    "protein_pdv": 1.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "74805",
+    "name": "Never Weep  Whipped Cream",
+    "minutes": 5,
+    "ingredients": [
+      "whipping cream",
+      "vanilla instant pudding mix",
+      "powdered sugar",
+      "vanilla extract"
+    ],
+    "calories": 276.3,
+    "sodium_pdv": 1.0,
+    "protein_pdv": 3.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "5060",
+    "name": "Philly  Waldorf Salad",
+    "minutes": 60,
+    "ingredients": [
+      "philadelphia cream cheese",
+      "orange juice",
+      "orange rind",
+      "sugar",
+      "apples",
+      "celery",
+      "pecans"
+    ],
+    "calories": 180.7,
+    "sodium_pdv": 3.0,
+    "protein_pdv": 6.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "42570",
+    "name": "Pick Me Up  Party Chicken Kabobs",
+    "minutes": 30,
+    "ingredients": [
+      "boneless chicken breast",
+      "garlic",
+      "salt",
+      "cumin",
+      "paprika",
+      "thyme",
+      "olive oil",
+      "lemon juice"
+    ],
+    "calories": 213.6,
+    "sodium_pdv": 26.0,
+    "protein_pdv": 31.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "52443",
+    "name": "Pizza  Stuffed Potato",
+    "minutes": 25,
+    "ingredients": [
+      "baking potato",
+      "mozzarella cheese",
+      "tomato sauce",
+      "part-skim ricotta cheese",
+      "oregano leaves",
+      "garlic powder",
+      "parmesan cheese"
+    ],
+    "calories": 183.3,
+    "sodium_pdv": 15.0,
+    "protein_pdv": 21.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "71457",
+    "name": "Rise And Shine  German Fruit Pancake",
+    "minutes": 45,
+    "ingredients": [
+      "eggs",
+      "flour",
+      "milk",
+      "salt",
+      "butter",
+      "powdered sugar",
+      "apple pie filling",
+      "toasted almonds"
+    ],
+    "calories": 253.0,
+    "sodium_pdv": 10.0,
+    "protein_pdv": 11.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "95926",
+    "name": "Say What   Banana Sandwich",
+    "minutes": 5,
+    "ingredients": [
+      "white bread",
+      "mayonnaise",
+      "bananas"
+    ],
+    "calories": 238.0,
+    "sodium_pdv": 10.0,
+    "protein_pdv": 10.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "99024",
+    "name": "Smoked  Salmon  Cracker Spread",
+    "minutes": 65,
+    "ingredients": [
+      "cream cheese",
+      "salmon",
+      "salt",
+      "lemon juice",
+      "onions",
+      "liquid smoke"
+    ],
+    "calories": 132.4,
+    "sodium_pdv": 8.0,
+    "protein_pdv": 21.0,
+    "low_sodium": true,
+    "high_protein": true
+  },
+  {
+    "id": "98930",
+    "name": "Steamed  Chicken Cutlets In Packages",
+    "minutes": 35,
+    "ingredients": [
+      "boneless skinless chicken breast",
+      "tomatoes",
+      "dried basil",
+      "olive oil",
+      "lime juice",
+      "salt and pepper"
+    ],
+    "calories": 190.5,
+    "sodium_pdv": 3.0,
+    "protein_pdv": 53.0,
+    "low_sodium": true,
+    "high_protein": true
+  },
+  {
+    "id": "39947",
+    "name": "Sugared Grapes",
+    "minutes": 15,
+    "ingredients": [
+      "green grape",
+      "egg whites",
+      "sugar"
+    ],
+    "calories": 140.4,
+    "sodium_pdv": 1.0,
+    "protein_pdv": 4.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "111875",
+    "name": "The Elvis  Smoothie",
+    "minutes": 2,
+    "ingredients": [
+      "banana",
+      "natural-style peanut butter",
+      "2% low-fat milk",
+      "sugar-free non-fat vanilla yogurt"
+    ],
+    "calories": 354.2,
+    "sodium_pdv": 2.0,
+    "protein_pdv": 26.0,
+    "low_sodium": true,
+    "high_protein": true
+  },
+  {
+    "id": "42522",
+    "name": "The Man S  Taco Dip",
+    "minutes": 40,
+    "ingredients": [
+      "cream cheese",
+      "sour cream",
+      "taco seasoning",
+      "bean dip",
+      "cheddar cheese"
+    ],
+    "calories": 184.8,
+    "sodium_pdv": 7.0,
+    "protein_pdv": 13.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "34930",
+    "name": "The Woiks  Dilly Burgers",
+    "minutes": 32,
+    "ingredients": [
+      "mccormick's montreal brand steak seasoning",
+      "dill weed",
+      "no-salt-added ketchup",
+      "ground sirloin",
+      "bacon",
+      "american cheese",
+      "iceberg lettuce",
+      "tomatoes"
+    ],
+    "calories": 449.2,
+    "sodium_pdv": 19.0,
+    "protein_pdv": 58.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "58651",
+    "name": "Turtle  Squares",
+    "minutes": 30,
+    "ingredients": [
+      "flour",
+      "brown sugar",
+      "butter",
+      "pecans",
+      "semi-sweet chocolate chips"
+    ],
+    "calories": 172.4,
+    "sodium_pdv": 1.0,
+    "protein_pdv": 2.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "333281",
+    "name": "1 Brownies In The World    Best Ever",
+    "minutes": 40,
+    "ingredients": [
+      "bittersweet chocolate",
+      "unsalted butter",
+      "eggs",
+      "granulated sugar",
+      "unsweetened cocoa powder",
+      "vanilla extract",
+      "brewed espresso",
+      "kosher salt"
+    ],
+    "calories": 138.4,
+    "sodium_pdv": 3.0,
+    "protein_pdv": 3.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "234069",
+    "name": "1 Easiest Dr  Pepper Ham Glaze Ever",
+    "minutes": 13,
+    "ingredients": [
+      "dr. pepper cola",
+      "orange marmalade",
+      "brown sugar"
+    ],
+    "calories": 89.6,
+    "sodium_pdv": 0.0,
+    "protein_pdv": 0.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "306168",
+    "name": "412 Broccoli Casserole",
+    "minutes": 40,
+    "ingredients": [
+      "frozen broccoli cuts",
+      "cream of chicken soup",
+      "sharp cheddar cheese",
+      "garlic powder",
+      "ground black pepper",
+      "salt",
+      "milk",
+      "soy sauce"
+    ],
+    "calories": 194.8,
+    "sodium_pdv": 32.0,
+    "protein_pdv": 22.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "24514",
+    "name": "1 000 Artichoke Hearts",
+    "minutes": 25,
+    "ingredients": [
+      "artichoke hearts",
+      "egg",
+      "unseasoned breadcrumbs",
+      "oil",
+      "unsalted butter",
+      "fresh garlic"
+    ],
+    "calories": 422.5,
+    "sodium_pdv": 46.0,
+    "protein_pdv": 34.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "208179",
+    "name": "300 Icing",
+    "minutes": 30,
+    "ingredients": [
+      "milk",
+      "flour",
+      "butter",
+      "granulated sugar",
+      "vanilla"
+    ],
+    "calories": 339.0,
+    "sodium_pdv": 7.0,
+    "protein_pdv": 3.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "500166",
+    "name": "5 Tacos",
+    "minutes": 20,
+    "ingredients": [
+      "ground beef",
+      "taco seasoning",
+      "taco shells",
+      "lettuce",
+      "tomatoes",
+      "onion",
+      "salsa",
+      "cheddar cheese"
+    ],
+    "calories": 249.4,
+    "sodium_pdv": 6.0,
+    "protein_pdv": 39.0,
+    "low_sodium": true,
+    "high_protein": true
+  },
+  {
+    "id": "457136",
+    "name": "Lplermagrone  Herdsman S Macaroni",
+    "minutes": 40,
+    "ingredients": [
+      "potato",
+      "salt water",
+      "macaroni",
+      "heavy cream",
+      "muscat wine",
+      "black pepper",
+      "cheese",
+      "unsalted butter"
+    ],
+    "calories": 708.6,
+    "sodium_pdv": 24.0,
+    "protein_pdv": 46.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "455351",
+    "name": "Lplermagronen",
+    "minutes": 55,
+    "ingredients": [
+      "potato",
+      "penne pasta",
+      "onions",
+      "butter",
+      "cheese",
+      "milk",
+      "salt and pepper",
+      "applesauce"
+    ],
+    "calories": 651.8,
+    "sodium_pdv": 16.0,
+    "protein_pdv": 32.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "149593",
+    "name": "Add In Anything  Muffins",
+    "minutes": 15,
+    "ingredients": [
+      "flour",
+      "sugar",
+      "baking powder",
+      "baking soda",
+      "salt",
+      "butter",
+      "sour cream",
+      "egg"
+    ],
+    "calories": 209.3,
+    "sodium_pdv": 8.0,
+    "protein_pdv": 5.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "42151",
+    "name": "Bar  Cheese",
+    "minutes": 35,
+    "ingredients": [
+      "velveeta cheese",
+      "mayonnaise",
+      "horseradish",
+      "tabasco sauce",
+      "worcestershire sauce"
+    ],
+    "calories": 707.1,
+    "sodium_pdv": 147.0,
+    "protein_pdv": 74.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "325509",
+    "name": "Berry French Toast  Oatmeal",
+    "minutes": 12,
+    "ingredients": [
+      "old fashioned oats",
+      "water",
+      "berries",
+      "ground flax seeds",
+      "sugar-free syrup",
+      "i can't believe it's not butter spread"
+    ],
+    "calories": 190.9,
+    "sodium_pdv": 0.0,
+    "protein_pdv": 13.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "70611",
+    "name": "Big Mac  Meatloaf",
+    "minutes": 60,
+    "ingredients": [
+      "ground beef",
+      "eggs",
+      "cracker",
+      "thousand island dressing",
+      "pickle",
+      "onion",
+      "salt and pepper",
+      "cheddar cheese"
+    ],
+    "calories": 261.7,
+    "sodium_pdv": 3.0,
+    "protein_pdv": 45.0,
+    "low_sodium": true,
+    "high_protein": true
+  },
+  {
+    "id": "310570",
+    "name": "Burek  Or Feta Cheese  Phyllo Pie",
+    "minutes": 65,
+    "ingredients": [
+      "phyllo dough",
+      "eggs",
+      "milk",
+      "feta",
+      "oil",
+      "cottage cheese"
+    ],
+    "calories": 428.1,
+    "sodium_pdv": 40.0,
+    "protein_pdv": 37.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "318677",
+    "name": "California Roll   Salad",
+    "minutes": 12,
+    "ingredients": [
+      "white rice",
+      "seasoned rice vinegar",
+      "lettuce",
+      "cucumber",
+      "avocado",
+      "imitation crabmeat",
+      "soy sauce",
+      "pickled ginger"
+    ],
+    "calories": 455.7,
+    "sodium_pdv": 72.0,
+    "protein_pdv": 34.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "268942",
+    "name": "Cheesy  Tuna Casserole",
+    "minutes": 45,
+    "ingredients": [
+      "kraft macaroni and cheese",
+      "onion",
+      "green bell pepper",
+      "celery",
+      "butter",
+      "cream of celery soup",
+      "tuna",
+      "mushrooms"
+    ],
+    "calories": 383.1,
+    "sodium_pdv": 44.0,
+    "protein_pdv": 43.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "474769",
+    "name": "Coal Miners  Gnocchi",
+    "minutes": 40,
+    "ingredients": [
+      "simply potatoes traditional mashed potatoes",
+      "green onion",
+      "goat cheese",
+      "eggs",
+      "egg yolk",
+      "all-purpose flour",
+      "bacon",
+      "garlic cloves"
+    ],
+    "calories": 325.2,
+    "sodium_pdv": 13.0,
+    "protein_pdv": 34.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "138005",
+    "name": "Country Fried   Pig Fingers",
+    "minutes": 50,
+    "ingredients": [
+      "boneless pork chops",
+      "egg",
+      "milk",
+      "ground black pepper",
+      "seasoning salt",
+      "self-rising flour",
+      "cajun seasoning",
+      "canola oil"
+    ],
+    "calories": 196.4,
+    "sodium_pdv": 6.0,
+    "protein_pdv": 31.0,
+    "low_sodium": true,
+    "high_protein": true
+  },
+  {
+    "id": "216945",
+    "name": "Crab  Noodle Bowl",
+    "minutes": 7,
+    "ingredients": [
+      "stir fry vegetables",
+      "imitation crabmeat",
+      "ramen noodles",
+      "water",
+      "teriyaki marinade"
+    ],
+    "calories": 402.9,
+    "sodium_pdv": 124.0,
+    "protein_pdv": 42.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "50184",
+    "name": "Cream  Of Mushroom Soup",
+    "minutes": 40,
+    "ingredients": [
+      "mushrooms",
+      "margarine",
+      "garlic cloves",
+      "dry-roasted cashews",
+      "water",
+      "vegetable bouillon cubes",
+      "parsley",
+      "chili powder"
+    ],
+    "calories": 473.2,
+    "sodium_pdv": 7.0,
+    "protein_pdv": 28.0,
+    "low_sodium": true,
+    "high_protein": true
+  },
+  {
+    "id": "316470",
+    "name": "Creamsicle  Smoothie",
+    "minutes": 15,
+    "ingredients": [
+      "mangoes",
+      "oranges",
+      "vanilla bean",
+      "strawberries",
+      "ice cubes"
+    ],
+    "calories": 248.7,
+    "sodium_pdv": 0.0,
+    "protein_pdv": 5.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "343338",
+    "name": "Creamy   Vegan Potato Leek Soup",
+    "minutes": 40,
+    "ingredients": [
+      "olive oil",
+      "leeks",
+      "garlic cloves",
+      "russet potatoes",
+      "vegetable broth",
+      "white beans",
+      "fresh rosemary",
+      "salt and pepper"
+    ],
+    "calories": 183.0,
+    "sodium_pdv": 0.0,
+    "protein_pdv": 13.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "242830",
+    "name": "Drunken  Pork Chops",
+    "minutes": 30,
+    "ingredients": [
+      "pork chops",
+      "olive oil",
+      "onion",
+      "fennel seeds",
+      "paprika",
+      "dry white wine",
+      "chicken broth",
+      "fresh lemon juice"
+    ],
+    "calories": 300.5,
+    "sodium_pdv": 6.0,
+    "protein_pdv": 47.0,
+    "low_sodium": true,
+    "high_protein": true
+  },
+  {
+    "id": "336744",
+    "name": "Egg  Cellent Noodles",
+    "minutes": 30,
+    "ingredients": [
+      "ramen noodles",
+      "eggs",
+      "red bell pepper",
+      "black olives",
+      "pepperoni",
+      "italian seasoning",
+      "garlic powder",
+      "mozzarella cheese"
+    ],
+    "calories": 308.0,
+    "sodium_pdv": 30.0,
+    "protein_pdv": 32.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "176717",
+    "name": "Fake   Blueberry Cheesecake",
+    "minutes": 40,
+    "ingredients": [
+      "graham wafers",
+      "vanilla pudding mix",
+      "cool whip",
+      "blueberry pie filling"
+    ],
+    "calories": 328.4,
+    "sodium_pdv": 7.0,
+    "protein_pdv": 1.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "150365",
+    "name": "Fried  Cauliflower",
+    "minutes": 15,
+    "ingredients": [
+      "egg",
+      "plain breadcrumbs",
+      "cauliflower florets",
+      "vegetable oil",
+      "salt",
+      "pepper",
+      "parsley sprig"
+    ],
+    "calories": 161.1,
+    "sodium_pdv": 5.0,
+    "protein_pdv": 12.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "243251",
+    "name": "From The Field  Green Beans  Fresh Herbs And Walnuts",
+    "minutes": 40,
+    "ingredients": [
+      "kosher salt",
+      "ground black pepper",
+      "fresh green beans",
+      "butter",
+      "olive oil",
+      "onions",
+      "mixed herbs",
+      "walnuts"
+    ],
+    "calories": 154.0,
+    "sodium_pdv": 8.0,
+    "protein_pdv": 9.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "20186",
+    "name": "Geebee Special  Sandwiches",
+    "minutes": 20,
+    "ingredients": [
+      "ham",
+      "american cheese",
+      "sweet pickle relish",
+      "ketchup",
+      "hamburger buns"
+    ],
+    "calories": 328.3,
+    "sodium_pdv": 73.0,
+    "protein_pdv": 50.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "243785",
+    "name": "Glazed  Meatloaf",
+    "minutes": 70,
+    "ingredients": [
+      "ground beef",
+      "eggs",
+      "ketchup",
+      "seasoned bread crumbs",
+      "lipton onion soup mix",
+      "brown sugar"
+    ],
+    "calories": 310.7,
+    "sodium_pdv": 27.0,
+    "protein_pdv": 48.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "207525",
+    "name": "Go Bears   Party Ryes",
+    "minutes": 25,
+    "ingredients": [
+      "ground chuck",
+      "bulk pork sausage",
+      "velveeta cheese",
+      "worcestershire sauce",
+      "oregano",
+      "garlic powder",
+      "ground pepper",
+      "rye cocktail bread"
+    ],
+    "calories": 375.4,
+    "sodium_pdv": 30.0,
+    "protein_pdv": 53.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "353044",
+    "name": "Greens To Go  Smoothie",
+    "minutes": 6,
+    "ingredients": [
+      "banana",
+      "water",
+      "honey",
+      "apple",
+      "coconut milk",
+      "flax seed oil",
+      "oat bran",
+      "greens"
+    ],
+    "calories": 209.5,
+    "sodium_pdv": 1.0,
+    "protein_pdv": 5.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "66932",
+    "name": "Healthy  Fried Rice",
+    "minutes": 25,
+    "ingredients": [
+      "brown rice",
+      "olive oil",
+      "peas",
+      "carrot",
+      "broccoli floret",
+      "sliced mushrooms",
+      "egg",
+      "soy sauce"
+    ],
+    "calories": 372.6,
+    "sodium_pdv": 2.0,
+    "protein_pdv": 19.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "226001",
+    "name": "I Can T Believe I Made Cream Puffs",
+    "minutes": 55,
+    "ingredients": [
+      "water",
+      "butter",
+      "all-purpose flour",
+      "eggs",
+      "instant vanilla pudding",
+      "whipped dessert topping mix"
+    ],
+    "calories": 198.6,
+    "sodium_pdv": 8.0,
+    "protein_pdv": 6.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "194665",
+    "name": "Impossible  Bisquick Spinach Feta Pie",
+    "minutes": 50,
+    "ingredients": [
+      "frozen spinach",
+      "onion",
+      "roasted red pepper",
+      "kalamata olive",
+      "feta cheese",
+      "oregano",
+      "fresh ground pepper",
+      "bisquick"
+    ],
+    "calories": 280.0,
+    "sodium_pdv": 34.0,
+    "protein_pdv": 29.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "259693",
+    "name": "It S Too Easy  Pork Chops   Rice Casserole",
+    "minutes": 55,
+    "ingredients": [
+      "vegetable oil",
+      "boneless pork chops",
+      "long-grain rice",
+      "black pepper",
+      "dry onion soup mix",
+      "water"
+    ],
+    "calories": 631.2,
+    "sodium_pdv": 39.0,
+    "protein_pdv": 91.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "152261",
+    "name": "Jamba Juice At Home   Lime It Up  Smoothie",
+    "minutes": 10,
+    "ingredients": [
+      "frozen limeade concentrate",
+      "mango",
+      "strawberry",
+      "lime sorbet",
+      "ice"
+    ],
+    "calories": 286.6,
+    "sodium_pdv": 0.0,
+    "protein_pdv": 0.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "125195",
+    "name": "Kelly S Creamy Cheddar Pea Salad",
+    "minutes": 20,
+    "ingredients": [
+      "frozen peas",
+      "celery",
+      "hard-boiled eggs",
+      "onion",
+      "cheddar cheese",
+      "mayonnaise",
+      "sweet pickle relish",
+      "sugar"
+    ],
+    "calories": 173.1,
+    "sodium_pdv": 11.0,
+    "protein_pdv": 21.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "262208",
+    "name": "Korney  Spinach Dip Stuffing  Side Dish",
+    "minutes": 35,
+    "ingredients": [
+      "spinach dip",
+      "sour cream",
+      "mexicorn whole kernel corn",
+      "stove top stuffing mix monterey style with mushroom and onion",
+      "margarine",
+      "salt and pepper",
+      "pam cooking spray",
+      "aluminum foil"
+    ],
+    "calories": 245.1,
+    "sodium_pdv": 6.0,
+    "protein_pdv": 7.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "207857",
+    "name": "Laings   English Pickled Onions  Copycat",
+    "minutes": 45,
+    "ingredients": [
+      "cooking onions",
+      "pickling spices",
+      "white vinegar"
+    ],
+    "calories": 95.3,
+    "sodium_pdv": 0.0,
+    "protein_pdv": 4.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "221049",
+    "name": "Leftover  Lo Mein For Two",
+    "minutes": 9,
+    "ingredients": [
+      "cooked pasta",
+      "carrots",
+      "peas",
+      "egg",
+      "cooked chicken",
+      "soy sauce",
+      "chicken broth"
+    ],
+    "calories": 302.6,
+    "sodium_pdv": 18.0,
+    "protein_pdv": 36.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "130819",
+    "name": "Lemon Coconut Custard  Pie",
+    "minutes": 60,
+    "ingredients": [
+      "squash",
+      "sugar",
+      "eggs",
+      "flour",
+      "lemon flavoring",
+      "coconut flavoring",
+      "butter",
+      "pie crust"
+    ],
+    "calories": 310.3,
+    "sodium_pdv": 7.0,
+    "protein_pdv": 6.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "158372",
+    "name": "Loaded   Deviled Eggs",
+    "minutes": 20,
+    "ingredients": [
+      "eggs",
+      "bacon",
+      "fresh chives",
+      "white vinegar",
+      "mild cheddar cheese",
+      "sour cream",
+      "paprika"
+    ],
+    "calories": 104.0,
+    "sodium_pdv": 4.0,
+    "protein_pdv": 14.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "179640",
+    "name": "Man  Rice Krispies Treats",
+    "minutes": 20,
+    "ingredients": [
+      "marshmallows",
+      "butter",
+      "rice krispies"
+    ],
+    "calories": 265.2,
+    "sodium_pdv": 10.0,
+    "protein_pdv": 4.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "250883",
+    "name": "Margarita  Dip For Fresh  Or Grilled Fruit",
+    "minutes": 70,
+    "ingredients": [
+      "cream cheese",
+      "frozen limeade concentrate",
+      "orange juice",
+      "cool whip topping"
+    ],
+    "calories": 84.3,
+    "sodium_pdv": 2.0,
+    "protein_pdv": 2.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "293836",
+    "name": "Near East  Rice Pilaf  Low Fat",
+    "minutes": 25,
+    "ingredients": [
+      "canola oil",
+      "orzo pasta",
+      "long-grain rice",
+      "water",
+      "chicken soup powder",
+      "garlic powder",
+      "black pepper",
+      "turmeric"
+    ],
+    "calories": 236.9,
+    "sodium_pdv": 0.0,
+    "protein_pdv": 10.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "261296",
+    "name": "No Harm Eggplant Parm  Ww",
+    "minutes": 70,
+    "ingredients": [
+      "eggplant",
+      "egg white",
+      "fiber one cereal",
+      "italian-style tomato sauce",
+      "fat free mozzarella cheese",
+      "reduced-fat parmesan cheese",
+      "garlic powder",
+      "salt"
+    ],
+    "calories": 141.2,
+    "sodium_pdv": 30.0,
+    "protein_pdv": 31.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "251528",
+    "name": "Not  Lasagna",
+    "minutes": 80,
+    "ingredients": [
+      "lean ground beef",
+      "spaghetti sauce",
+      "italian seasoning",
+      "garlic salt",
+      "cheese ravioli",
+      "mozzarella cheese"
+    ],
+    "calories": 572.9,
+    "sodium_pdv": 60.0,
+    "protein_pdv": 89.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "250833",
+    "name": "Old Ladies On A Bus    Chicken",
+    "minutes": 75,
+    "ingredients": [
+      "chicken pieces",
+      "orange marmalade",
+      "barbecue sauce",
+      "worcestershire sauce",
+      "lemon juice"
+    ],
+    "calories": 401.8,
+    "sodium_pdv": 15.0,
+    "protein_pdv": 51.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "147477",
+    "name": "Pass Me Another   Hot Clam Dip",
+    "minutes": 15,
+    "ingredients": [
+      "sharp cheddar cheese",
+      "green onions",
+      "green bell peppers",
+      "paprika",
+      "worcestershire sauce",
+      "tabasco sauce",
+      "minced clams"
+    ],
+    "calories": 119.9,
+    "sodium_pdv": 7.0,
+    "protein_pdv": 19.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "223349",
+    "name": "Pasta  With Shrimp   Eggplant",
+    "minutes": 50,
+    "ingredients": [
+      "olive oil",
+      "eggplants",
+      "spaghetti squash",
+      "red bell pepper",
+      "yellow bell pepper",
+      "red onion",
+      "oregano",
+      "shrimp"
+    ],
+    "calories": 283.5,
+    "sodium_pdv": 11.0,
+    "protein_pdv": 52.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "197001",
+    "name": "Pink Stuff     Cherry Pie Filling  Pineapple Dessert",
+    "minutes": 5,
+    "ingredients": [
+      "cherry pie filling",
+      "sweetened condensed milk",
+      "crushed pineapple",
+      "pecans",
+      "small marshmallow",
+      "frozen whipped topping"
+    ],
+    "calories": 338.9,
+    "sodium_pdv": 2.0,
+    "protein_pdv": 8.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "60938",
+    "name": "Pizza Pan  Potato Skins",
+    "minutes": 60,
+    "ingredients": [
+      "potatoes",
+      "bacon",
+      "cheddar cheese",
+      "green onions",
+      "oil",
+      "salt",
+      "sour cream"
+    ],
+    "calories": 503.9,
+    "sodium_pdv": 23.0,
+    "protein_pdv": 37.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "354039",
+    "name": "Quick And Healthy Picker Uppers Apple Treats",
+    "minutes": 30,
+    "ingredients": [
+      "baby carrots",
+      "honey",
+      "ground cinnamon",
+      "crescent roll dough",
+      "cardamom",
+      "apples",
+      "sugar",
+      "butter"
+    ],
+    "calories": 222.2,
+    "sodium_pdv": 7.0,
+    "protein_pdv": 7.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "211833",
+    "name": "Roast Pork   And Apple Dinner",
+    "minutes": 30,
+    "ingredients": [
+      "pork chops",
+      "onion",
+      "sliced mushrooms",
+      "balsamic vinaigrette",
+      "minute white rice",
+      "condensed chicken broth",
+      "water",
+      "red apples"
+    ],
+    "calories": 436.9,
+    "sodium_pdv": 21.0,
+    "protein_pdv": 60.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "342620",
+    "name": "Secret Ingredient  Bbq Meatloaf",
+    "minutes": 75,
+    "ingredients": [
+      "ground beef",
+      "egg",
+      "barbecue sauce",
+      "red bell pepper",
+      "sweet onion",
+      "garlic powder",
+      "ground black pepper",
+      "seasoning salt"
+    ],
+    "calories": 429.9,
+    "sodium_pdv": 13.0,
+    "protein_pdv": 67.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "275675",
+    "name": "She Crab  Cream Of Crab Soup",
+    "minutes": 45,
+    "ingredients": [
+      "cream of mushroom soup",
+      "cream of celery soup",
+      "half-and-half",
+      "milk",
+      "sherry wine",
+      "crabmeat",
+      "red pepper",
+      "salt"
+    ],
+    "calories": 777.3,
+    "sodium_pdv": 144.0,
+    "protein_pdv": 62.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "296983",
+    "name": "Skordy  New Potatoes W Rosemary Lemon   Olive Oi",
+    "minutes": 35,
+    "ingredients": [
+      "new potatoes",
+      "lemon, juice of",
+      "lemon, zest of",
+      "rosemary",
+      "olive oil",
+      "garlic cloves"
+    ],
+    "calories": 209.7,
+    "sodium_pdv": 0.0,
+    "protein_pdv": 8.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "166089",
+    "name": "Sticky Chicky   Dump Chicken",
+    "minutes": 55,
+    "ingredients": [
+      "oil",
+      "soy sauce",
+      "smooth peanut butter",
+      "ketchup",
+      "chicken pieces"
+    ],
+    "calories": 306.7,
+    "sodium_pdv": 21.0,
+    "protein_pdv": 45.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "257409",
+    "name": "The Mooch     Zucchini Sandwich",
+    "minutes": 30,
+    "ingredients": [
+      "zucchini",
+      "garlic cloves",
+      "tomatoes",
+      "mayonnaise",
+      "salt",
+      "pepper",
+      "parmesan cheese",
+      "whole wheat bread"
+    ],
+    "calories": 384.4,
+    "sodium_pdv": 25.0,
+    "protein_pdv": 30.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "163238",
+    "name": "The  Creamed Dried Beef Chipped Beef Recipe",
+    "minutes": 75,
+    "ingredients": [
+      "dried beef",
+      "butter",
+      "flour",
+      "milk",
+      "black pepper"
+    ],
+    "calories": 540.6,
+    "sodium_pdv": 78.0,
+    "protein_pdv": 56.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "130815",
+    "name": "We Hate Zucchini Bread   Zucchini Bread",
+    "minutes": 45,
+    "ingredients": [
+      "zucchini",
+      "eggs",
+      "fat",
+      "sugar",
+      "flour",
+      "vanilla",
+      "cinnamon",
+      "salt"
+    ],
+    "calories": 364.4,
+    "sodium_pdv": 10.0,
+    "protein_pdv": 10.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "25538",
+    "name": "Wild Game   Moose Sloppy Joes",
+    "minutes": 15,
+    "ingredients": [
+      "ground moose",
+      "onion",
+      "brown sugar",
+      "hot sauce",
+      "prepared mustard",
+      "ketchup",
+      "barbecue sauce",
+      "salt and pepper"
+    ],
+    "calories": 102.2,
+    "sodium_pdv": 8.0,
+    "protein_pdv": 1.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "32378",
+    "name": "You Bring The Macaroni Salad   Macaroni Salad",
+    "minutes": 20,
+    "ingredients": [
+      "small shell pasta",
+      "mayonnaise",
+      "miracle whip",
+      "sweet onion",
+      "hard-boiled eggs",
+      "sweet pickle juice",
+      "sugar",
+      "colby cheese"
+    ],
+    "calories": 296.8,
+    "sodium_pdv": 6.0,
+    "protein_pdv": 21.0,
+    "low_sodium": true,
+    "high_protein": true
+  },
+  {
+    "id": "16391",
+    "name": "Yummy N  Easiest  Warm Blueberry Sauce",
+    "minutes": 20,
+    "ingredients": [
+      "blueberries",
+      "sugar",
+      "cinnamon",
+      "nutmeg"
+    ],
+    "calories": 326.3,
+    "sodium_pdv": 0.0,
+    "protein_pdv": 3.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "251032",
+    "name": "Like Money For Nuthin    Fudge",
+    "minutes": 25,
+    "ingredients": [
+      "sugar",
+      "condensed milk",
+      "marshmallows",
+      "milk chocolate chips",
+      "margarine"
+    ],
+    "calories": 162.2,
+    "sodium_pdv": 2.0,
+    "protein_pdv": 1.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "315537",
+    "name": "5 Things  Hot Mexican Green Chile Dip",
+    "minutes": 40,
+    "ingredients": [
+      "sour cream",
+      "cheddar cheese",
+      "tomatoes and green chilies",
+      "diced green chilies",
+      "knorr vegetable soup mix"
+    ],
+    "calories": 377.8,
+    "sodium_pdv": 51.0,
+    "protein_pdv": 29.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "487173",
+    "name": "5 Minute Bread  Pizza",
+    "minutes": 45,
+    "ingredients": [
+      "extra virgin olive oil",
+      "black olives",
+      "white onion",
+      "red bell pepper",
+      "pepperoni",
+      "portabella mushrooms",
+      "mozzarella cheese",
+      "pizza sauce"
+    ],
+    "calories": 276.0,
+    "sodium_pdv": 29.0,
+    "protein_pdv": 27.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "341118",
+    "name": "99 Bananas  Foster Oatmeal",
+    "minutes": 10,
+    "ingredients": [
+      "oatmeal",
+      "water",
+      "brown sugar cinnamon syrup",
+      "brown sugar",
+      "butter",
+      "banana",
+      "coffee-mate cinnamon vanilla liquid creamer",
+      "banana schnapps"
+    ],
+    "calories": 288.1,
+    "sodium_pdv": 3.0,
+    "protein_pdv": 7.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "289671",
+    "name": "Almost  Starbucks Frappuccino",
+    "minutes": 5,
+    "ingredients": [
+      "strong coffee",
+      "chocolate ice cream",
+      "chocolate syrup",
+      "sugar",
+      "ice",
+      "whipped cream"
+    ],
+    "calories": 313.0,
+    "sodium_pdv": 8.0,
+    "protein_pdv": 10.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "356884",
+    "name": "Amerikaner   German Vanilla Biscuit",
+    "minutes": 25,
+    "ingredients": [
+      "butter",
+      "sugar",
+      "vanilla",
+      "eggs",
+      "milk",
+      "flour",
+      "starch",
+      "baking powder"
+    ],
+    "calories": 233.0,
+    "sodium_pdv": 5.0,
+    "protein_pdv": 6.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "242",
+    "name": "Any  Muffins",
+    "minutes": 40,
+    "ingredients": [
+      "white flour",
+      "milk",
+      "fat",
+      "egg",
+      "sugar",
+      "baking powder",
+      "salt"
+    ],
+    "calories": 198.1,
+    "sodium_pdv": 7.0,
+    "protein_pdv": 9.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "161843",
+    "name": "Aww   Shucks  Crescent Dough Dessert",
+    "minutes": 50,
+    "ingredients": [
+      "crescent roll dough",
+      "cream cheese",
+      "sugar",
+      "vanilla",
+      "jam",
+      "butter",
+      "cinnamon"
+    ],
+    "calories": 308.5,
+    "sodium_pdv": 8.0,
+    "protein_pdv": 7.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "372665",
+    "name": "Baked  Apple Cinnamon Oatmeal",
+    "minutes": 10,
+    "ingredients": [
+      "apple",
+      "brown sugar",
+      "cinnamon",
+      "oats",
+      "dried cranberries",
+      "margarine",
+      "oatmeal"
+    ],
+    "calories": 109.3,
+    "sodium_pdv": 1.0,
+    "protein_pdv": 3.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "289133",
+    "name": "Berinzila   Eggplant And Ham",
+    "minutes": 60,
+    "ingredients": [
+      "eggplants",
+      "garlic salt",
+      "onion",
+      "butter",
+      "cooked ham",
+      "white wine",
+      "tomatoes",
+      "flour"
+    ],
+    "calories": 365.3,
+    "sodium_pdv": 4.0,
+    "protein_pdv": 43.0,
+    "low_sodium": true,
+    "high_protein": true
+  },
+  {
+    "id": "28951",
+    "name": "Berry Good  Smoothie",
+    "minutes": 5,
+    "ingredients": [
+      "apple juice",
+      "strawberry",
+      "raspberries",
+      "blackberry",
+      "blueberries"
+    ],
+    "calories": 133.0,
+    "sodium_pdv": 0.0,
+    "protein_pdv": 2.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "435497",
+    "name": "Better Than Crack  Brownies",
+    "minutes": 50,
+    "ingredients": [
+      "brownie mix",
+      "water",
+      "vegetable oil",
+      "eggs",
+      "salted peanuts",
+      "reese's peanut butter cups",
+      "milk chocolate chips",
+      "peanut butter"
+    ],
+    "calories": 339.3,
+    "sodium_pdv": 8.0,
+    "protein_pdv": 15.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "505132",
+    "name": "Boo Tiful  Jell O Cups",
+    "minutes": 50,
+    "ingredients": [
+      "boiling water",
+      "orange gelatin",
+      "ice cubes",
+      "cool whip topping",
+      "miniature semisweet chocolate chips"
+    ],
+    "calories": 150.0,
+    "sodium_pdv": 4.0,
+    "protein_pdv": 4.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "165110",
+    "name": "Buffalo  Stuffed Eggs",
+    "minutes": 30,
+    "ingredients": [
+      "eggs",
+      "blue cheese",
+      "mayonnaise",
+      "parsley",
+      "tabasco sauce",
+      "lemon-pepper seasoning",
+      "celery ribs"
+    ],
+    "calories": 120.8,
+    "sodium_pdv": 7.0,
+    "protein_pdv": 14.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "27200",
+    "name": "Call The Fire Department  Hot Wings",
+    "minutes": 75,
+    "ingredients": [
+      "chicken drummettes",
+      "flour",
+      "cayenne pepper",
+      "paprika",
+      "salt",
+      "pepper",
+      "unsalted butter",
+      "cayenne pepper sauce"
+    ],
+    "calories": 835.8,
+    "sodium_pdv": 72.0,
+    "protein_pdv": 148.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "262576",
+    "name": "Caramel  Apples",
+    "minutes": 7,
+    "ingredients": [
+      "apples",
+      "wooden popsicle sticks",
+      "butter",
+      "dark brown sugar",
+      "milk"
+    ],
+    "calories": 253.7,
+    "sodium_pdv": 1.0,
+    "protein_pdv": 1.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "357497",
+    "name": "Chmeur S  Pudding",
+    "minutes": 62,
+    "ingredients": [
+      "flour",
+      "baking powder",
+      "margarine",
+      "sugar",
+      "milk",
+      "egg",
+      "vanilla",
+      "brown sugar"
+    ],
+    "calories": 340.7,
+    "sodium_pdv": 6.0,
+    "protein_pdv": 4.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "201697",
+    "name": "Cheese  Sauce  Dairy Free",
+    "minutes": 10,
+    "ingredients": [
+      "rice milk",
+      "nutritional yeast flakes",
+      "cornstarch",
+      "dry mustard"
+    ],
+    "calories": 252.5,
+    "sodium_pdv": 1.0,
+    "protein_pdv": 39.0,
+    "low_sodium": true,
+    "high_protein": true
+  },
+  {
+    "id": "363009",
+    "name": "Cheeseburger  Cookies And  Fries",
+    "minutes": 20,
+    "ingredients": [
+      "vanilla wafer cookies",
+      "shredded coconut",
+      "peppermint patties",
+      "sesame seeds",
+      "vanilla frosting",
+      "honey",
+      "green food coloring",
+      "red food coloring"
+    ],
+    "calories": 144.5,
+    "sodium_pdv": 3.0,
+    "protein_pdv": 1.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "113150",
+    "name": "Cheeseburger Stuffed  French Bread",
+    "minutes": 40,
+    "ingredients": [
+      "hamburger",
+      "onion",
+      "tomato soup",
+      "garlic salt",
+      "salt",
+      "pepper",
+      "french bread",
+      "butter"
+    ],
+    "calories": 790.6,
+    "sodium_pdv": 81.0,
+    "protein_pdv": 94.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "240622",
+    "name": "Chic To Be Greek  Salad   From Salad Creations",
+    "minutes": 10,
+    "ingredients": [
+      "romaine lettuce",
+      "feta cheese",
+      "pepperoncini peppers",
+      "red onion",
+      "black olives"
+    ],
+    "calories": 403.2,
+    "sodium_pdv": 146.0,
+    "protein_pdv": 44.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "142984",
+    "name": "Chinese  Popcorn",
+    "minutes": 65,
+    "ingredients": [
+      "popped corn",
+      "chow mein noodles",
+      "peanuts",
+      "butter",
+      "sesame oil",
+      "soy sauce",
+      "lemon juice",
+      "ground ginger"
+    ],
+    "calories": 531.1,
+    "sodium_pdv": 17.0,
+    "protein_pdv": 27.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "165385",
+    "name": "Cloud Nine",
+    "minutes": 4,
+    "ingredients": [
+      "cream cheese",
+      "whipped cream",
+      "crushed pineapple",
+      "pineapple juice"
+    ],
+    "calories": 148.3,
+    "sodium_pdv": 3.0,
+    "protein_pdv": 5.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "204270",
+    "name": "Company  Green Beans",
+    "minutes": 20,
+    "ingredients": [
+      "bacon",
+      "onion",
+      "green beans",
+      "whole tomatoes"
+    ],
+    "calories": 135.2,
+    "sodium_pdv": 6.0,
+    "protein_pdv": 9.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "138275",
+    "name": "Country Style  Onion Soup",
+    "minutes": 35,
+    "ingredients": [
+      "white onions",
+      "unsalted butter",
+      "flour",
+      "vegetable stock",
+      "water",
+      "salt"
+    ],
+    "calories": 253.9,
+    "sodium_pdv": 0.0,
+    "protein_pdv": 3.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "160170",
+    "name": "Crazy Easy   Lo Mein",
+    "minutes": 20,
+    "ingredients": [
+      "spaghetti noodles",
+      "cooked ground beef",
+      "beef gravy",
+      "stir fry vegetables",
+      "soy sauce",
+      "garlic powder",
+      "ground ginger",
+      "pepper"
+    ],
+    "calories": 810.9,
+    "sodium_pdv": 65.0,
+    "protein_pdv": 107.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "441744",
+    "name": "Cream Of Whatever  Soup",
+    "minutes": 10,
+    "ingredients": [
+      "butter",
+      "flour",
+      "garlic clove",
+      "milk",
+      "onion powder",
+      "salt",
+      "pepper",
+      "dried thyme"
+    ],
+    "calories": 107.4,
+    "sodium_pdv": 2.0,
+    "protein_pdv": 5.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "271113",
+    "name": "Cream  Of Chicken Soup",
+    "minutes": 40,
+    "ingredients": [
+      "onion",
+      "oil",
+      "water",
+      "raw rice",
+      "chicken stock",
+      "salt and pepper",
+      "frozen peas",
+      "cooked chicken"
+    ],
+    "calories": 171.1,
+    "sodium_pdv": 10.0,
+    "protein_pdv": 17.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "16327",
+    "name": "Creamed  Spinach",
+    "minutes": 12,
+    "ingredients": [
+      "frozen spinach",
+      "onion",
+      "yogurt",
+      "parmesan cheese"
+    ],
+    "calories": 92.5,
+    "sodium_pdv": 5.0,
+    "protein_pdv": 15.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "331715",
+    "name": "Creamy  Mushroom Soup",
+    "minutes": 35,
+    "ingredients": [
+      "baby portabella mushrooms",
+      "onion",
+      "white beans",
+      "mushroom broth",
+      "reduced fat margarine",
+      "white pepper",
+      "salt",
+      "bay leaf"
+    ],
+    "calories": 99.3,
+    "sodium_pdv": 1.0,
+    "protein_pdv": 12.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "249050",
+    "name": "Death By Chocolate  Copycat Dark Chocolate Sauce",
+    "minutes": 5,
+    "ingredients": [
+      "cocoa",
+      "sugar",
+      "water"
+    ],
+    "calories": 80.9,
+    "sodium_pdv": 0.0,
+    "protein_pdv": 2.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "151746",
+    "name": "Diamond  Creme Brulee",
+    "minutes": 80,
+    "ingredients": [
+      "egg yolks",
+      "egg",
+      "sugar",
+      "heavy cream",
+      "vanilla beans",
+      "butter"
+    ],
+    "calories": 648.2,
+    "sodium_pdv": 5.0,
+    "protein_pdv": 8.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "297594",
+    "name": "Dirty  Broccoli",
+    "minutes": 13,
+    "ingredients": [
+      "broccoli",
+      "water",
+      "olive oil",
+      "garlic cloves",
+      "plain breadcrumbs",
+      "dried oregano",
+      "salt",
+      "fresh ground black pepper"
+    ],
+    "calories": 137.1,
+    "sodium_pdv": 10.0,
+    "protein_pdv": 10.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "519068",
+    "name": "Dorito  Popcorn Seasoning",
+    "minutes": 5,
+    "ingredients": [
+      "nutritional yeast",
+      "garlic powder",
+      "onion powder",
+      "cumin",
+      "paprika",
+      "chili powder",
+      "cayenne pepper",
+      "sea salt"
+    ],
+    "calories": 785.7,
+    "sodium_pdv": 788.0,
+    "protein_pdv": 169.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "263831",
+    "name": "Dressed Up  Greek Style  Salad",
+    "minutes": 30,
+    "ingredients": [
+      "romaine lettuce",
+      "salt and pepper",
+      "red onion",
+      "cherry tomatoes",
+      "carrots",
+      "green peppers",
+      "black olives",
+      "feta cheese"
+    ],
+    "calories": 101.1,
+    "sodium_pdv": 10.0,
+    "protein_pdv": 7.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "368320",
+    "name": "Elephant Ear  Dutch Baby",
+    "minutes": 25,
+    "ingredients": [
+      "butter",
+      "eggs",
+      "all-purpose flour",
+      "milk",
+      "cinnamon sugar"
+    ],
+    "calories": 552.2,
+    "sodium_pdv": 13.0,
+    "protein_pdv": 36.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "342619",
+    "name": "Emerald Ecstasy  Green Smoothie",
+    "minutes": 6,
+    "ingredients": [
+      "green grapes",
+      "banana",
+      "fresh pineapple",
+      "apple",
+      "fresh spinach",
+      "ice"
+    ],
+    "calories": 167.9,
+    "sodium_pdv": 1.0,
+    "protein_pdv": 4.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "408907",
+    "name": "Extraordinary  Macaroni And Cheese",
+    "minutes": 30,
+    "ingredients": [
+      "small shell pasta",
+      "butter",
+      "onion",
+      "all-purpose flour",
+      "salt",
+      "milk",
+      "cheddar cheese",
+      "tomatoes"
+    ],
+    "calories": 633.3,
+    "sodium_pdv": 43.0,
+    "protein_pdv": 50.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "371961",
+    "name": "Fabulous  Brownies",
+    "minutes": 35,
+    "ingredients": [
+      "sugar",
+      "butter",
+      "water",
+      "eggs",
+      "vanilla",
+      "flour",
+      "cocoa",
+      "baking powder"
+    ],
+    "calories": 176.3,
+    "sodium_pdv": 4.0,
+    "protein_pdv": 4.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "495344",
+    "name": "Fish Herb Crust",
+    "minutes": 30,
+    "ingredients": [
+      "celery seeds",
+      "dried oregano",
+      "dried basil",
+      "dried parsley",
+      "chives",
+      "cocoa",
+      "tomato ketchup",
+      "green bell peppers"
+    ],
+    "calories": 268.2,
+    "sodium_pdv": 17.0,
+    "protein_pdv": 26.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "460846",
+    "name": "Fooled Me  Flourless Peanut Butter Cookies",
+    "minutes": 15,
+    "ingredients": [
+      "natural-style peanut butter",
+      "crunchy peanut butter",
+      "egg",
+      "splenda sugar substitute",
+      "dark brown sugar",
+      "gluten free baking powder",
+      "vanilla"
+    ],
+    "calories": 115.4,
+    "sodium_pdv": 1.0,
+    "protein_pdv": 8.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "367987",
+    "name": "Fraicheur  Vinaigrette",
+    "minutes": 5,
+    "ingredients": [
+      "white wine vinegar",
+      "granulated sugar",
+      "salt",
+      "dry mustard",
+      "paprika",
+      "instant minced garlic",
+      "olive oil"
+    ],
+    "calories": 168.0,
+    "sodium_pdv": 8.0,
+    "protein_pdv": 0.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "243249",
+    "name": "From The Field  Balsamic Vinaigrette",
+    "minutes": 5,
+    "ingredients": [
+      "red wine vinegar",
+      "balsamic vinegar",
+      "dry mustard",
+      "canola oil",
+      "fresh sage",
+      "fresh basil",
+      "fresh dill",
+      "salt"
+    ],
+    "calories": 192.9,
+    "sodium_pdv": 6.0,
+    "protein_pdv": 0.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "173113",
+    "name": "Fronch  Toast",
+    "minutes": 40,
+    "ingredients": [
+      "whole wheat bread",
+      "soy coffee creamer",
+      "soymilk",
+      "cornstarch",
+      "chickpea flour",
+      "vegetable oil"
+    ],
+    "calories": 141.6,
+    "sodium_pdv": 7.0,
+    "protein_pdv": 11.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "457965",
+    "name": "Gilded  Zucchini",
+    "minutes": 20,
+    "ingredients": [
+      "zucchini",
+      "salt",
+      "eggs",
+      "milk",
+      "breadcrumbs",
+      "oil"
+    ],
+    "calories": 81.8,
+    "sodium_pdv": 8.0,
+    "protein_pdv": 12.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "303070",
+    "name": "Goulash    Heart Healthy Version",
+    "minutes": 40,
+    "ingredients": [
+      "ground turkey",
+      "whole wheat elbow macaroni",
+      "onion",
+      "light cheese whiz",
+      "garlic powder",
+      "diced tomatoes",
+      "salt and pepper"
+    ],
+    "calories": 384.7,
+    "sodium_pdv": 3.0,
+    "protein_pdv": 62.0,
+    "low_sodium": true,
+    "high_protein": true
+  },
+  {
+    "id": "384510",
+    "name": "Granny Squash   Creamed Squash",
+    "minutes": 20,
+    "ingredients": [
+      "yellow squash",
+      "yellow onion",
+      "evaporated milk",
+      "salt",
+      "pepper",
+      "water"
+    ],
+    "calories": 106.2,
+    "sodium_pdv": 4.0,
+    "protein_pdv": 12.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "367865",
+    "name": "Green Eggs  Kid Friendly   High In Iron",
+    "minutes": 8,
+    "ingredients": [
+      "cream",
+      "water",
+      "parmesan cheese",
+      "sea salt",
+      "pepper",
+      "mustard greens",
+      "eggs",
+      "butter"
+    ],
+    "calories": 139.2,
+    "sodium_pdv": 5.0,
+    "protein_pdv": 19.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "391390",
+    "name": "Green  Soup",
+    "minutes": 60,
+    "ingredients": [
+      "quick-cooking barley",
+      "onion",
+      "celery",
+      "pepper",
+      "garlic cloves",
+      "potatoes",
+      "spinach",
+      "chicken stock"
+    ],
+    "calories": 500.7,
+    "sodium_pdv": 52.0,
+    "protein_pdv": 52.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "141937",
+    "name": "Grey Cup  Sourdough",
+    "minutes": 75,
+    "ingredients": [
+      "round sourdough loaf",
+      "cheddar cheese",
+      "sour cream",
+      "cream cheese",
+      "green onion",
+      "worcestershire sauce",
+      "corned beef",
+      "diced green chilies"
+    ],
+    "calories": 124.6,
+    "sodium_pdv": 7.0,
+    "protein_pdv": 8.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "53197",
+    "name": "Grilled   Salmon",
+    "minutes": 15,
+    "ingredients": [
+      "salmon fillets",
+      "blackening seasoning"
+    ],
+    "calories": 178.1,
+    "sodium_pdv": 4.0,
+    "protein_pdv": 57.0,
+    "low_sodium": true,
+    "high_protein": true
+  },
+  {
+    "id": "400273",
+    "name": "Guilt Free Ice Cream Wannabe",
+    "minutes": 5,
+    "ingredients": [
+      "fat free greek yogurt",
+      "unsweetened cocoa powder",
+      "artificial sweetener",
+      "frozen unsweetened mixed berries",
+      "fiber one cereal"
+    ],
+    "calories": 208.7,
+    "sodium_pdv": 13.0,
+    "protein_pdv": 35.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "406331",
+    "name": "Healthified  Decadent Hot Chocolate",
+    "minutes": 15,
+    "ingredients": [
+      "sugar",
+      "unsweetened baking cocoa",
+      "nonfat milk",
+      "fat-free half-and-half",
+      "semi-sweet chocolate chips",
+      "vanilla"
+    ],
+    "calories": 152.5,
+    "sodium_pdv": 4.0,
+    "protein_pdv": 13.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "441118",
+    "name": "Healthy  5 Minute Mug Cake",
+    "minutes": 5,
+    "ingredients": [
+      "white flour",
+      "whole wheat flour",
+      "dark unsweetened cocoa",
+      "raw sugar",
+      "egg",
+      "canola oil",
+      "applesauce",
+      "dark chocolate chips"
+    ],
+    "calories": 488.2,
+    "sodium_pdv": 3.0,
+    "protein_pdv": 22.0,
+    "low_sodium": true,
+    "high_protein": true
+  },
+  {
+    "id": "239866",
+    "name": "Hindu  Spaghetti Casserole",
+    "minutes": 65,
+    "ingredients": [
+      "onions",
+      "butter",
+      "ground beef",
+      "garlic cloves",
+      "tomato paste",
+      "water",
+      "spaghetti",
+      "flour"
+    ],
+    "calories": 639.7,
+    "sodium_pdv": 20.0,
+    "protein_pdv": 43.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "46189",
+    "name": "Homemade  Hamburger Helper",
+    "minutes": 40,
+    "ingredients": [
+      "oil",
+      "onion",
+      "garlic",
+      "salt",
+      "ground beef",
+      "tomatoes",
+      "macaroni and cheese mix",
+      "milk"
+    ],
+    "calories": 447.3,
+    "sodium_pdv": 17.0,
+    "protein_pdv": 56.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "174536",
+    "name": "I Can T Believe It Is Butter  Margarine Spread",
+    "minutes": 25,
+    "ingredients": [
+      "margarine",
+      "buttermilk",
+      "vegetable oil",
+      "butter buds"
+    ],
+    "calories": 144.1,
+    "sodium_pdv": 6.0,
+    "protein_pdv": 0.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "320708",
+    "name": "I Don T Have Any Tahini  Hummus",
+    "minutes": 15,
+    "ingredients": [
+      "chickpeas",
+      "garlic cloves",
+      "lemon juice",
+      "ground cumin",
+      "salt"
+    ],
+    "calories": 86.3,
+    "sodium_pdv": 9.0,
+    "protein_pdv": 7.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "286851",
+    "name": "I Ve Only Got A Quarter Meal",
+    "minutes": 35,
+    "ingredients": [
+      "ground beef",
+      "green peas",
+      "cream of mushroom soup",
+      "milk",
+      "onion",
+      "salt",
+      "pepper"
+    ],
+    "calories": 521.2,
+    "sodium_pdv": 60.0,
+    "protein_pdv": 55.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "280644",
+    "name": "In The Pink  Lemonade",
+    "minutes": 5,
+    "ingredients": [
+      "lemon juice",
+      "sugar",
+      "cold water",
+      "red food coloring",
+      "fruit"
+    ],
+    "calories": 137.9,
+    "sodium_pdv": 0.0,
+    "protein_pdv": 0.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "102035",
+    "name": "It S A Keeper   Fish Stick Casserole",
+    "minutes": 60,
+    "ingredients": [
+      "frozen hash brown potatoes",
+      "cream of chicken soup",
+      "cheddar cheese soup",
+      "mayonnaise",
+      "sweet pickle relish",
+      "spicy brown mustard",
+      "onion",
+      "four-cheese mexican blend cheese"
+    ],
+    "calories": 559.2,
+    "sodium_pdv": 58.0,
+    "protein_pdv": 36.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "146686",
+    "name": "Italian Ized  Pork Chops",
+    "minutes": 67,
+    "ingredients": [
+      "pork chops",
+      "salt and pepper",
+      "yellow onion",
+      "garlic cloves",
+      "stewed tomatoes",
+      "cream of mushroom soup"
+    ],
+    "calories": 326.8,
+    "sodium_pdv": 33.0,
+    "protein_pdv": 50.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "287778",
+    "name": "Jiffy  Deluxe Pizza Sticks",
+    "minutes": 33,
+    "ingredients": [
+      "pizza crust mix",
+      "garlic powder",
+      "tap water",
+      "pepperoni slices",
+      "mozzarella cheese",
+      "parmesan cheese",
+      "margarine"
+    ],
+    "calories": 224.7,
+    "sodium_pdv": 24.0,
+    "protein_pdv": 20.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "384264",
+    "name": "Lamb Chops Sensory Explosion",
+    "minutes": 56,
+    "ingredients": [
+      "lamb chops",
+      "olive oil",
+      "fresh rosemary",
+      "fresh oregano",
+      "dill",
+      "salt",
+      "pepper",
+      "rye flour"
+    ],
+    "calories": 558.7,
+    "sodium_pdv": 29.0,
+    "protein_pdv": 58.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "199545",
+    "name": "Leave Me For You  Chili",
+    "minutes": 10,
+    "ingredients": [
+      "v8 vegetable juice",
+      "chili seasoning mix",
+      "chili starter",
+      "ground beef",
+      "kidney beans"
+    ],
+    "calories": 366.4,
+    "sodium_pdv": 28.0,
+    "protein_pdv": 58.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "427531",
+    "name": "Light  Chocolate Chip Oatmeal Cookies",
+    "minutes": 21,
+    "ingredients": [
+      "margarine",
+      "dark brown sugar",
+      "egg",
+      "vanilla",
+      "cinnamon",
+      "whole wheat flour",
+      "baking powder",
+      "oats"
+    ],
+    "calories": 157.9,
+    "sodium_pdv": 2.0,
+    "protein_pdv": 8.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "287235",
+    "name": "Lighter  Pistachio Pudding Salad",
+    "minutes": 10,
+    "ingredients": [
+      "pineapple chunks",
+      "light whipped topping",
+      "fat-free cottage cheese",
+      "fat-free sugar-free instant pistachio pudding mix"
+    ],
+    "calories": 172.2,
+    "sodium_pdv": 1.0,
+    "protein_pdv": 28.0,
+    "low_sodium": true,
+    "high_protein": true
+  },
+  {
+    "id": "376813",
+    "name": "Magic  Chicken Noodle Soup",
+    "minutes": 40,
+    "ingredients": [
+      "water",
+      "chicken bouillon",
+      "carrots",
+      "celery ribs",
+      "chicken",
+      "diced onion",
+      "wide egg noodles",
+      "oregano"
+    ],
+    "calories": 316.1,
+    "sodium_pdv": 2.0,
+    "protein_pdv": 22.0,
+    "low_sodium": true,
+    "high_protein": true
+  },
+  {
+    "id": "134015",
+    "name": "Magic  Cookie Bars",
+    "minutes": 35,
+    "ingredients": [
+      "butter",
+      "cookie crumbs",
+      "nestle sweetened condensed milk",
+      "semi-sweet chocolate chips",
+      "egg"
+    ],
+    "calories": 197.4,
+    "sodium_pdv": 2.0,
+    "protein_pdv": 5.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "202195",
+    "name": "Mama Mia  Triple Cheese Mostaccioli Bake",
+    "minutes": 50,
+    "ingredients": [
+      "mostaccioli pasta",
+      "butter",
+      "flour",
+      "salt",
+      "pepper",
+      "milk",
+      "sharp cheddar cheese",
+      "parmesan cheese"
+    ],
+    "calories": 360.6,
+    "sodium_pdv": 23.0,
+    "protein_pdv": 34.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "230565",
+    "name": "Margarita  Dip",
+    "minutes": 70,
+    "ingredients": [
+      "cream cheese",
+      "frozen limeade concentrate",
+      "orange juice",
+      "cool whip topping"
+    ],
+    "calories": 682.5,
+    "sodium_pdv": 16.0,
+    "protein_pdv": 21.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "134085",
+    "name": "Mcgriddle  Pancakes Breakfast Sandwich",
+    "minutes": 15,
+    "ingredients": [
+      "bisquick",
+      "egg",
+      "syrup",
+      "milk",
+      "american cheese",
+      "bacon"
+    ],
+    "calories": 480.5,
+    "sodium_pdv": 41.0,
+    "protein_pdv": 27.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "38811",
+    "name": "Meat   Potatoes  Meatloaf",
+    "minutes": 90,
+    "ingredients": [
+      "hash brown potatoes",
+      "onion",
+      "eggs",
+      "italian style breadcrumbs",
+      "ketchup",
+      "salt",
+      "pepper",
+      "lean ground beef"
+    ],
+    "calories": 422.2,
+    "sodium_pdv": 46.0,
+    "protein_pdv": 58.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "401605",
+    "name": "Missy S  Sweet Potato Casserole",
+    "minutes": 50,
+    "ingredients": [
+      "cooked sweet potatoes",
+      "sugar",
+      "butter",
+      "eggs",
+      "milk",
+      "vanilla",
+      "cinnamon",
+      "flour"
+    ],
+    "calories": 548.5,
+    "sodium_pdv": 8.0,
+    "protein_pdv": 11.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "192390",
+    "name": "Moose Milk",
+    "minutes": 10,
+    "ingredients": [
+      "eggnog",
+      "dark rum",
+      "half-and-half cream",
+      "nutmeg",
+      "ice"
+    ],
+    "calories": 349.9,
+    "sodium_pdv": 4.0,
+    "protein_pdv": 16.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "446452",
+    "name": "Mostly  Clean Eating Granola Bars",
+    "minutes": 30,
+    "ingredients": [
+      "oatmeal",
+      "whole wheat flour",
+      "coconut",
+      "baking soda",
+      "sea salt",
+      "applesauce",
+      "agave",
+      "white chocolate chips"
+    ],
+    "calories": 168.2,
+    "sodium_pdv": 6.0,
+    "protein_pdv": 7.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "454621",
+    "name": "Muffalata  Sandwich By Any Name Tastes Great",
+    "minutes": 20,
+    "ingredients": [
+      "whole wheat hoagie rolls",
+      "pesto sauce",
+      "olive salad",
+      "artichoke hearts",
+      "turkey",
+      "ham",
+      "salami",
+      "provolone cheese"
+    ],
+    "calories": 679.2,
+    "sodium_pdv": 86.0,
+    "protein_pdv": 78.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "440388",
+    "name": "Nachos  Casserole",
+    "minutes": 35,
+    "ingredients": [
+      "ground beef",
+      "taco seasoning",
+      "refried beans",
+      "cheese",
+      "green onion",
+      "tortilla chips",
+      "water"
+    ],
+    "calories": 390.5,
+    "sodium_pdv": 59.0,
+    "protein_pdv": 54.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "246224",
+    "name": "Naked  Grilled Salmon",
+    "minutes": 25,
+    "ingredients": [
+      "salmon fillet",
+      "olive oil",
+      "garlic cloves",
+      "cracked black pepper",
+      "sea salt"
+    ],
+    "calories": 163.9,
+    "sodium_pdv": 3.0,
+    "protein_pdv": 45.0,
+    "low_sodium": true,
+    "high_protein": true
+  },
+  {
+    "id": "484992",
+    "name": "Navajo Style  Peach Crisp  Vegan Friendly",
+    "minutes": 60,
+    "ingredients": [
+      "fresh peaches",
+      "natural cane sugar",
+      "unbleached flour",
+      "fresh lemon juice",
+      "yellow cornmeal",
+      "salt",
+      "butter",
+      "pine nuts"
+    ],
+    "calories": 416.5,
+    "sodium_pdv": 10.0,
+    "protein_pdv": 10.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "276865",
+    "name": "Need A Pick Me Up  Banana Peanut Butter Smoothie  No",
+    "minutes": 10,
+    "ingredients": [
+      "banana",
+      "milk",
+      "creamy peanut butter",
+      "unsweetened cocoa powder"
+    ],
+    "calories": 283.3,
+    "sodium_pdv": 5.0,
+    "protein_pdv": 19.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "361927",
+    "name": "No Fettuccine  Spaghetti Alfredo",
+    "minutes": 30,
+    "ingredients": [
+      "heavy whipping cream",
+      "garlic",
+      "white wine",
+      "parmesan cheese",
+      "ground black pepper",
+      "cream cheese",
+      "water",
+      "spaghetti noodles"
+    ],
+    "calories": 749.2,
+    "sodium_pdv": 178.0,
+    "protein_pdv": 51.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "140196",
+    "name": "No Time Flat  Nuked Nachos With Salsa And Cheese",
+    "minutes": 10,
+    "ingredients": [
+      "refried beans",
+      "sour cream",
+      "salsa",
+      "cheddar cheese",
+      "corn tortilla chips"
+    ],
+    "calories": 270.8,
+    "sodium_pdv": 31.0,
+    "protein_pdv": 25.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "196006",
+    "name": "Not Too Sweet  Sweet Potatoes",
+    "minutes": 53,
+    "ingredients": [
+      "yams",
+      "unsalted butter",
+      "dark brown sugar",
+      "honey",
+      "bananas",
+      "half-and-half",
+      "lime, zest of",
+      "salt"
+    ],
+    "calories": 604.9,
+    "sodium_pdv": 3.0,
+    "protein_pdv": 11.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "409229",
+    "name": "Not Your Average Spuds",
+    "minutes": 45,
+    "ingredients": [
+      "russet potatoes",
+      "yellow onion",
+      "bacon drippings",
+      "salt",
+      "pepper"
+    ],
+    "calories": 386.7,
+    "sodium_pdv": 1.0,
+    "protein_pdv": 15.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "296051",
+    "name": "Oh Boy  Waffles",
+    "minutes": 15,
+    "ingredients": [
+      "eggs",
+      "milk",
+      "oil",
+      "flour",
+      "baking powder",
+      "salt",
+      "sugar"
+    ],
+    "calories": 183.4,
+    "sodium_pdv": 10.0,
+    "protein_pdv": 8.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "218648",
+    "name": "One Of  Cookies  No Bake  4 Ingredients",
+    "minutes": 13,
+    "ingredients": [
+      "sugar",
+      "light corn syrup",
+      "creamy peanut butter",
+      "corn flakes"
+    ],
+    "calories": 187.2,
+    "sodium_pdv": 6.0,
+    "protein_pdv": 7.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "256734",
+    "name": "Oopah    Feta Chicken Breasts",
+    "minutes": 55,
+    "ingredients": [
+      "boneless skinless chicken breasts",
+      "lemon juice",
+      "salt",
+      "black pepper",
+      "feta cheese",
+      "green peppers",
+      "roma tomato",
+      "scallions"
+    ],
+    "calories": 217.8,
+    "sodium_pdv": 24.0,
+    "protein_pdv": 58.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "25512",
+    "name": "P Anana Confetti Circles",
+    "minutes": 5,
+    "ingredients": [
+      "banana",
+      "peanut butter",
+      "candy sprinkles"
+    ],
+    "calories": 146.6,
+    "sodium_pdv": 3.0,
+    "protein_pdv": 9.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "18719",
+    "name": "Payday  Candy Bar Squares",
+    "minutes": 10,
+    "ingredients": [
+      "salted peanuts",
+      "butter",
+      "peanut butter chips",
+      "sweetened condensed milk",
+      "miniature marshmallows"
+    ],
+    "calories": 310.6,
+    "sodium_pdv": 12.0,
+    "protein_pdv": 21.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "303944",
+    "name": "Peas  Fit For A King Or Queen",
+    "minutes": 20,
+    "ingredients": [
+      "extra virgin olive oil",
+      "bacon",
+      "shallots",
+      "red pepper flakes",
+      "frozen peas"
+    ],
+    "calories": 417.9,
+    "sodium_pdv": 25.0,
+    "protein_pdv": 25.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "285568",
+    "name": "Philly  Roll Sushi",
+    "minutes": 10,
+    "ingredients": [
+      "cream cheese",
+      "smoked salmon",
+      "english cucumber",
+      "nori",
+      "sushi rice",
+      "toasted sesame seeds"
+    ],
+    "calories": 406.7,
+    "sodium_pdv": 14.0,
+    "protein_pdv": 24.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "130642",
+    "name": "Puerto Rican Style  Fried Rice",
+    "minutes": 15,
+    "ingredients": [
+      "cooked white rice",
+      "oil",
+      "cooked pork",
+      "green olives",
+      "pigeon peas",
+      "roasted sweet red peppers",
+      "garlic powder",
+      "adobo seasoning"
+    ],
+    "calories": 659.1,
+    "sodium_pdv": 3.0,
+    "protein_pdv": 54.0,
+    "low_sodium": true,
+    "high_protein": true
+  },
+  {
+    "id": "192542",
+    "name": "Rainbow Chicken Strips",
+    "minutes": 50,
+    "ingredients": [
+      "boneless skinless chicken breasts",
+      "goldfish crackers",
+      "panko breadcrumbs",
+      "parmesan cheese",
+      "olive oil"
+    ],
+    "calories": 365.2,
+    "sodium_pdv": 19.0,
+    "protein_pdv": 53.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "147563",
+    "name": "Reasonable  Lemon Chicken And Potatoes",
+    "minutes": 55,
+    "ingredients": [
+      "boneless skinless chicken breasts",
+      "lemon-pepper seasoning",
+      "potatoes",
+      "butter",
+      "lemon juice",
+      "salt"
+    ],
+    "calories": 593.0,
+    "sodium_pdv": 18.0,
+    "protein_pdv": 65.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "193719",
+    "name": "Royal  Turkey Stuffing",
+    "minutes": 75,
+    "ingredients": [
+      "potatoes",
+      "onions",
+      "celery",
+      "breadcrumbs",
+      "butter",
+      "ground sage",
+      "salt",
+      "fresh ground pepper"
+    ],
+    "calories": 533.9,
+    "sodium_pdv": 11.0,
+    "protein_pdv": 25.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "38852",
+    "name": "Second Only To My Meatloaf  Meatballs",
+    "minutes": 90,
+    "ingredients": [
+      "ground beef",
+      "oatmeal",
+      "onion",
+      "egg",
+      "milk",
+      "salt",
+      "ketchup",
+      "vinegar"
+    ],
+    "calories": 493.4,
+    "sodium_pdv": 84.0,
+    "protein_pdv": 53.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "186143",
+    "name": "Sin Free  Fries",
+    "minutes": 35,
+    "ingredients": [
+      "potato",
+      "salt",
+      "non-fat cooking spray"
+    ],
+    "calories": 284.1,
+    "sodium_pdv": 0.0,
+    "protein_pdv": 14.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "250232",
+    "name": "Skinny  Fries",
+    "minutes": 50,
+    "ingredients": [
+      "baking potatoes",
+      "oil",
+      "cajun seasoning",
+      "salt and pepper"
+    ],
+    "calories": 160.2,
+    "sodium_pdv": 0.0,
+    "protein_pdv": 5.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "134787",
+    "name": "So I Cheated  Refrigerator Dills",
+    "minutes": 20,
+    "ingredients": [
+      "dill pickle",
+      "onion",
+      "cayenne",
+      "garlic cloves",
+      "vinegar",
+      "canning salt",
+      "water",
+      "dill"
+    ],
+    "calories": 432.4,
+    "sodium_pdv": 2444.0,
+    "protein_pdv": 35.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "154576",
+    "name": "Soft As Wonder   White Bread",
+    "minutes": 30,
+    "ingredients": [
+      "water",
+      "salt",
+      "margarine",
+      "honey",
+      "all-purpose flour",
+      "powdered milk",
+      "sugar",
+      "bread machine yeast"
+    ],
+    "calories": 162.0,
+    "sodium_pdv": 9.0,
+    "protein_pdv": 8.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "52565",
+    "name": "Somebody Stole My Cookie  Cookies",
+    "minutes": 10,
+    "ingredients": [
+      "corn syrup",
+      "sugar",
+      "peanut butter",
+      "rice krispies",
+      "chocolate chips",
+      "butterscotch chips"
+    ],
+    "calories": 440.6,
+    "sodium_pdv": 10.0,
+    "protein_pdv": 18.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "53152",
+    "name": "Souper  Easy Macaroni And Cheese",
+    "minutes": 45,
+    "ingredients": [
+      "nacho cheese soup",
+      "cheddar cheese",
+      "milk",
+      "prepared mustard",
+      "black pepper",
+      "elbow macaroni",
+      "french-fried onions"
+    ],
+    "calories": 315.3,
+    "sodium_pdv": 10.0,
+    "protein_pdv": 30.0,
+    "low_sodium": true,
+    "high_protein": true
+  },
+  {
+    "id": "343821",
+    "name": "Starbucks  Oat Fudge Bars",
+    "minutes": 45,
+    "ingredients": [
+      "sugar",
+      "brown sugar",
+      "butter",
+      "eggs",
+      "flour",
+      "baking soda",
+      "oats",
+      "sweetened condensed milk"
+    ],
+    "calories": 397.2,
+    "sodium_pdv": 7.0,
+    "protein_pdv": 13.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "168420",
+    "name": "Steel Magnolias Cuppa Cake",
+    "minutes": 50,
+    "ingredients": [
+      "fruit cocktail in heavy syrup",
+      "self rising flour",
+      "white sugar"
+    ],
+    "calories": 174.7,
+    "sodium_pdv": 8.0,
+    "protein_pdv": 3.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "389301",
+    "name": "Subway  White Chocolate Macadamia Nut Cookies",
+    "minutes": 20,
+    "ingredients": [
+      "butter",
+      "brown sugar",
+      "granulated sugar",
+      "eggs",
+      "vanilla",
+      "unbleached white flour",
+      "baking soda",
+      "salt"
+    ],
+    "calories": 221.8,
+    "sodium_pdv": 7.0,
+    "protein_pdv": 4.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "29916",
+    "name": "Sweet Dreams  Shake",
+    "minutes": 10,
+    "ingredients": [
+      "milk",
+      "banana",
+      "honey"
+    ],
+    "calories": 325.0,
+    "sodium_pdv": 5.0,
+    "protein_pdv": 18.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "496766",
+    "name": "Take Me To Spain  Tortilla Espanola  5Fix",
+    "minutes": 25,
+    "ingredients": [
+      "olive oil",
+      "simply potatoes diced potatoes with onion",
+      "eggs",
+      "kosher salt",
+      "aioli"
+    ],
+    "calories": 381.7,
+    "sodium_pdv": 42.0,
+    "protein_pdv": 25.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "327141",
+    "name": "The Other White Meat  Chicken Salad Sandwich",
+    "minutes": 20,
+    "ingredients": [
+      "pork chops",
+      "red onions",
+      "carrot",
+      "lemon juice",
+      "mayonnaise",
+      "celery seeds",
+      "dried cranberries",
+      "pecans"
+    ],
+    "calories": 426.6,
+    "sodium_pdv": 15.0,
+    "protein_pdv": 44.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "342698",
+    "name": "The Ultimate Brownie",
+    "minutes": 55,
+    "ingredients": [
+      "unsweetened chocolate squares",
+      "butter",
+      "eggs",
+      "sugar",
+      "vanilla",
+      "flour",
+      "salt",
+      "pecans"
+    ],
+    "calories": 343.0,
+    "sodium_pdv": 9.0,
+    "protein_pdv": 9.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "304814",
+    "name": "The  Marinade",
+    "minutes": 15,
+    "ingredients": [
+      "minced garlic cloves",
+      "mccormick's montreal brand steak seasoning",
+      "paprika",
+      "hot sauce",
+      "worcestershire sauce",
+      "red wine vinegar",
+      "extra virgin olive oil",
+      "flank steak"
+    ],
+    "calories": 354.1,
+    "sodium_pdv": 6.0,
+    "protein_pdv": 48.0,
+    "low_sodium": true,
+    "high_protein": true
+  },
+  {
+    "id": "240369",
+    "name": "Tofu Noodle  Tuna Casserole",
+    "minutes": 40,
+    "ingredients": [
+      "tofu shirataki noodles",
+      "98% fat-free cream of mushroom soup",
+      "albacore tuna",
+      "frozen baby peas",
+      "black pepper",
+      "onion powder",
+      "salt",
+      "cheddar cheese"
+    ],
+    "calories": 190.4,
+    "sodium_pdv": 13.0,
+    "protein_pdv": 50.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "157160",
+    "name": "Tuxedo  Chocolate Covered Strawberries",
+    "minutes": 75,
+    "ingredients": [
+      "strawberries",
+      "semi-sweet chocolate chips",
+      "white chocolate"
+    ],
+    "calories": 183.1,
+    "sodium_pdv": 0.0,
+    "protein_pdv": 3.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "35632",
+    "name": "Twist Your Own Way  Mayonnaise  This One Is With Garlic Twist",
+    "minutes": 7,
+    "ingredients": [
+      "mayonnaise",
+      "garlic",
+      "olive oil",
+      "lemon juice",
+      "hot pepper sauce"
+    ],
+    "calories": 252.2,
+    "sodium_pdv": 0.0,
+    "protein_pdv": 1.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "21357",
+    "name": "U  Wing It Pork Loin Chops",
+    "minutes": 65,
+    "ingredients": [
+      "pork loin chops",
+      "olive oil",
+      "onion",
+      "garlic cloves",
+      "sour cream",
+      "horseradish",
+      "grainy mustard",
+      "ranch dressing"
+    ],
+    "calories": 628.9,
+    "sodium_pdv": 21.0,
+    "protein_pdv": 84.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "205443",
+    "name": "Vegan Mac Un Cheese",
+    "minutes": 30,
+    "ingredients": [
+      "pasta",
+      "vanilla-flavored soymilk",
+      "soy margarine",
+      "vegan mayonnaise",
+      "nutritional yeast",
+      "turmeric",
+      "ground sage",
+      "salt"
+    ],
+    "calories": 422.7,
+    "sodium_pdv": 18.0,
+    "protein_pdv": 46.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "198343",
+    "name": "We Re Going Bananas  Bread",
+    "minutes": 72,
+    "ingredients": [
+      "sugar",
+      "eggs",
+      "vegetable oil",
+      "flour",
+      "baking soda",
+      "salt",
+      "cinnamon",
+      "allspice"
+    ],
+    "calories": 264.5,
+    "sodium_pdv": 10.0,
+    "protein_pdv": 6.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "293049",
+    "name": "Wicked  Chocolate Chip Muffins",
+    "minutes": 30,
+    "ingredients": [
+      "flour",
+      "sugar",
+      "baking powder",
+      "chocolate chips",
+      "butter",
+      "egg",
+      "milk"
+    ],
+    "calories": 331.6,
+    "sodium_pdv": 9.0,
+    "protein_pdv": 10.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "129919",
+    "name": "Wolf Creek Inn  Macaroni   Cheese",
+    "minutes": 80,
+    "ingredients": [
+      "elbow macaroni",
+      "butter",
+      "flour",
+      "salt",
+      "white pepper",
+      "dry mustard",
+      "milk",
+      "tabasco sauce"
+    ],
+    "calories": 776.4,
+    "sodium_pdv": 45.0,
+    "protein_pdv": 72.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "474258",
+    "name": "You Want Me To Do What To The Buttered Noodles",
+    "minutes": 15,
+    "ingredients": [
+      "egg noodles",
+      "butter"
+    ],
+    "calories": 531.8,
+    "sodium_pdv": 9.0,
+    "protein_pdv": 24.0,
+    "low_sodium": true,
+    "high_protein": true
+  },
+  {
+    "id": "209322",
+    "name": "You Won T Believe They Are Baked  Chicken Fingers",
+    "minutes": 35,
+    "ingredients": [
+      "vegetable oil",
+      "boneless skinless chicken breast",
+      "yogurt",
+      "ketchup",
+      "dijon mustard",
+      "worcestershire sauce",
+      "pepper",
+      "corn flake crumbs"
+    ],
+    "calories": 200.3,
+    "sodium_pdv": 9.0,
+    "protein_pdv": 55.0,
+    "low_sodium": true,
+    "high_protein": true
+  },
+  {
+    "id": "240447",
+    "name": "Ber Quick Banoffee Pudding   Dessert",
+    "minutes": 20,
+    "ingredients": [
+      "banana",
+      "dulce de leche",
+      "digestive biscuits"
+    ],
+    "calories": 105.0,
+    "sodium_pdv": 0.0,
+    "protein_pdv": 2.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "11878",
+    "name": "90S Style Meatloaf",
+    "minutes": 75,
+    "ingredients": [
+      "lean ground beef",
+      "ground lean pork",
+      "onion",
+      "egg",
+      "cooked barley",
+      "zucchini",
+      "oat bran",
+      "ketchup"
+    ],
+    "calories": 240.8,
+    "sodium_pdv": 7.0,
+    "protein_pdv": 33.0,
+    "low_sodium": true,
+    "high_protein": true
+  },
+  {
+    "id": "98821",
+    "name": "Better Than Sex  Cheese Ball",
+    "minutes": 10,
+    "ingredients": [
+      "cream cheese",
+      "butter",
+      "green olives",
+      "green onion",
+      "walnuts"
+    ],
+    "calories": 133.6,
+    "sodium_pdv": 3.0,
+    "protein_pdv": 3.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "51922",
+    "name": "Cream  Of Mushroom Soup",
+    "minutes": 10,
+    "ingredients": [
+      "walnuts",
+      "garlic",
+      "water",
+      "shoyu",
+      "rosemary",
+      "flax seeds",
+      "mushroom",
+      "sliced mushrooms"
+    ],
+    "calories": 472.9,
+    "sodium_pdv": 38.0,
+    "protein_pdv": 28.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "11363",
+    "name": "Denny S  Vegetable Beef Barley Soup",
+    "minutes": 40,
+    "ingredients": [
+      "ground beef",
+      "frozen mixed vegetables",
+      "barley",
+      "beef broth",
+      "tomatoes"
+    ],
+    "calories": 244.5,
+    "sodium_pdv": 75.0,
+    "protein_pdv": 39.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "63131",
+    "name": "Get Up   Go  Bars",
+    "minutes": 10,
+    "ingredients": [
+      "sugar",
+      "light corn syrup",
+      "peanut butter",
+      "grape-nuts cereal",
+      "rolled oats",
+      "sliced almonds",
+      "dried cranberries"
+    ],
+    "calories": 245.2,
+    "sodium_pdv": 6.0,
+    "protein_pdv": 12.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "108819",
+    "name": "Good For You  Berry Truffles",
+    "minutes": 20,
+    "ingredients": [
+      "walnuts",
+      "dates",
+      "frozen raspberries",
+      "cocoa powder"
+    ],
+    "calories": 93.8,
+    "sodium_pdv": 0.0,
+    "protein_pdv": 3.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "292317",
+    "name": "Ibarra  Hot Chocolate Lovers",
+    "minutes": 25,
+    "ingredients": [
+      "milk",
+      "mexican chocolate",
+      "vanilla bean",
+      "whipped cream",
+      "ground cinnamon"
+    ],
+    "calories": 132.6,
+    "sodium_pdv": 1.0,
+    "protein_pdv": 6.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "19953",
+    "name": "Lighter  Hamburger Stroganoff",
+    "minutes": 15,
+    "ingredients": [
+      "lean ground beef",
+      "butter",
+      "wine",
+      "onion",
+      "mushrooms",
+      "flour",
+      "fat-free chicken broth",
+      "nonfat sour cream"
+    ],
+    "calories": 215.9,
+    "sodium_pdv": 15.0,
+    "protein_pdv": 37.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "238453",
+    "name": "Old Style  Pancakes",
+    "minutes": 15,
+    "ingredients": [
+      "bisquick",
+      "eggs",
+      "beer"
+    ],
+    "calories": 425.5,
+    "sodium_pdv": 44.0,
+    "protein_pdv": 21.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "97968",
+    "name": "Sesame  Noodles With Peanut Sauce",
+    "minutes": 30,
+    "ingredients": [
+      "garlic",
+      "natural-style peanut butter",
+      "soy sauce",
+      "sugar",
+      "hot chili oil",
+      "rice wine",
+      "spaghetti",
+      "green onions"
+    ],
+    "calories": 472.5,
+    "sodium_pdv": 56.0,
+    "protein_pdv": 36.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "413910",
+    "name": "Sin Amon Brown Sugar Oatmeal",
+    "minutes": 7,
+    "ingredients": [
+      "water",
+      "ground cinnamon",
+      "vanilla extract",
+      "splenda brown sugar blend",
+      "i can't believe it's not butter spread",
+      "rolled oats"
+    ],
+    "calories": 178.3,
+    "sodium_pdv": 0.0,
+    "protein_pdv": 10.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "154187",
+    "name": "So Simple  Cauliflower Mash",
+    "minutes": 30,
+    "ingredients": [
+      "cauliflower florets",
+      "ranch salad dressing",
+      "green onion",
+      "salt and pepper"
+    ],
+    "calories": 83.4,
+    "sodium_pdv": 5.0,
+    "protein_pdv": 5.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "327979",
+    "name": "Spring In Your Step  Smoothie  Raw Food",
+    "minutes": 5,
+    "ingredients": [
+      "papaya",
+      "pineapple",
+      "honeydew melon"
+    ],
+    "calories": 165.5,
+    "sodium_pdv": 0.0,
+    "protein_pdv": 4.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "196319",
+    "name": "Sweet  Broccoli Salad",
+    "minutes": 20,
+    "ingredients": [
+      "broccoli",
+      "bacon",
+      "sharp cheddar cheese",
+      "red onion",
+      "vinegar",
+      "sugar",
+      "mayonnaise",
+      "miracle whip"
+    ],
+    "calories": 510.2,
+    "sodium_pdv": 31.0,
+    "protein_pdv": 24.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "184785",
+    "name": "Taco  Hot Dogs",
+    "minutes": 20,
+    "ingredients": [
+      "hot chili sauce",
+      "hot chili peppers",
+      "hot dogs",
+      "hot dog buns",
+      "lettuce",
+      "cheddar cheese"
+    ],
+    "calories": 302.6,
+    "sodium_pdv": 48.0,
+    "protein_pdv": 22.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "247277",
+    "name": "Leftover   Turkey Biryani With Red Onion And Cilantro",
+    "minutes": 35,
+    "ingredients": [
+      "sunflower oil",
+      "carrots",
+      "red onions",
+      "basmati rice",
+      "hot chicken stock",
+      "turkey",
+      "curry paste",
+      "cilantro"
+    ],
+    "calories": 504.9,
+    "sodium_pdv": 28.0,
+    "protein_pdv": 51.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "449891",
+    "name": "Add Adjective Here  Apple Crisp",
+    "minutes": 60,
+    "ingredients": [
+      "rolled oats",
+      "flour",
+      "brown sugar",
+      "salt",
+      "cinnamon",
+      "butter",
+      "apples"
+    ],
+    "calories": 162.6,
+    "sodium_pdv": 4.0,
+    "protein_pdv": 3.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "32088",
+    "name": "Almost  No Fat Chocolate Cake",
+    "minutes": 50,
+    "ingredients": [
+      "unsweetened cocoa",
+      "all-purpose flour",
+      "baking powder",
+      "baking soda",
+      "egg whites",
+      "dark brown sugar",
+      "plain fat-free yogurt",
+      "vanilla extract"
+    ],
+    "calories": 196.2,
+    "sodium_pdv": 9.0,
+    "protein_pdv": 11.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "286681",
+    "name": "Awesome   Our Family Cranberry Salad",
+    "minutes": 30,
+    "ingredients": [
+      "cranberries",
+      "pecans",
+      "sugar",
+      "lemon jell-o gelatin",
+      "celery",
+      "hot water",
+      "crushed pineapple"
+    ],
+    "calories": 388.3,
+    "sodium_pdv": 7.0,
+    "protein_pdv": 8.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "361328",
+    "name": "Balalit  Saweeya Or Seviyan  Sweet Vermicelli Breakfast",
+    "minutes": 43,
+    "ingredients": [
+      "rice vermicelli",
+      "sugar",
+      "ground cardamom",
+      "rose water",
+      "olive oil",
+      "saffron",
+      "water"
+    ],
+    "calories": 666.0,
+    "sodium_pdv": 9.0,
+    "protein_pdv": 7.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "55809",
+    "name": "Don T Eat The  Yellow Snowman Cookies",
+    "minutes": 17,
+    "ingredients": [
+      "lemon cake mix",
+      "vegetable oil",
+      "eggs",
+      "flaked coconut",
+      "decorative candies",
+      "miniature chocolate chip",
+      "candy sprinkles"
+    ],
+    "calories": 141.9,
+    "sodium_pdv": 6.0,
+    "protein_pdv": 3.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "420409",
+    "name": "Herman Starter  Sweet Rolls",
+    "minutes": 30,
+    "ingredients": [
+      "herman starter",
+      "all-purpose flour",
+      "baking powder",
+      "baking soda",
+      "salt",
+      "light brown sugar",
+      "vegetable oil",
+      "cinnamon"
+    ],
+    "calories": 258.0,
+    "sodium_pdv": 8.0,
+    "protein_pdv": 3.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "246617",
+    "name": "Leftover  Chicken  Spinach And Yellow Pepper Rice",
+    "minutes": 30,
+    "ingredients": [
+      "olive oil",
+      "yellow pepper",
+      "medium-grain white rice",
+      "white wine",
+      "chicken stock",
+      "cooked chicken",
+      "baby spinach leaves",
+      "salt & freshly ground black pepper"
+    ],
+    "calories": 485.8,
+    "sodium_pdv": 17.0,
+    "protein_pdv": 40.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "221942",
+    "name": "Leftover  Rice Pudding",
+    "minutes": 30,
+    "ingredients": [
+      "rice",
+      "milk",
+      "sugar",
+      "salt",
+      "nutmeg",
+      "vanilla",
+      "raisins",
+      "cinnamon"
+    ],
+    "calories": 418.1,
+    "sodium_pdv": 6.0,
+    "protein_pdv": 17.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "198073",
+    "name": "Make Ahead  Flaky Sausage Foldovers",
+    "minutes": 40,
+    "ingredients": [
+      "hot pork sausage",
+      "garlic powder",
+      "pizza sauce",
+      "refrigerated pie crusts",
+      "egg"
+    ],
+    "calories": 138.8,
+    "sodium_pdv": 7.0,
+    "protein_pdv": 6.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "15063",
+    "name": "My Own Lazy Day Recipe   Chicken Noodle Soup",
+    "minutes": 35,
+    "ingredients": [
+      "boneless skinless chicken breasts",
+      "carrot",
+      "water",
+      "fat free chicken broth",
+      "cream of chicken soup",
+      "dry fettuccine"
+    ],
+    "calories": 315.2,
+    "sodium_pdv": 28.0,
+    "protein_pdv": 36.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "99065",
+    "name": "Oven  Chicken Kiev",
+    "minutes": 50,
+    "ingredients": [
+      "boneless chicken breast halves",
+      "butter",
+      "seasoned bread crumbs",
+      "parmesan cheese",
+      "basil",
+      "oregano",
+      "white wine",
+      "green onion"
+    ],
+    "calories": 669.7,
+    "sodium_pdv": 29.0,
+    "protein_pdv": 83.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "15202",
+    "name": "Potatoes With Garlic And Cheese  Pommes De Terre A L Ail",
+    "minutes": 55,
+    "ingredients": [
+      "bacon",
+      "olive oil",
+      "red potatoes",
+      "salt and black pepper",
+      "gruyere cheese",
+      "garlic",
+      "parsley",
+      "double cream"
+    ],
+    "calories": 354.7,
+    "sodium_pdv": 11.0,
+    "protein_pdv": 22.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "15211",
+    "name": "Potatoes  Pommes Anna",
+    "minutes": 55,
+    "ingredients": [
+      "potatoes",
+      "butter",
+      "salt and black pepper"
+    ],
+    "calories": 285.9,
+    "sodium_pdv": 6.0,
+    "protein_pdv": 6.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "15209",
+    "name": "Potatoes  Pommes Lyonnaise",
+    "minutes": 80,
+    "ingredients": [
+      "potatoes",
+      "onions",
+      "butter",
+      "pork fat",
+      "salt and pepper",
+      "parsley"
+    ],
+    "calories": 253.0,
+    "sodium_pdv": 2.0,
+    "protein_pdv": 7.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "142215",
+    "name": "Spanish  Corn",
+    "minutes": 15,
+    "ingredients": [
+      "corn",
+      "butter",
+      "tomatoes",
+      "green onion",
+      "fresh cilantro"
+    ],
+    "calories": 348.5,
+    "sodium_pdv": 5.0,
+    "protein_pdv": 15.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "229979",
+    "name": "Surprise   Russian Tea Cakes",
+    "minutes": 30,
+    "ingredients": [
+      "butter",
+      "confectioners' sugar",
+      "all-purpose flour",
+      "vanilla",
+      "salt",
+      "nuts",
+      "vanilla caramels"
+    ],
+    "calories": 101.4,
+    "sodium_pdv": 2.0,
+    "protein_pdv": 2.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "128840",
+    "name": "T W A  Meatballs For Spaghetti",
+    "minutes": 35,
+    "ingredients": [
+      "ground chuck",
+      "fresh breadcrumb",
+      "garlic clove",
+      "onion",
+      "fresh parsley",
+      "sweet basil",
+      "salt",
+      "black pepper"
+    ],
+    "calories": 161.1,
+    "sodium_pdv": 17.0,
+    "protein_pdv": 22.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "407659",
+    "name": "Un Refried Beans",
+    "minutes": 90,
+    "ingredients": [
+      "dried pinto beans",
+      "olive oil",
+      "onions",
+      "chili powder",
+      "cumin",
+      "salt",
+      "cayenne powder",
+      "oregano"
+    ],
+    "calories": 266.1,
+    "sodium_pdv": 17.0,
+    "protein_pdv": 28.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "147286",
+    "name": "Chewy English Flapjack",
+    "minutes": 40,
+    "ingredients": [
+      "porridge oats",
+      "butter",
+      "golden syrup",
+      "sugar",
+      "chocolate chips",
+      "raisins",
+      "nuts"
+    ],
+    "calories": 362.6,
+    "sodium_pdv": 5.0,
+    "protein_pdv": 10.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "349331",
+    "name": "Hot Kielbasa Dip",
+    "minutes": 15,
+    "ingredients": [
+      "cream cheese",
+      "sour cream",
+      "milk",
+      "mayonnaise",
+      "worcestershire sauce",
+      "kielbasa",
+      "parmesan cheese",
+      "green onion"
+    ],
+    "calories": 511.6,
+    "sodium_pdv": 45.0,
+    "protein_pdv": 33.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "230686",
+    "name": "Low Calorie  Lemon Chiffon Pie",
+    "minutes": 20,
+    "ingredients": [
+      "cornstarch",
+      "unsweetened pineapple juice",
+      "honey",
+      "lemon juice",
+      "lemon rind",
+      "cool whip lite"
+    ],
+    "calories": 136.9,
+    "sodium_pdv": 0.0,
+    "protein_pdv": 2.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "483029",
+    "name": "S W O C   Pie Cookies",
+    "minutes": 12,
+    "ingredients": [
+      "milk chocolate chips",
+      "shortening",
+      "raisins",
+      "almonds"
+    ],
+    "calories": 105.8,
+    "sodium_pdv": 0.0,
+    "protein_pdv": 3.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "468143",
+    "name": "Ultimate  Dark Chocolate Oreo Truffle",
+    "minutes": 30,
+    "ingredients": [
+      "oreo cookies",
+      "philadelphia cream cheese",
+      "baker's semi-sweet baking chocolate"
+    ],
+    "calories": 172.3,
+    "sodium_pdv": 5.0,
+    "protein_pdv": 5.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "344503",
+    "name": "Disgustingly Rich  Brownies",
+    "minutes": 10,
+    "ingredients": [
+      "white sugar",
+      "eggs",
+      "cocoa powder",
+      "flour",
+      "salt",
+      "butter",
+      "vanilla extract",
+      "walnuts"
+    ],
+    "calories": 391.8,
+    "sodium_pdv": 8.0,
+    "protein_pdv": 8.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "468652",
+    "name": "Tasty Dish S      Not So Hot  Pumpkin Pie Steamer For 2",
+    "minutes": 7,
+    "ingredients": [
+      "milk",
+      "pumpkin pie spice",
+      "sugar",
+      "pure vanilla extract",
+      "cinnamon sticks",
+      "nutmeg"
+    ],
+    "calories": 118.3,
+    "sodium_pdv": 3.0,
+    "protein_pdv": 12.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "251800",
+    "name": "Tasty Dish S    Heffalumps And Woozles",
+    "minutes": 5,
+    "ingredients": [
+      "chocolate-covered peanuts",
+      "pretzel"
+    ],
+    "calories": 817.6,
+    "sodium_pdv": 65.0,
+    "protein_pdv": 42.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "423369",
+    "name": "Tasty S    Deluxe Cinnamon Toast",
+    "minutes": 8,
+    "ingredients": [
+      "mixed spice",
+      "vanilla powder",
+      "sugar",
+      "butter",
+      "bread"
+    ],
+    "calories": 774.0,
+    "sodium_pdv": 0.0,
+    "protein_pdv": 0.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "484526",
+    "name": "Baked Potato   Baked  Microwaved Or Grilled",
+    "minutes": 64,
+    "ingredients": [
+      "baking potatoes",
+      "aluminum foil",
+      "butter",
+      "oil",
+      "shortening",
+      "margarine",
+      "sour cream",
+      "bacon"
+    ],
+    "calories": 118.3,
+    "sodium_pdv": 0.0,
+    "protein_pdv": 5.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "118801",
+    "name": "Light   Berry Loaf",
+    "minutes": 65,
+    "ingredients": [
+      "light cream cheese",
+      "sugar",
+      "egg whites",
+      "lemons, rind of",
+      "flour",
+      "baking soda",
+      "fat free sour cream",
+      "mixed berries"
+    ],
+    "calories": 174.8,
+    "sodium_pdv": 3.0,
+    "protein_pdv": 7.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "269443",
+    "name": "Spicy Cheese Dip",
+    "minutes": 11,
+    "ingredients": [
+      "cheddar cheese",
+      "salt",
+      "black pepper",
+      "garlic powder",
+      "jalapeno pepper",
+      "milk",
+      "paprika"
+    ],
+    "calories": 384.9,
+    "sodium_pdv": 62.0,
+    "protein_pdv": 47.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "323492",
+    "name": "From Stephanie S Kitchen",
+    "minutes": 12,
+    "ingredients": [
+      "eggs",
+      "milk",
+      "fresh parsley",
+      "cheddar cheese",
+      "parmesan cheese",
+      "cooked bacon"
+    ],
+    "calories": 97.5,
+    "sodium_pdv": 8.0,
+    "protein_pdv": 14.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "283618",
+    "name": "0 Carb   0 Cal Gummy Worms",
+    "minutes": 45,
+    "ingredients": [
+      "sugar-free jello",
+      "gelatin",
+      "boiling water"
+    ],
+    "calories": 384.7,
+    "sodium_pdv": 70.0,
+    "protein_pdv": 159.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "290187",
+    "name": "1 Minute Cake",
+    "minutes": 2,
+    "ingredients": [
+      "flour",
+      "sugar",
+      "baking powder",
+      "cocoa powder",
+      "salt",
+      "milk",
+      "vanilla extract",
+      "oil"
+    ],
+    "calories": 183.0,
+    "sodium_pdv": 10.0,
+    "protein_pdv": 6.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "11361",
+    "name": "1 Minute Meatballs",
+    "minutes": 13,
+    "ingredients": [
+      "sausage",
+      "oil"
+    ],
+    "calories": 483.8,
+    "sodium_pdv": 57.0,
+    "protein_pdv": 36.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "248676",
+    "name": "1 Minute Stromboli",
+    "minutes": 2,
+    "ingredients": [
+      "tortilla",
+      "mozzarella cheese",
+      "pepperoni",
+      "provolone cheese",
+      "ham"
+    ],
+    "calories": 408.1,
+    "sodium_pdv": 39.0,
+    "protein_pdv": 36.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "357474",
+    "name": "1 Minute  No Bake  Cocoa Delicacy",
+    "minutes": 6,
+    "ingredients": [
+      "milk",
+      "sugar",
+      "butter",
+      "cocoa",
+      "oats",
+      "coconut",
+      "vanilla"
+    ],
+    "calories": 90.0,
+    "sodium_pdv": 0.0,
+    "protein_pdv": 3.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "447710",
+    "name": "1 Pot  4 Item   Sausage Suprise",
+    "minutes": 50,
+    "ingredients": [
+      "kielbasa",
+      "onions",
+      "potatoes",
+      "baby carrots"
+    ],
+    "calories": 462.3,
+    "sodium_pdv": 44.0,
+    "protein_pdv": 33.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "187843",
+    "name": "1 Pound Gluten Free Lasagna",
+    "minutes": 60,
+    "ingredients": [
+      "lasagna noodles",
+      "ground beef",
+      "cottage cheese",
+      "mozzarella cheese",
+      "italian seasoning",
+      "garlic",
+      "marinara sauce",
+      "zucchini"
+    ],
+    "calories": 533.4,
+    "sodium_pdv": 37.0,
+    "protein_pdv": 73.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "420931",
+    "name": "1 Turkey Meatloaf  With Sun Dried Tomatoes And Feta",
+    "minutes": 50,
+    "ingredients": [
+      "plain breadcrumbs",
+      "fresh flat-leaf parsley",
+      "sun-dried tomato",
+      "garlic cloves",
+      "eggs",
+      "whole milk",
+      "feta",
+      "kosher salt"
+    ],
+    "calories": 218.2,
+    "sodium_pdv": 26.0,
+    "protein_pdv": 37.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "111198",
+    "name": "1 001 Nights Cake",
+    "minutes": 50,
+    "ingredients": [
+      "butter",
+      "eggs",
+      "sugar",
+      "vanilla extract",
+      "baking powder",
+      "flour",
+      "honey",
+      "slivered almonds"
+    ],
+    "calories": 404.9,
+    "sodium_pdv": 7.0,
+    "protein_pdv": 9.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "276330",
+    "name": "1 2 3 Hors D Oeuvres",
+    "minutes": 50,
+    "ingredients": [
+      "ground pork",
+      "sharp cheddar cheese",
+      "biscuit mix"
+    ],
+    "calories": 271.4,
+    "sodium_pdv": 18.0,
+    "protein_pdv": 28.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "103811",
+    "name": "1 2 3 4  Tater Tot Casserole",
+    "minutes": 70,
+    "ingredients": [
+      "extra lean ground beef",
+      "cream of mushroom soup",
+      "cheddar cheese",
+      "frozen tater tots"
+    ],
+    "calories": 535.4,
+    "sodium_pdv": 39.0,
+    "protein_pdv": 62.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "56719",
+    "name": "1 2 3 4 5 Chinese Spareribs",
+    "minutes": 35,
+    "ingredients": [
+      "spareribs",
+      "cooking wine",
+      "sugar",
+      "vinegar",
+      "soy sauce",
+      "water"
+    ],
+    "calories": 490.2,
+    "sodium_pdv": 46.0,
+    "protein_pdv": 69.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "164636",
+    "name": "1 1 1 Tempura Batter",
+    "minutes": 5,
+    "ingredients": [
+      "egg",
+      "flour",
+      "water"
+    ],
+    "calories": 526.5,
+    "sodium_pdv": 3.0,
+    "protein_pdv": 38.0,
+    "low_sodium": true,
+    "high_protein": true
+  },
+  {
+    "id": "100864",
+    "name": "1 2 3 Apple Crisp",
+    "minutes": 45,
+    "ingredients": [
+      "apples",
+      "brown sugar",
+      "flour",
+      "oats",
+      "cinnamon",
+      "nutmeg",
+      "butter"
+    ],
+    "calories": 488.2,
+    "sodium_pdv": 4.0,
+    "protein_pdv": 11.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "102895",
+    "name": "1 2 3 Black Bean Salsa Dip",
+    "minutes": 5,
+    "ingredients": [
+      "black beans",
+      "green chilies",
+      "thick & chunky salsa",
+      "cumin"
+    ],
+    "calories": 87.5,
+    "sodium_pdv": 10.0,
+    "protein_pdv": 11.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "14881",
+    "name": "1 2 3 Chicken Supper",
+    "minutes": 35,
+    "ingredients": [
+      "olive oil",
+      "boneless skinless chicken breast half",
+      "frozen green beans",
+      "frozen mixed vegetables",
+      "hot pepper sauce"
+    ],
+    "calories": 415.6,
+    "sodium_pdv": 6.0,
+    "protein_pdv": 64.0,
+    "low_sodium": true,
+    "high_protein": true
+  },
+  {
+    "id": "493178",
+    "name": "1 2 3 Chicken Vegetable Rice",
+    "minutes": 40,
+    "ingredients": [
+      "dijon mustard",
+      "liquid honey",
+      "lemon juice",
+      "garlic",
+      "hot pepper sauce",
+      "chicken stock",
+      "frozen mixed vegetables",
+      "cooked chicken breasts"
+    ],
+    "calories": 533.8,
+    "sodium_pdv": 20.0,
+    "protein_pdv": 68.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "302498",
+    "name": "1 2 3 Enchiladas",
+    "minutes": 20,
+    "ingredients": [
+      "chili without beans",
+      "corn tortillas",
+      "diced onion",
+      "ground turkey",
+      "cheddar cheese",
+      "tomato sauce"
+    ],
+    "calories": 195.9,
+    "sodium_pdv": 14.0,
+    "protein_pdv": 26.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "13805",
+    "name": "1 2 3 Granola",
+    "minutes": 35,
+    "ingredients": [
+      "rolled oats",
+      "wheat germ",
+      "sunflower seeds",
+      "walnuts",
+      "honey",
+      "oil",
+      "vanilla extract"
+    ],
+    "calories": 355.0,
+    "sodium_pdv": 0.0,
+    "protein_pdv": 16.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "378067",
+    "name": "1 2 3 Ground Turkey Mexican Rice",
+    "minutes": 25,
+    "ingredients": [
+      "mexican rice",
+      "black beans",
+      "mexicorn",
+      "lean ground turkey"
+    ],
+    "calories": 214.9,
+    "sodium_pdv": 8.0,
+    "protein_pdv": 41.0,
+    "low_sodium": true,
+    "high_protein": true
+  },
+  {
+    "id": "164100",
+    "name": "1 2 3 Hash Browns Pie   K",
+    "minutes": 50,
+    "ingredients": [
+      "frozen hash brown potatoes",
+      "mozzarella cheese",
+      "mushrooms",
+      "frozen broccoli florets",
+      "eggs",
+      "milk",
+      "dried thyme",
+      "onion powder"
+    ],
+    "calories": 192.0,
+    "sodium_pdv": 8.0,
+    "protein_pdv": 25.0,
+    "low_sodium": true,
+    "high_protein": true
+  },
+  {
+    "id": "266081",
+    "name": "1 2 3 Healthy Soup",
+    "minutes": 25,
+    "ingredients": [
+      "soybeans",
+      "chicken stock",
+      "broccoli",
+      "red potatoes",
+      "green cabbage",
+      "salt and pepper"
+    ],
+    "calories": 637.0,
+    "sodium_pdv": 32.0,
+    "protein_pdv": 76.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "206648",
+    "name": "1 2 3 Hot Chocolate",
+    "minutes": 12,
+    "ingredients": [
+      "milk",
+      "jell-o chocolate pudding and pie filling",
+      "cool whip"
+    ],
+    "calories": 211.0,
+    "sodium_pdv": 7.0,
+    "protein_pdv": 16.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "377326",
+    "name": "1 2 3 Peanut Butter Cookies",
+    "minutes": 15,
+    "ingredients": [
+      "natural-style peanut butter",
+      "sugar substitute",
+      "ground flax seeds"
+    ],
+    "calories": 367.5,
+    "sodium_pdv": 0.0,
+    "protein_pdv": 23.0,
+    "low_sodium": true,
+    "high_protein": true
+  },
+  {
+    "id": "165438",
+    "name": "1 2 3 4 Cake  Orange",
+    "minutes": 60,
+    "ingredients": [
+      "butter",
+      "sugar",
+      "eggs",
+      "all-purpose flour",
+      "cream of tartar",
+      "baking soda",
+      "vanilla",
+      "orange juice"
+    ],
+    "calories": 270.4,
+    "sodium_pdv": 5.0,
+    "protein_pdv": 7.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "80411",
+    "name": "1 2 3 4 Cake With Caramel Icing",
+    "minutes": 50,
+    "ingredients": [
+      "all-purpose flour",
+      "baking powder",
+      "unsalted butter",
+      "granulated sugar",
+      "eggs",
+      "milk",
+      "vanilla",
+      "dark brown sugar"
+    ],
+    "calories": 635.4,
+    "sodium_pdv": 5.0,
+    "protein_pdv": 12.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "247646",
+    "name": "1 Bowl Fudgy Brownies",
+    "minutes": 32,
+    "ingredients": [
+      "unsweetened chocolate",
+      "butter",
+      "granulated sugar",
+      "eggs",
+      "vanilla",
+      "all-purpose flour",
+      "nuts",
+      "chocolate chips"
+    ],
+    "calories": 171.8,
+    "sodium_pdv": 3.0,
+    "protein_pdv": 5.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "47924",
+    "name": "1 Hour Ham And Bean Soup",
+    "minutes": 55,
+    "ingredients": [
+      "vegetable oil",
+      "carrot",
+      "celery",
+      "onion",
+      "ham",
+      "garlic",
+      "ham stock",
+      "great northern beans"
+    ],
+    "calories": 401.7,
+    "sodium_pdv": 48.0,
+    "protein_pdv": 61.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "418500",
+    "name": "1 Ingredient Ice Cream",
+    "minutes": 5,
+    "ingredients": [
+      "bananas",
+      "nuts"
+    ],
+    "calories": 121.0,
+    "sodium_pdv": 0.0,
+    "protein_pdv": 2.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "428566",
+    "name": "1 Minute Blueberries   Cream",
+    "minutes": 2,
+    "ingredients": [
+      "frozen blueberries",
+      "low fat cottage cheese",
+      "vanilla extract",
+      "cinnamon"
+    ],
+    "calories": 131.3,
+    "sodium_pdv": 12.0,
+    "protein_pdv": 21.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "240165",
+    "name": "1 2 Way Brownies",
+    "minutes": 30,
+    "ingredients": [
+      "margarine",
+      "shortening",
+      "sugar",
+      "chocolate chips",
+      "egg",
+      "vanilla",
+      "flour",
+      "unsweetened cocoa powder"
+    ],
+    "calories": 91.4,
+    "sodium_pdv": 1.0,
+    "protein_pdv": 2.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "40228",
+    "name": "10 Clove Stove Top Roast",
+    "minutes": 90,
+    "ingredients": [
+      "roast",
+      "fresh ground pepper",
+      "extra virgin olive oil",
+      "bay leaf",
+      "garlic cloves",
+      "sea salt"
+    ],
+    "calories": 649.2,
+    "sodium_pdv": 5.0,
+    "protein_pdv": 84.0,
+    "low_sodium": true,
+    "high_protein": true
+  },
+  {
+    "id": "169849",
+    "name": "10 Grain Sorta Healthy Cookies",
+    "minutes": 15,
+    "ingredients": [
+      "ten-grain pancake mix",
+      "sugar",
+      "crisp rice cereal",
+      "butter",
+      "egg",
+      "maple extract"
+    ],
+    "calories": 115.6,
+    "sodium_pdv": 3.0,
+    "protein_pdv": 1.0,
+    "low_sodium": true,
+    "high_protein": false
+  },
+  {
+    "id": "244971",
+    "name": "10 Min Cheesy Gnocchi With Seafood Sauce",
+    "minutes": 22,
+    "ingredients": [
+      "low fat cottage cheese",
+      "egg yolk",
+      "parmesan cheese",
+      "plain flour",
+      "shallots",
+      "prawns",
+      "seafood cocktail sauce",
+      "low-fat sour cream"
+    ],
+    "calories": 346.7,
+    "sodium_pdv": 43.0,
+    "protein_pdv": 68.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "39169",
+    "name": "10 Min Japanese Simmered Tofu Hot Pot",
+    "minutes": 10,
+    "ingredients": [
+      "soft silken tofu",
+      "dried fish flakes",
+      "soy sauce",
+      "sugar",
+      "sake",
+      "water",
+      "egg",
+      "green onion"
+    ],
+    "calories": 166.3,
+    "sodium_pdv": 43.0,
+    "protein_pdv": 24.0,
+    "low_sodium": false,
+    "high_protein": true
+  },
+  {
+    "id": "121344",
+    "name": "10 Minute Applesauce   Alton Brown",
+    "minutes": 20,
+    "ingredients": [
+      "golden delicious apples",
+      "fuji apples",
+      "apple juice",
+      "cognac",
+      "butter",
+      "honey",
+      "ground cinnamon"
+    ],
+    "calories": 270.1,
+    "sodium_pdv": 2.0,
+    "protein_pdv": 1.0,
+    "low_sodium": true,
+    "high_protein": false
+  }
+]

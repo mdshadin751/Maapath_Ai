@@ -1,0 +1,50 @@
+{
+  "source_doc": "WHO Recommendations on Antenatal Care for a Positive Pregnancy Experience (2016)",
+  "chunks": [
+    {
+      "chunk_id": "who_anc_8contacts",
+      "section": "Section 1.2 · 8-Contact Antenatal Care Model",
+      "page": 14,
+      "category": "anc_schedule",
+      "language": "bilingual",
+      "keywords": ["ANC", "checkup", "8 contacts", "গর্ভকালীন চেকআপ", "সপ্তাহ"],
+      "content": "WHO recommends a minimum of eight antenatal care (ANC) contacts to reduce perinatal mortality and improve women's experience of care: 1 contact in the first trimester (up to 12 weeks), 2 contacts in the second trimester (20 and 26 weeks), and 5 contacts in the third trimester (30, 34, 36, 38, and 40 weeks). বাংলা নির্দেশিকা: সুস্থ মা ও বাচ্চার জন্য গর্ভাবস্থায় নিয়মিত চেকআপ অত্যন্ত জরুরি—বিশেষ করে ১২, ২০, ২৮ ও ৩৬ সপ্তাহে স্বাস্থ্যকেন্দ্রে গিয়ে রক্তচাপ, ওজন ও রক্তের হিমোগ্লোবিন পরীক্ষা করানো উচিত।"
+    },
+    {
+      "chunk_id": "who_anc_anaemia",
+      "section": "Section 3.1 · Maternal Anaemia & Hemoglobin Surveillance",
+      "page": 42,
+      "category": "vitals_anaemia",
+      "language": "bilingual",
+      "keywords": ["hemoglobin", "anaemia", "anemia", "হিমোগ্লোবিন", "রক্তশূন্যতা", "দুর্বলতা"],
+      "content": "Hemoglobin below 11.0 g/dL in pregnancy indicates maternal anaemia; hemoglobin below 10.0 g/dL indicates moderate anaemia requiring intensified dietary counseling and physician follow-up, and below 9.0 g/dL (or < 7.0 g/dL severe) requires urgent facility evaluation. Every ANC contact should check conjunctival pallor, fatigue, dizziness, and hemoglobin trend. বাংলা নির্দেশিকা: গর্ভাবস্থায় রক্তের হিমোগ্লোবিন ১১.০ g/dL-এর কম হলে রক্তশূন্যতা ধরা হয় এবং ৯.০ g/dL-এর নিচে নামলে দ্রুত ডাক্তারের তত্ত্বাবধানে চিকিৎসা ও নিয়মিত ফলো-আপ প্রয়োজন।"
+    },
+    {
+      "chunk_id": "who_anc_bp_preeclampsia",
+      "section": "Section 3.4 · Hypertensive Disorders & Pre-eclampsia Screening",
+      "page": 58,
+      "category": "vitals_hypertension",
+      "language": "bilingual",
+      "keywords": ["BP", "blood pressure", "hypertension", "pre-eclampsia", "eclampsia", "রক্তচাপ", "প্রেশার", "মাথাব্যথা", "ঝাপসা"],
+      "content": "Blood pressure must be measured at every antenatal contact. Systolic BP >= 140 mmHg or diastolic BP >= 90 mmHg after 20 weeks gestation warrants urgent pre-eclampsia assessment. When elevated BP is accompanied by severe headache, blurred vision, epigastric/abdominal pain, or sudden facial/hand swelling, immediate hospital referral is mandatory to prevent eclampsia and convulsions. বাংলা নির্দেশিকা: গর্ভের ২০ সপ্তাহ পর রক্তচাপ ১৪০/৯০ বা তার বেশি হলে এবং সাথে তীব্র মাথাব্যথা, চোখে ঝাপসা দেখা বা হাত-মুখ ফোলা থাকলে তা প্রি-এক্লাম্পশিয়ার ঝুঁকি—দেরি না করে দ্রুত হাসপাতালে নিতে হবে।"
+    },
+    {
+      "chunk_id": "who_anc_fetal_movement",
+      "section": "Section 3.6 · Fetal Movement & Third Trimester Monitoring",
+      "page": 69,
+      "category": "fetal_wellbeing",
+      "language": "bilingual",
+      "keywords": ["fetal movement", "kick count", "নড়াচড়া", "বাচ্চা নড়ছে না", "কিক"],
+      "content": "From 24 to 28 weeks onward, mothers should notice regular daily fetal movements (typically 10 or more distinct movements within 2 hours during active periods). A sudden noticeable reduction or absence of fetal movement requires same-day clinical evaluation and fetal heart assessment at a health facility. বাংলা নির্দেশিকা: ২৪ সপ্তাহের পর থেকে প্রতিদিন বাচ্চার নড়াচড়া খেয়াল করুন। বাচ্চা আগের চেয়ে অনেক কম নড়লে বা একদম নড়াচড়া না করলে অপেক্ষা না করে দ্রুত ডাক্তার বা স্বাস্থ্যকেন্দ্রে যোগাযোগ করুন।"
+    },
+    {
+      "chunk_id": "who_mental_health_support",
+      "section": "Section 4.1 · Antenatal Emotional & Psychosocial Support",
+      "page": 84,
+      "category": "mental_health",
+      "language": "bilingual",
+      "keywords": ["anxiety", "stress", "depression", "ভয়", "দুশ্চিন্তা", "মন খারাপ", "কান্না", "ঘুম"],
+      "content": "Emotional distress, fear of childbirth, and mild anxiety are common during pregnancy. Empathetic listening, slow 4-4-6 paced breathing, adequate sleep, and active family/husband support significantly improve maternal wellbeing. Persistent hopelessness or thoughts of self-harm require professional clinical evaluation. বাংলা নির্দেশিকা: গর্ভাবস্থায় মন অস্থির হওয়া, ভয় বা দুশ্চিন্তা আসা স্বাভাবিক। গভীর শ্বাস-প্রশ্বাস অনুশীলন, পর্যাপ্ত বিশ্রাম এবং স্বামী ও পরিবারের সাথে মনের কথা ভাগ করে নেওয়া মানসিক চাপ কমাতে সাহায্য করে।"
+    }
+  ]
+}

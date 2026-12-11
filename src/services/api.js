@@ -31,6 +31,7 @@ export const USE_MOCK_DATA = import.meta.env.VITE_USE_MOCK !== 'false';
 export const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || 'http://localhost:8000';
 
 const STORAGE_KEYS = {
+  JWT_TOKEN: 'maapath_jwt_token_v1',
   ACTIVE_MOTHER_ID: 'maapath_active_mother_id_v1',
   REGISTERED_MOTHERS: 'maapath_registered_mothers_v1',
   NEWBORN_MODE_MAP: 'maapath_newborn_mode_map_v1',
@@ -70,9 +71,16 @@ function writeStorage(key, value) {
 
 async function requestApi(path, options = {}) {
   const url = `${API_BASE_URL}${path}`;
+  let token = '';
+  try {
+    token = window.localStorage.getItem(STORAGE_KEYS.JWT_TOKEN) || '';
+  } catch {
+    token = '';
+  }
   const response = await fetch(url, {
     headers: {
       'Content-Type': 'application/json',
+      ...(token ? { Authorization: `Bearer ${token}` } : {}),
       ...(options.headers || {}),
     },
     ...options,
@@ -86,15 +94,135 @@ async function requestApi(path, options = {}) {
   return response.json();
 }
 
+function saveSessionToken(token) {
+  if (!token) return;
+  try {
+    window.localStorage.setItem(STORAGE_KEYS.JWT_TOKEN, token);
+  } catch {
+    // Ignore storage quota errors
+  }
+}
+
+function adaptBackendDashboard(data) {
+  const m = data?.mother || {};
+  const p = data?.pregnancy || {};
+  const v = data?.latest_vitals || null;
+  const nc = data?.next_checkup || null;
+  const husbandName = m.husband_name || 'রাফি';
+  const husbandFirst = husbandName.split(' ')[0];
+  const areaText = m.area || 'সাভার, ঢাকা';
+  const facilityBn = `${areaText.split(',')[0].trim()} উপজেলা স্বাস্থ্য কমপ্লেক্স`;
+
+  return {
+    mother: {
+      id: m.id,
+      name_bn: m.name,
+      name_en: m.name,
+      age: m.age,
+      phone: m.phone,
+      blood_group: m.blood_group || 'B+',
+      location_bn: areaText,
+      location_en: areaText,
+      triage_level: m.triage_level || 'GREEN',
+    },
+    pregnancy: {
+      gestational_weeks: p.gestational_week || 24,
+      month_label_bn: p.month_label_bn || `৬ষ্ঠ মাস · ${toBnDigits(p.gestational_week || 24)} সপ্তাহ চলছে`,
+      month_label_en: p.month_label_en || `Week ${p.gestational_week || 24}`,
+      growth_summary_bn: p.growth_summary_bn || '',
+      growth_summary_en: p.growth_summary_en || '',
+      milestone_bn: p.milestone_bn || '',
+      milestone_en: p.milestone_en || '',
+      edd_date: p.edd_date,
+      edd_label_bn: formatDateBn(p.edd_date),
+      edd_label_en: p.edd_date || 'Soon',
+    },
+    caregiver: {
+      name_bn: husbandName,
+      name_en: husbandName,
+      relation_bn: 'স্বামী',
+      relation_en: 'Husband',
+      phone: m.husband_phone || m.phone,
+      sms_opt_in: m.sms_alerts_enabled !== false,
+      is_linked: true,
+      badge_bn: `স্বামী: ${husbandFirst} যুক্ত আছেন`,
+      badge_en: `Husband: ${husbandFirst} Connected`,
+    },
+    latest_vitals: v
+      ? {
+          bp: v.bp,
+          systolic_bp: v.systolic_bp,
+          diastolic_bp: v.diastolic_bp,
+          hemoglobin_g_dl: v.hemoglobin,
+          blood_sugar_mmol: v.blood_sugar,
+          recorded_at: v.recorded_at,
+          recorded_label_bn: formatDateBn(v.recorded_at),
+          recorded_label_en: v.recorded_at?.slice(0, 10) || 'Latest',
+        }
+      : {
+          bp: null,
+          systolic_bp: null,
+          diastolic_bp: null,
+          hemoglobin_g_dl: null,
+          blood_sugar_mmol: null,
+          recorded_at: null,
+          recorded_label_bn: 'এখনো মাপা হয়নি',
+          recorded_label_en: 'Not measured yet',
+        },
+    next_checkup: nc
+      ? {
+          id: String(nc.id),
+          title_bn: nc.title,
+          title_en: nc.title,
+          due_date: nc.due_date,
+          date_label_bn: formatDateBn(nc.due_date),
+          date_label_en: nc.due_date,
+          facility_bn: facilityBn,
+          facility_en: 'Savar Upazila Health Complex',
+        }
+      : null,
+    nearest_hospital: {
+      name_bn: facilityBn,
+      name_en: 'Savar Upazila Health Complex',
+      distance_bn: '২.৪ কিমি',
+      distance_en: '2.4 km',
+      emergency_phone: '16263',
+    },
+    is_newborn_mode: Boolean(data?.newborn_mode),
+    today_water_glasses: data?.today_water_glasses ?? 0,
+    today_kick_count: data?.today_kick_count ?? 0,
+  };
+}
+
 /**
- * POST /api/v1/auth/role-session
+ * POST /api/auth/verify-otp
  */
 export async function createRoleSession({ role = 'mother', phone = '', otpCode = '' } = {}) {
   if (!USE_MOCK_DATA) {
-    return requestApi('/api/v1/auth/role-session', {
+    const cleanPhone = phone || '01711000412';
+    const res = await requestApi('/api/auth/verify-otp', {
       method: 'POST',
-      body: JSON.stringify({ role, phone, otp_code: otpCode }),
+      body: JSON.stringify({
+        phone: cleanPhone,
+        otp_code: otpCode || '1234',
+        role,
+      }),
     });
+    saveSessionToken(res.access_token);
+    if (res.mother_id) {
+      setActiveMotherId(res.mother_id);
+    }
+    return {
+      session_token: res.access_token,
+      role: res.role,
+      mother_id: res.mother_id,
+      user: {
+        id: res.mother_id || (role === 'chw' ? MOCK_CHW_PROFILE.id : 'DOC-SVR-004'),
+        name_bn: res.mother?.name || (role === 'chw' ? MOCK_CHW_PROFILE.name_bn : 'ডা. ফারহানা ইয়াসমিন'),
+        name_en: res.mother?.name || (role === 'chw' ? MOCK_CHW_PROFILE.name_en : 'Dr. Farhana Yasmin'),
+        upazila: res.mother?.area || 'Savar, Dhaka',
+      },
+    };
   }
 
   await simulateNetworkLatency();
@@ -278,14 +406,32 @@ export function getAvailableMotherProfiles() {
 }
 
 /**
- * POST /api/v1/mothers/self-register
+ * POST /api/auth/register-mother
  */
 export async function registerMotherSelf(payload) {
   if (!USE_MOCK_DATA) {
-    return requestApi('/api/v1/mothers/self-register', {
+    const res = await requestApi('/api/auth/register-mother', {
       method: 'POST',
-      body: JSON.stringify(payload),
+      body: JSON.stringify({
+        name: payload.name_bn,
+        age: Number(payload.age) || 24,
+        phone: payload.phone,
+        lmp_date: payload.date_mode === 'lmp' ? payload.lmp_date : null,
+        approx_month: payload.approx_month || 5,
+        blood_group: payload.blood_group || 'জানা নেই',
+        area: payload.location_bn || 'সাভার, ঢাকা',
+        husband_name: payload.caregiver?.name_bn || 'অভিভাবক',
+        husband_phone: payload.caregiver?.phone || payload.phone,
+        sms_alerts_enabled: payload.caregiver?.sms_opt_in !== false,
+      }),
     });
+    saveSessionToken(res.access_token);
+    setActiveMotherId(res.mother_id);
+    const liveDash = await getMotherDashboard(res.mother_id);
+    return {
+      mother_id: res.mother_id,
+      dashboard: liveDash,
+    };
   }
 
   await simulateNetworkLatency();
@@ -413,10 +559,17 @@ export async function registerMotherSelf(payload) {
  */
 export async function loginMotherByPhone(phone = '') {
   if (!USE_MOCK_DATA) {
-    return requestApi('/api/v1/auth/role-session', {
+    const res = await requestApi('/api/auth/verify-otp', {
       method: 'POST',
-      body: JSON.stringify({ role: 'mother', phone }),
+      body: JSON.stringify({ role: 'mother', phone, otp_code: '1234' }),
     });
+    saveSessionToken(res.access_token);
+    const targetId = res.mother_id || PRIMARY_MOTHER_ID;
+    setActiveMotherId(targetId);
+    return {
+      mother_id: targetId,
+      matched_registered: Boolean(res.is_registered),
+    };
   }
 
   await simulateNetworkLatency();
@@ -443,16 +596,23 @@ export function setMotherNewbornMode(motherId, isNewborn) {
   const map = readStorage(STORAGE_KEYS.NEWBORN_MODE_MAP, {});
   map[targetId] = Boolean(isNewborn);
   writeStorage(STORAGE_KEYS.NEWBORN_MODE_MAP, map);
+  if (!USE_MOCK_DATA) {
+    requestApi('/api/mother/newborn-mode', {
+      method: 'PATCH',
+      body: JSON.stringify({ mother_id: targetId, newborn_mode: Boolean(isNewborn) }),
+    }).catch(() => {});
+  }
   return Boolean(isNewborn);
 }
 
 /**
- * GET /api/v1/mothers/{mother_id}/dashboard
+ * GET /api/mother/dashboard
  */
 export async function getMotherDashboard(motherId) {
   const targetId = motherId || getActiveMotherId();
   if (!USE_MOCK_DATA) {
-    return requestApi(`/api/v1/mothers/${targetId}/dashboard`);
+    const raw = await requestApi(`/api/mother/dashboard?mother_id=${encodeURIComponent(targetId)}`);
+    return adaptBackendDashboard(raw);
   }
 
   await simulateNetworkLatency();
@@ -483,16 +643,38 @@ export async function sendAiChat({
   selectedDangerSigns = [],
 } = {}) {
   if (!USE_MOCK_DATA) {
-    return requestApi('/api/v1/ai/chat', {
+    const res = await requestApi('/api/chat', {
       method: 'POST',
       body: JSON.stringify({
-        mother_id: motherId,
+        mother_id: motherId || getActiveMotherId(),
+        session_id: 'mother_chat',
         message,
         language,
         input_mode: inputMode,
         selected_danger_signs: selectedDangerSigns,
+        stream: false,
       }),
     });
+    const traces = res.agent_trace || [];
+    const totalLatency = traces.reduce((sum, t) => sum + (Number(t.latency_ms) || 0), 0);
+    return {
+      triage_level: res.triage_level,
+      is_emergency_override: Boolean(res.emergency_takeover || res.is_emergency_override),
+      emotional_support: Boolean(res.show_breathing_widget),
+      detected_danger_signs: res.detected_danger_signs || [],
+      reply_bn: res.reply_bn,
+      reply_en: res.reply_en,
+      citations: (res.citations || []).map((c) => ({
+        source: c.source_doc || c.guideline,
+        section: c.section,
+      })),
+      caregiver_sms_preview: res.caregiver_sms_preview || res.alert_payload?.caregiver_sms_preview || null,
+      agent_trace: {
+        trace_id: res.trace_id,
+        agents_invoked: traces.map((t) => t.agent_name),
+        total_latency_ms: totalLatency || 120,
+      },
+    };
   }
 
   await simulateNetworkLatency();
@@ -659,7 +841,7 @@ export function getSavedOcrRecords(motherId) {
 }
 
 /**
- * POST /api/v1/clinical/ocr-parse
+ * POST /api/records/ocr
  */
 export async function parseClinicalOcr({
   motherId,
@@ -669,14 +851,42 @@ export async function parseClinicalOcr({
 } = {}) {
   const targetId = motherId || getActiveMotherId();
   if (!USE_MOCK_DATA) {
-    return requestApi('/api/v1/clinical/ocr-parse', {
+    const res = await requestApi('/api/records/ocr', {
       method: 'POST',
       body: JSON.stringify({
         mother_id: targetId,
+        demo: !imageBase64,
         sample_id: sampleId,
         image_base64: imageBase64,
+        prescription_image_url: fileName ? `uploaded://${fileName}` : undefined,
       }),
     });
+    const parsed = res.extracted_json || {};
+    return {
+      record_id: String(res.record_id),
+      mother_id: targetId,
+      source: 'ocr',
+      file_name: fileName || null,
+      title_bn: fileName ? `আপলোড করা রিপোর্ট (${fileName})` : 'ডিজিটাল OCR রিপোর্ট',
+      title_en: fileName ? `Uploaded Report (${fileName})` : 'Digital OCR Report',
+      doctor_name_bn: parsed.facility_bn || 'সাভার উপজেলা স্বাস্থ্য কমপ্লেক্স',
+      doctor_name_en: 'Savar Upazila Health Complex',
+      plain_summary_bn: res.bangla_summary,
+      plain_summary_en: `BP ${parsed.bp || '118/76'}, Hb ${parsed.hemoglobin_g_dl || 11.2} g/dL`,
+      parsed_data: {
+        bp: parsed.bp || '118/76',
+        systolic_bp: parsed.systolic_bp || 118,
+        diastolic_bp: parsed.diastolic_bp || 76,
+        hemoglobin_g_dl: parsed.hemoglobin_g_dl ?? 11.2,
+        blood_sugar_mmol: parsed.blood_sugar_mmol ?? 5.4,
+        next_visit_date: parsed.next_visit_date || res.next_visit_date,
+        prescribed_medicines: parsed.prescribed_medicines || [],
+        doctor_notes_bn: res.bangla_summary,
+        doctor_notes_en: `Next checkup: ${parsed.next_visit_date || res.next_visit_date || 'Scheduled'}`,
+        facility_bn: parsed.facility_bn || 'সাভার উপজেলা স্বাস্থ্য কমপ্লেক্স',
+      },
+      saved_to_profile: true,
+    };
   }
 
   await simulateNetworkLatency();
@@ -724,10 +934,27 @@ export async function parseClinicalOcr({
 export async function saveMotherOcrRecord(ocrResult, motherId) {
   const targetId = motherId || ocrResult.mother_id || getActiveMotherId();
   if (!USE_MOCK_DATA) {
-    return requestApi(`/api/v1/mothers/${targetId}/vitals`, {
-      method: 'POST',
-      body: JSON.stringify(ocrResult),
-    });
+    const histRes = await requestApi(`/api/records/history?mother_id=${encodeURIComponent(targetId)}`);
+    const mappedHistory = (histRes.records || []).map((r) => ({
+      record_id: String(r.record_id),
+      title_bn: r.prescription_image_url?.replace('uploaded://', '') || 'সংরক্ষিত রিপোর্ট',
+      title_en: 'Saved Report',
+      saved_at: r.created_at,
+      parsed_data: r.extracted_json || ocrResult.parsed_data,
+    }));
+    const d = ocrResult.parsed_data || {};
+    return {
+      saved: true,
+      vitals: {
+        bp: d.bp,
+        systolic_bp: d.systolic_bp,
+        diastolic_bp: d.diastolic_bp,
+        hemoglobin_g_dl: d.hemoglobin_g_dl,
+        blood_sugar_mmol: d.blood_sugar_mmol,
+        recorded_at: new Date().toISOString(),
+      },
+      history: mappedHistory,
+    };
   }
 
   await simulateNetworkLatency();
@@ -776,12 +1003,29 @@ export async function saveMotherOcrRecord(ocrResult, motherId) {
 }
 
 /**
- * GET /api/v1/mothers/{mother_id}/schedules
+ * GET /api/records/schedules
  */
 export async function getMotherSchedules(motherId) {
   const targetId = motherId || getActiveMotherId();
   if (!USE_MOCK_DATA) {
-    return requestApi(`/api/v1/mothers/${targetId}/schedules`);
+    const res = await requestApi(`/api/records/schedules?mother_id=${encodeURIComponent(targetId)}`);
+    const mapItem = (item) => ({
+      id: item.id,
+      category: item.type,
+      title_bn: item.title,
+      title_en: item.title,
+      due_date: item.due_date,
+      date_label_bn: formatDateBn(item.due_date),
+      date_label_en: item.due_date,
+      facility_bn: 'সাভার উপজেলা স্বাস্থ্য কমপ্লেক্স',
+      facility_en: 'Savar Upazila Health Complex',
+      status: item.completed ? 'completed' : 'upcoming',
+    });
+    return {
+      mother_id: targetId,
+      anc_schedules: (res.anc_schedules || []).map(mapItem),
+      epi_schedules: (res.epi_schedules || []).map(mapItem),
+    };
   }
 
   await simulateNetworkLatency();
@@ -796,18 +1040,22 @@ export async function getMotherSchedules(motherId) {
 }
 
 /**
- * PATCH /api/v1/schedules/{id}
+ * PATCH /api/records/schedules/{id}/complete
  */
 export async function updateScheduleStatus(scheduleId, status = 'completed', motherId) {
   const targetId = motherId || getActiveMotherId();
   if (!USE_MOCK_DATA) {
-    return requestApi(`/api/v1/schedules/${scheduleId}`, {
+    const res = await requestApi(`/api/records/schedules/${scheduleId}/complete`, {
       method: 'PATCH',
       body: JSON.stringify({
-        status,
-        completed_at: status === 'completed' ? new Date().toISOString() : null,
+        completed: status === 'completed',
       }),
     });
+    return {
+      id: res.id,
+      status: res.completed ? 'completed' : 'upcoming',
+      completed_at: res.completed ? new Date().toISOString() : null,
+    };
   }
 
   await simulateNetworkLatency();
@@ -836,12 +1084,43 @@ export async function updateScheduleStatus(scheduleId, status = 'completed', mot
   };
 }
 
+function adaptChwPatient(p) {
+  return {
+    id: p.id,
+    name_bn: p.name,
+    name_en: p.name,
+    age: p.age,
+    phone: p.phone,
+    blood_group: p.blood_group || 'B+',
+    husband_name_bn: p.husband_name || 'অভিভাবক',
+    husband_name_en: p.husband_name || 'Guardian',
+    husband_phone: p.husband_phone || p.phone,
+    gestational_weeks: p.gestational_week || 24,
+    upazila_bn: p.area || 'সাভার',
+    upazila_en: p.area || 'Savar',
+    bp: p.bp || 'এখনো মাপা হয়নি',
+    systolic_bp: p.systolic_bp,
+    diastolic_bp: p.diastolic_bp,
+    hemoglobin_g_dl: p.hemoglobin,
+    triage_level: p.triage_level || 'GREEN',
+    missed_checkup: Boolean(p.missed_checkup),
+    last_visit_date: p.last_visit_date,
+    ai_visit_brief: p.ai_visit_brief,
+    danger_signs: [],
+  };
+}
+
 /**
- * GET /api/v1/chw/patients
+ * GET /api/chw/patients
  */
 export async function getChwPatients() {
   if (!USE_MOCK_DATA) {
-    return requestApi('/api/v1/chw/patients');
+    const res = await requestApi('/api/chw/patients');
+    return {
+      chw: res.chw || MOCK_CHW_PROFILE,
+      patients: (res.patients || []).map(adaptChwPatient),
+      offline_pending_count: readStorage(STORAGE_KEYS.CHW_OFFLINE_QUEUE, []).length,
+    };
   }
 
   await simulateNetworkLatency();
@@ -895,7 +1174,7 @@ export function computeTriageLevel({
 }
 
 /**
- * POST /api/v1/chw/patients/sync
+ * POST /api/chw/sync
  */
 export async function syncChwPatients(offlineRecords = []) {
   const recordsToSync =
@@ -904,11 +1183,28 @@ export async function syncChwPatients(offlineRecords = []) {
       : readStorage(STORAGE_KEYS.CHW_OFFLINE_QUEUE, []);
 
   if (!USE_MOCK_DATA) {
-    const result = await requestApi('/api/v1/chw/patients/sync', {
+    const mapped = recordsToSync.map((rec) => ({
+      local_id: rec.local_id,
+      mother_id: rec.mother_id || null,
+      name: rec.name || rec.name_bn || 'মা',
+      age: Number(rec.age) || 24,
+      phone: rec.phone || null,
+      husband_name: rec.husband_name || rec.husband_name_bn || 'অভিভাবক',
+      husband_phone: rec.husband_phone || rec.phone || null,
+      gestational_weeks: Number(rec.gestational_weeks) || 20,
+      area: rec.upazila_bn || rec.area || 'সাভার, ঢাকা',
+      blood_group: rec.blood_group || 'B+',
+      systolic_bp: Number(rec.systolic_bp) || 120,
+      diastolic_bp: Number(rec.diastolic_bp) || 80,
+      hemoglobin: rec.hemoglobin_g_dl != null ? Number(rec.hemoglobin_g_dl) : 11.0,
+      danger_signs: rec.danger_signs || [],
+      recorded_at: rec.recorded_at || null,
+    }));
+    const result = await requestApi('/api/chw/sync', {
       method: 'POST',
       body: JSON.stringify({
         chw_id: MOCK_CHW_PROFILE.id,
-        offline_records: recordsToSync,
+        offline_records: mapped,
       }),
     });
     writeStorage(STORAGE_KEYS.CHW_OFFLINE_QUEUE, []);
@@ -977,10 +1273,17 @@ export async function updateChwPatientVitals(
   { systolic_bp, diastolic_bp, hemoglobin_g_dl, danger_signs }
 ) {
   if (!USE_MOCK_DATA) {
-    return requestApi(`/api/v1/chw/patients/${motherId}/vitals`, {
-      method: 'PATCH',
-      body: JSON.stringify({ systolic_bp, diastolic_bp, hemoglobin_g_dl, danger_signs }),
+    const res = await requestApi('/api/chw/update-vitals', {
+      method: 'POST',
+      body: JSON.stringify({
+        mother_id: motherId,
+        systolic_bp: Number(systolic_bp) || 120,
+        diastolic_bp: Number(diastolic_bp) || 80,
+        hemoglobin: hemoglobin_g_dl != null ? Number(hemoglobin_g_dl) : 11.0,
+        danger_signs: danger_signs || [],
+      }),
     });
+    return res.patient ? adaptChwPatient(res.patient) : res;
   }
 
   await simulateNetworkLatency();
@@ -1018,7 +1321,7 @@ export async function updateChwPatientVitals(
 }
 
 /**
- * POST /api/v1/referrals
+ * POST /api/chw/referral
  */
 export async function createDigitalReferral({
   motherId,
@@ -1028,7 +1331,7 @@ export async function createDigitalReferral({
   reasonLabel = '',
 } = {}) {
   if (!USE_MOCK_DATA) {
-    return requestApi('/api/v1/referrals', {
+    const res = await requestApi('/api/chw/referral', {
       method: 'POST',
       body: JSON.stringify({
         mother_id: motherId,
@@ -1038,6 +1341,10 @@ export async function createDigitalReferral({
         reason_codes: reasonCodes,
       }),
     });
+    return {
+      ...res,
+      reason_label: reasonLabel,
+    };
   }
 
   await simulateNetworkLatency();
@@ -1063,11 +1370,56 @@ export async function createDigitalReferral({
 export const createReferral = createDigitalReferral;
 
 /**
- * GET /api/v1/admin/doctor-view/{mother_id}
+ * GET /api/admin/doctor-view/{mother_id}
  */
 export async function getDoctorView(motherId = 'MP-BD-2026-0388') {
   if (!USE_MOCK_DATA) {
-    return requestApi(`/api/v1/admin/doctor-view/${motherId}`);
+    const res = await requestApi(`/api/admin/doctor-view/${encodeURIComponent(motherId)}`);
+    const p = res.profile || {};
+    const moodMap = {
+      happy: { label_bn: 'আনন্দিত', label_en: 'Happy', score: 5 },
+      calm: { label_bn: 'শান্ত', label_en: 'Calm', score: 4 },
+      tired: { label_bn: 'ক্লান্ত', label_en: 'Tired', score: 3 },
+      anxious: { label_bn: 'দুশ্চিন্তা', label_en: 'Anxious', score: 2 },
+      sad: { label_bn: 'মন খারাপ', label_en: 'Sad', score: 1 },
+    };
+    return {
+      mother_id: res.mother_id,
+      profile: {
+        name_bn: p.name,
+        name_en: p.name,
+        age: p.age,
+        gestational_weeks: p.gestational_week || 24,
+        edd_date: p.edd_date,
+        edd_label_bn: formatDateBn(p.edd_date),
+        blood_group: p.blood_group || 'B+',
+        location_bn: p.area || 'সাভার, ঢাকা',
+        husband_name_bn: p.husband_name || 'অভিভাবক',
+        husband_phone: p.husband_phone,
+        triage_level: p.triage_level || 'GREEN',
+        risk_score: p.risk_score ?? 0.2,
+      },
+      vitals_history: res.vitals_history || [],
+      shap_factors: res.shap_factors || [],
+      mood_history: (res.mood_history || []).map((m) => {
+        const meta = moodMap[m.mood] || { label_bn: m.mood, label_en: m.mood, score: 3 };
+        return {
+          date: m.date,
+          mood_id: m.mood,
+          label_bn: meta.label_bn,
+          label_en: meta.label_en,
+          score: meta.score,
+        };
+      }),
+      rag_citations: (res.rag_citations || []).map((cit) => ({
+        guideline: cit.guideline || cit.source_doc,
+        version: cit.page ? `p. ${cit.page}` : 'SOP',
+        section: cit.section,
+        excerpt: cit.excerpt,
+      })),
+      sbar: res.sbar,
+      recent_reviews: res.recent_reviews || [],
+    };
   }
 
   await simulateNetworkLatency();
@@ -1190,13 +1542,13 @@ export async function getDoctorView(motherId = 'MP-BD-2026-0388') {
 }
 
 /**
- * Logs physician care-plan or referral approval (Human-in-the-Loop).
+ * POST /api/admin/doctor-view/{mother_id}/care-plan
  */
 export async function submitDoctorReview({ motherId, action = 'care_plan', note = '' } = {}) {
   if (!USE_MOCK_DATA) {
-    return requestApi(`/api/v1/admin/doctor-view/${motherId}/review`, {
+    return requestApi(`/api/admin/doctor-view/${encodeURIComponent(motherId)}/care-plan`, {
       method: 'POST',
-      body: JSON.stringify({ action, note }),
+      body: JSON.stringify({ action, notes: note }),
     });
   }
 
@@ -1211,11 +1563,50 @@ export async function submitDoctorReview({ motherId, action = 'care_plan', note 
 }
 
 /**
- * GET /api/v1/admin/ai-ops
+ * GET /api/admin/ai-ops
  */
 export async function getAiOpsStatus() {
   if (!USE_MOCK_DATA) {
-    return requestApi('/api/v1/admin/ai-ops');
+    const res = await requestApi('/api/admin/ai-ops');
+    const rawTraces = res.execution_traces || [];
+    const adaptedTraces = rawTraces.map((tr) => {
+      const steps = tr.steps || [];
+      const totalMs = steps.reduce((sum, s) => sum + (Number(s.latency_ms) || 0), 0) || tr.latency_ms || 0;
+      return {
+        trace_id: `${tr.trace_id}-${tr.id}`,
+        timestamp: (tr.timestamp || '').slice(11, 19) || 'Live',
+        triage_level: tr.triage_level || 'GREEN',
+        title_bn: `${tr.mother_name || tr.mother_id} · ${tr.agent}`,
+        title_en: `${tr.mother_name || tr.mother_id} · ${tr.agent}`,
+        total_latency_ms: totalMs,
+        nodes: (steps.length ? steps : [{ agent_name: tr.agent, latency_ms: tr.latency_ms, summary: tr.summary }]).map(
+          (step) => ({
+            node: step.agent_name || tr.agent,
+            latency_ms: step.latency_ms || 0,
+            detail_bn: step.summary || tr.summary,
+            detail_en: step.summary || tr.summary,
+            is_override: tr.triage_level === 'RED' && String(step.agent_name || '').includes('Guardrail'),
+          })
+        ),
+      };
+    });
+
+    const adaptedHitl = (res.hitl_queue || []).map((item) => ({
+      id: item.id,
+      mother_id: item.mother_id,
+      mother_name_bn: item.mother_name || item.mother_id,
+      mother_name_en: item.mother_name || item.mother_id,
+      triage_level: item.triage_level || 'RED',
+      reason_bn: item.reason,
+      reason_en: item.reason,
+      status: item.status,
+    }));
+
+    return {
+      agents: res.agents || [],
+      execution_traces: adaptedTraces.length ? adaptedTraces : MOCK_AI_OPS.execution_traces,
+      hitl_queue: adaptedHitl,
+    };
   }
 
   await simulateNetworkLatency();
@@ -1230,13 +1621,13 @@ export async function getAiOpsStatus() {
 }
 
 /**
- * Local/API HITL review action for Admin tab
+ * POST /api/admin/ai-ops/hitl/{id}/decide
  */
 export async function resolveHitlItem(hitlId, decision = 'approved') {
   if (!USE_MOCK_DATA) {
-    return requestApi(`/api/v1/admin/ai-ops/hitl/${hitlId}`, {
-      method: 'PATCH',
-      body: JSON.stringify({ status: decision }),
+    return requestApi(`/api/admin/ai-ops/hitl/${hitlId}/decide`, {
+      method: 'POST',
+      body: JSON.stringify({ decision }),
     });
   }
 
@@ -1248,11 +1639,36 @@ export async function resolveHitlItem(hitlId, decision = 'approved') {
 }
 
 /**
- * GET /api/v1/admin/analytics
+ * GET /api/admin/analytics/savar
  */
 export async function getPilotAnalytics() {
   if (!USE_MOCK_DATA) {
-    return requestApi('/api/v1/admin/analytics');
+    const res = await requestApi('/api/admin/analytics/savar');
+    const s = res.summary || {};
+    return {
+      ...MOCK_PILOT_ANALYTICS,
+      pilot_upazila: res.pilot_upazila || 'Savar, Dhaka',
+      pilot_upazila_bn: res.pilot_upazila_bn || 'সাভার উপজেলা, ঢাকা',
+      summary: {
+        ...MOCK_PILOT_ANALYTICS.summary,
+        total_registered_mothers: s.total_registered_mothers ?? 3,
+        anc_4plus_coverage_pct: s.anc_4plus_coverage_pct ?? 74.2,
+        high_risk_red_count: s.high_risk_red_count ?? 1,
+        timely_referral_pct: s.referrals_completed_pct || MOCK_PILOT_ANALYTICS.summary.timely_referral_pct,
+      },
+      risk_distribution: res.risk_distribution || MOCK_PILOT_ANALYTICS.risk_distribution,
+      recent_referrals: (res.recent_referrals || []).map((ref) => ({
+        referral_id: ref.referral_id,
+        mother_id: ref.mother_id,
+        mother_name_bn: ref.mother_name || ref.mother_id,
+        mother_name_en: ref.mother_name || ref.mother_id,
+        destination_facility: ref.destination_facility,
+        urgency: ref.urgency || 'IMMEDIATE',
+        status: ref.status || 'issued',
+        status_bn: ref.status === 'completed' ? 'সম্পন্ন' : 'পথে আছেন (QR)',
+        status_en: ref.status === 'completed' ? 'Completed' : 'Dispatched (QR)',
+      })),
+    };
   }
 
   await simulateNetworkLatency();
@@ -1301,15 +1717,23 @@ export async function requestAmbulanceDispatch({
 } = {}) {
   const targetId = motherId || getActiveMotherId();
   if (!USE_MOCK_DATA) {
-    return requestApi('/api/v1/emergency/ambulance-dispatch', {
+    const res = await requestApi('/api/sos/trigger', {
       method: 'POST',
       body: JSON.stringify({
         mother_id: targetId,
+        trigger_sign: 'sos_ambulance_dispatch',
+        location: pickupLocation,
+        dispatch_ambulance: true,
         ambulance_id: ambulanceId,
-        pickup_location: pickupLocation,
         destination_facility: destinationFacility,
       }),
     });
+    return {
+      ...(res.ambulance_dispatch || {}),
+      alert_id: res.alert_id,
+      nearest_hospitals: res.nearest_hospitals,
+      husband_sms_preview: res.husband_sms_preview,
+    };
   }
 
   await simulateNetworkLatency();
@@ -1351,6 +1775,18 @@ export function saveBirthPreparedness(motherId, data) {
   const map = readStorage(STORAGE_KEYS.BIRTH_PREP_MAP, {});
   map[targetId] = data;
   writeStorage(STORAGE_KEYS.BIRTH_PREP_MAP, map);
+  if (!USE_MOCK_DATA) {
+    requestApi('/api/mother/smart-card', {
+      method: 'POST',
+      body: JSON.stringify({
+        mother_id: targetId,
+        driver_name: data.driver_name || '',
+        vehicle_type: data.vehicle_type_bn || 'সিএনজি / গাড়ি',
+        driver_phone: data.driver_phone || '',
+        donors: (data.donors || []).slice(0, 2),
+      }),
+    }).catch(() => {});
+  }
   return data;
 }
 
@@ -1396,6 +1832,12 @@ export function saveMoodCheckIn(motherId, moodId) {
   const map = readStorage(STORAGE_KEYS.MOOD_MAP, {});
   map[targetId] = next;
   writeStorage(STORAGE_KEYS.MOOD_MAP, map);
+  if (!USE_MOCK_DATA) {
+    requestApi('/api/mother/mood', {
+      method: 'POST',
+      body: JSON.stringify({ mother_id: targetId, mood: mood.id }),
+    }).catch(() => {});
+  }
   return next;
 }
 
@@ -1454,6 +1896,12 @@ export function recordBabyKick(motherId) {
   const map = readStorage(STORAGE_KEYS.KICK_MAP, {});
   map[targetId] = next;
   writeStorage(STORAGE_KEYS.KICK_MAP, map);
+  if (!USE_MOCK_DATA) {
+    requestApi('/api/mother/kicks', {
+      method: 'POST',
+      body: JSON.stringify({ mother_id: targetId, action: 'increment' }),
+    }).catch(() => {});
+  }
   return next;
 }
 
@@ -1469,6 +1917,12 @@ export function resetTodayKicks(motherId) {
   const map = readStorage(STORAGE_KEYS.KICK_MAP, {});
   map[targetId] = next;
   writeStorage(STORAGE_KEYS.KICK_MAP, map);
+  if (!USE_MOCK_DATA) {
+    requestApi('/api/mother/kicks', {
+      method: 'POST',
+      body: JSON.stringify({ mother_id: targetId, action: 'reset' }),
+    }).catch(() => {});
+  }
   return next;
 }
 
@@ -1477,6 +1931,25 @@ export function resetTodayKicks(motherId) {
  */
 export async function getAiMealPlan(motherId) {
   const targetId = motherId || getActiveMotherId();
+  if (!USE_MOCK_DATA) {
+    const res = await requestApi('/api/mother/diet-plan', {
+      method: 'POST',
+      body: JSON.stringify({ mother_id: targetId, language: 'bn' }),
+    });
+    const plan = res.meal_plan || {};
+    return {
+      mother_id: targetId,
+      focus_note_bn: plan.focus_bn || '',
+      focus_note_en: plan.focus_en || '',
+      meals: (plan.meals || []).map((m, idx) => ({
+        id: ['breakfast', 'lunch', 'snack', 'dinner'][idx] || `meal_${idx}`,
+        time_bn: m.slot,
+        time_en: m.slot_en,
+        items_bn: m.items_bn,
+        items_en: m.items_en,
+      })),
+    };
+  }
   const dashboard = await getMotherDashboard(targetId);
   const sys = Number(dashboard?.latest_vitals?.systolic_bp || 118);
   const hb = Number(dashboard?.latest_vitals?.hemoglobin_g_dl || 11.2);
@@ -1545,6 +2018,13 @@ export async function getAiMealPlan(motherId) {
  * Batch C: CHW AI Field Visit Briefing (/chw)
  */
 export async function getChwVisitBrief(patient) {
+  if (!USE_MOCK_DATA && patient?.ai_visit_brief) {
+    return {
+      mother_id: patient.id,
+      bullets_bn: patient.ai_visit_brief.bullets_bn || [],
+      bullets_en: patient.ai_visit_brief.bullets_en || [],
+    };
+  }
   await simulateNetworkLatency();
   const bulletsBn = [];
   const bulletsEn = [];
@@ -1601,6 +2081,12 @@ export async function getChwVisitBrief(patient) {
  * Batch C: Physician SBAR Clinical Summary (/admin)
  */
 export async function getDoctorSbarSummary(doctorView) {
+  if (!USE_MOCK_DATA && doctorView?.sbar) {
+    return {
+      mother_id: doctorView.mother_id,
+      sbar: doctorView.sbar,
+    };
+  }
   await simulateNetworkLatency();
   const p = doctorView.profile;
   const latest = doctorView.vitals_history?.[doctorView.vitals_history.length - 1];
@@ -1626,6 +2112,54 @@ export async function getDoctorSbarSummary(doctorView) {
         ? `Approve immediate facility referral to Obs/Gynae unit, evaluate BP/pre-eclampsia protocol, and keep guardian (${p.husband_name_bn}) updated.`
         : `Continue routine ANC surveillance, balanced maternal nutrition guidance, and danger-sign awareness.`,
     },
+  };
+}
+
+export async function getAdminLoginOverview() {
+  if (!USE_MOCK_DATA) {
+    return requestApi('/api/admin/login-overview');
+  }
+  await simulateNetworkLatency();
+  const mothers = readJsonStorage(STORAGE_KEYS.CHW_PATIENTS, MOCK_CHW_PATIENTS);
+  const activeSession = getSessionToken();
+  return {
+    summary: {
+      logged_in_count: activeSession ? 1 : 0,
+      logged_in_mothers_count: activeSession ? 1 : 0,
+      total_registered_mothers: mothers.length,
+      total_login_events: activeSession ? 1 : 0,
+      red_risk_count: mothers.filter((m) => m.triage_level === 'RED').length,
+      yellow_risk_count: mothers.filter((m) => m.triage_level === 'YELLOW').length,
+      green_risk_count: mothers.filter((m) => m.triage_level === 'GREEN').length,
+    },
+    active_sessions: activeSession
+      ? [
+          {
+            id: 1,
+            mother_id: PRIMARY_MOTHER_ID,
+            name: 'সামিয়া আক্তার',
+            phone: '01711000412',
+            role: 'mother',
+            area: 'সাভার, ঢাকা',
+            login_method: 'otp',
+            logged_in_at: new Date().toISOString(),
+            last_seen_at: new Date().toISOString(),
+          },
+        ]
+      : [],
+    registered_accounts: mothers.map((m, idx) => ({
+      mother_id: m.id,
+      name: m.name_bn,
+      phone: m.phone || m.husband_phone || '01711000412',
+      area: m.upazila_bn || 'সাভার, ঢাকা',
+      gestational_week: m.gestational_weeks || 24,
+      bp: m.bp || '118/76',
+      hemoglobin: m.hemoglobin_g_dl || 11.2,
+      risk_level: m.triage_level || 'GREEN',
+      is_logged_in: idx === 0 && Boolean(activeSession),
+      last_login_at: idx === 0 && activeSession ? new Date().toISOString() : null,
+      created_at: new Date().toISOString(),
+    })),
   };
 }
 

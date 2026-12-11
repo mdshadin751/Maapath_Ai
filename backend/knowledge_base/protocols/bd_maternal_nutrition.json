@@ -1,0 +1,32 @@
+{
+  "source_doc": "Bangladesh IPHN & DGHS Maternal Nutrition Guidelines (Local Diet Protocol)",
+  "chunks": [
+    {
+      "chunk_id": "nutr_low_hb_anemia",
+      "section": "Condition-Based Diet · Low Hemoglobin / Iron-Deficiency Anaemia",
+      "page": 12,
+      "category": "nutrition_anemia",
+      "language": "bilingual",
+      "keywords": ["low Hb", "hemoglobin", "anemia", "iron", "vitamin C", "হিমোগ্লোবিন কম", "রক্তশূন্যতা", "কচুশাক", "লালশাক", "ছোট মাছ", "ডিম", "কলিজা", "পেয়ারা", "লেবু"],
+      "content": "For mothers with low hemoglobin (< 11.0 g/dL or < 10.5 g/dL), prioritize affordable iron-rich Bangladeshi foods: taro leaves (কচুশাক), red amaranth (লালশাক), spinach (পালংশাক), small whole fish (মলা/ঢেলা মাছ), boiled egg (ডিম), chicken/beef liver (কলিজা), and thick red lentils (ঘন মসুর ডাল). Pair every iron-rich meal with vitamin-C sources like guava (পেয়ারা), lemon juice (লেবুর রস), or amla (আমলকি) to boost absorption, and avoid drinking tea or coffee within 1 hour of meals. Zero-Rx note: continue only physician-prescribed iron-folic acid supplements. বাংলা নির্দেশিকা: হিমোগ্লোবিন কম থাকলে কচুশাক, লালশাক, মলা-ঢেলা মাছ, ডিম, কলিজা ও ঘন মসুর ডালের সাথে পেয়ারা বা লেবু খান; ভাতের পরপরই চা খাবেন না।"
+    },
+    {
+      "chunk_id": "nutr_high_bp_hypertension",
+      "section": "Condition-Based Diet · Elevated Blood Pressure / Gestational Hypertension",
+      "page": 16,
+      "category": "nutrition_hypertension",
+      "language": "bilingual",
+      "keywords": ["high BP", "hypertension", "low salt", "potassium", "রক্তচাপ বেশি", "প্রেশার বেশি", "বাড়তি লবণ", "শুঁটকি", "আচার", "লাউ", "পেঁপে", "কলা", "ডাব"],
+      "content": "For mothers with borderline or elevated blood pressure (BP >= 130/85 mmHg), strictly eliminate added table salt (কাঁচা লবণ), salty pickles (আচার), salted dry fish (নোনা শুঁটকি), and packaged salty snacks. Emphasize potassium- and calcium-rich local foods: bottle gourd (লাউ), papaya (পেঁপে), ripe banana (পাকা কলা), tender coconut water (ডাবের পানি), milk/curd (দুধ/দই), and home-cooked fish or lentils with minimal cooking salt. Monitor closely for headache, blurred vision, or swelling. বাংলা নির্দেশিকা: রক্তচাপ বেশি থাকলে পাতে কাঁচা লবণ, আচার ও নোনা শুঁটকি সম্পূর্ণ বাদ দিন; লাউ, পেঁপে, পাকা কলা, ডাবের পানি ও কম লবণে ঘরের রান্না খান।"
+    },
+    {
+      "chunk_id": "nutr_normal_pregnancy",
+      "section": "Routine Pregnancy Nutrition · Balanced Bangladeshi Maternal Plate",
+      "page": 5,
+      "category": "nutrition_normal",
+      "language": "bilingual",
+      "keywords": ["nutrition", "diet", "normal pregnancy", "meal plan", "water", "পুষ্টি", "খাবার", "রুটি", "ভাত", "ডাল", "সবজি", "পানি"],
+      "content": "During normal pregnancy, mothers need balanced extra daily energy (about 1 extra small meal or snack in the 2nd and 3rd trimesters) and 8-10 glasses (2.5-3 liters) of safe drinking water. Ideal Bangladeshi daily plan: Morning—2 whole-wheat rotis, 1 boiled egg, vegetables, milk; Lunch—rice, thick lentils (ডাল), leafy greens (শাক), local fish/poultry, lemon salad; Afternoon—muri/chira with roasted peanuts or chickpeas (বাদাম/ছোলা) and seasonal fruit; Dinner—rice/roti, vegetables, fish/egg/dal, warm milk. Avoid unpasteurized milk, raw/undercooked meat, and excessive caffeine. বাংলা নির্দেশিকা: গর্ভাবস্থায় প্রতিদিন সুষম দেশি খাবার (ভাত/রুটি, ডাল, ডিম, মাছ, রঙিন শাকসবজি, মৌসুমি ফল, দুধ) এবং কমপক্ষে ৮–১০ গ্লাস নিরাপদ পানি পান করুন।"
+    }
+  ]
+}

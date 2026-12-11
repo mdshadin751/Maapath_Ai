@@ -356,7 +356,7 @@ export default function MotherDashboard() {
             <button
               type="submit"
               aria-label={isBn ? 'জিজ্ঞেস করুন' : 'Ask'}
-              className="inline-flex h-11 shrink-0 items-center gap-1.5 rounded-full bg-teal-brand px-4 text-xs font-bold text-white transition-all hover:bg-rose-coral active:scale-95 sm:px-5"
+              className="inline-flex h-11 shrink-0 items-center gap-1.5 rounded-full bg-rose-coral px-4 text-xs font-bold text-white transition-all hover:bg-rose-deep active:scale-95 sm:px-5"
             >
               <span className="hidden sm:inline">{isBn ? 'জিজ্ঞেস করুন' : 'Ask'}</span>
               <SendHorizontal className="h-4 w-4" />
@@ -534,8 +534,8 @@ export default function MotherDashboard() {
               </div>
 
               {/* Next Checkup Inline Strip */}
-              <div className="mt-3 flex items-center justify-between rounded-2xl bg-sage px-4 py-2.5 text-xs">
-                <span className="inline-flex items-center gap-1.5 font-semibold text-teal-brand">
+              <div className="mt-3 flex items-center justify-between rounded-2xl border border-rose-coral/15 bg-surface/90 px-4 py-2.5 text-xs shadow-hairline">
+                <span className="inline-flex items-center gap-1.5 font-semibold text-accent-text">
                   <Calendar className="h-3.5 w-3.5 shrink-0" />
                   <span className="truncate">
                     {isBn
@@ -690,12 +690,12 @@ export default function MotherDashboard() {
               aria-label={isBn ? 'আজকের যত্ন' : "Today's daily care"}
             >
               {/* Bento Widget 1: Interactive 1-Tap Hydration */}
-              <div className="bento-mint flex flex-col justify-between rounded-[26px] p-4">
+              <div className="bento-card flex flex-col justify-between rounded-[26px] p-4">
                 <div className="flex items-center justify-between">
-                  <span className="flex h-9 w-9 items-center justify-center rounded-full bg-surface text-teal-brand shadow-hairline">
+                  <span className="flex h-9 w-9 items-center justify-center rounded-full bg-blush-tint text-accent-text">
                     <Droplets className="h-4 w-4" />
                   </span>
-                  <span className="clinical-num text-sm font-bold text-teal-brand">
+                  <span className="clinical-num text-sm font-bold text-accent-text">
                     {formatNum(waterGlasses, isBn)}/{formatNum(8, isBn)}
                   </span>
                 </div>
@@ -704,7 +704,7 @@ export default function MotherDashboard() {
                   <p className="font-bn-heading text-sm font-bold text-ink-primary">
                     {isBn ? 'নিরাপদ পানি' : 'Daily Water'}
                   </p>
-                  <div className="mt-2 h-1.5 w-full overflow-hidden rounded-full bg-surface">
+                  <div className="mt-2 h-1.5 w-full overflow-hidden rounded-full bg-canvas-sub">
                     <div
                       className="h-full rounded-full bg-rose-coral transition-all duration-500"
                       style={{ width: `${Math.round((waterGlasses / 8) * 100)}%` }}
@@ -717,7 +717,7 @@ export default function MotherDashboard() {
                     type="button"
                     onClick={() => handleSetWaterGlasses(waterGlasses + 1)}
                     disabled={waterGlasses >= 8}
-                    className="flex flex-1 items-center justify-center gap-1 rounded-full bg-teal-brand py-2 text-xs font-bold text-white transition-all hover:bg-teal-brand/90 active:scale-95 disabled:opacity-45"
+                    className="flex flex-1 items-center justify-center gap-1 rounded-full bg-rose-coral py-2 text-xs font-bold text-white transition-all hover:bg-rose-deep active:scale-95 disabled:opacity-45"
                   >
                     <Plus className="h-3.5 w-3.5" />
                     <span>{isBn ? '১ গ্লাস' : '1 Glass'}</span>
@@ -727,7 +727,7 @@ export default function MotherDashboard() {
                       type="button"
                       onClick={() => handleSetWaterGlasses(waterGlasses - 1)}
                       aria-label={isBn ? '১ গ্লাস কমান' : 'Decrease 1 glass'}
-                      className="flex h-8 w-8 items-center justify-center rounded-full bg-surface text-xs font-bold text-ink-muted hover:text-ink-primary"
+                      className="flex h-8 w-8 items-center justify-center rounded-full bg-canvas-sub text-xs font-bold text-ink-muted hover:text-ink-primary"
                     >
                       −
                     </button>
@@ -777,7 +777,7 @@ export default function MotherDashboard() {
                   <button
                     type="button"
                     onClick={() => setDietPlannerOpen(true)}
-                    className="flex w-full items-center justify-between rounded-2xl bg-sage px-3 py-2.5 text-left text-xs font-bold text-teal-brand transition-all hover:brightness-95 active:scale-95"
+                    className="flex w-full items-center justify-between rounded-2xl bg-blush-tint px-3 py-2.5 text-left text-xs font-bold text-accent-text transition-all hover:brightness-95 active:scale-95"
                   >
                     <span className="inline-flex items-center gap-2">
                       <Utensils className="h-3.5 w-3.5 shrink-0" />
@@ -789,7 +789,7 @@ export default function MotherDashboard() {
                   <button
                     type="button"
                     onClick={() => setMentalHealthOpen(true)}
-                    className="flex w-full items-center justify-between rounded-2xl bg-canvas-sub px-3 py-2.5 text-left text-xs font-bold text-accent-text transition-all hover:bg-blush-tint active:scale-95"
+                    className="flex w-full items-center justify-between rounded-2xl bg-blush-tint px-3 py-2.5 text-left text-xs font-bold text-accent-text transition-all hover:brightness-95 active:scale-95"
                   >
                     <span className="inline-flex items-center gap-2">
                       <Heart className="h-3.5 w-3.5 shrink-0" />
@@ -834,9 +834,9 @@ export default function MotherDashboard() {
 
               <Link
                 to="/guide"
-                className="inline-flex items-center gap-1.5 rounded-full bg-sage px-3.5 py-2 text-xs font-bold text-teal-brand transition-colors hover:bg-teal-brand hover:text-white active:scale-95"
+                className="inline-flex items-center gap-1.5 rounded-full bg-canvas-sub px-3.5 py-2 text-xs font-bold text-ink-primary transition-colors hover:bg-blush-tint hover:text-accent-text active:scale-95"
               >
-                <BookOpen className="h-3.5 w-3.5" />
+                <BookOpen className="h-3.5 w-3.5 text-accent-text" />
                 <span>{isBn ? 'পূর্ণ গাইড' : 'Full Guide'}</span>
               </Link>
             </section>

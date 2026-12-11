@@ -71,11 +71,8 @@ export default function Footer() {
           <Link to="/mother" className="hover:text-accent-text">
             {isBn ? 'মায়ের অ্যাপ' : 'Mother App'}
           </Link>
-          <Link to="/chw" className="hover:text-accent-text">
-            {isBn ? 'স্বাস্থ্যকর্মী (CHW)' : 'CHW Portal'}
-          </Link>
           <Link to="/admin" className="hover:text-accent-text">
-            {isBn ? 'ডাক্তার ও অ্যাডমিন' : 'Doctor & Admin'}
+            {isBn ? 'অ্যাডমিন প্যানেল' : 'Admin Panel'}
           </Link>
         </nav>
       </div>

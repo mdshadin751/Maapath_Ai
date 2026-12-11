@@ -1,0 +1,41 @@
+{
+  "source_doc": "DGHS & WHO Standardized 8 Maternal Danger Signs Screening Protocol",
+  "chunks": [
+    {
+      "chunk_id": "ds_bleeding_pain",
+      "section": "Danger Signs #1 & #2 · Vaginal Bleeding & Severe Abdominal Pain",
+      "page": 2,
+      "category": "danger_signs",
+      "language": "bilingual",
+      "keywords": ["heavy_bleeding", "severe_abdominal_pain", "রক্তপাত", "ব্লিডিং", "পেটব্যথা", "তলপেটে ব্যথা", "bleeding", "abdominal pain"],
+      "content": "Danger Sign #1 (অতিরিক্ত রক্তপাত / Heavy vaginal bleeding) and Danger Sign #2 (তীব্র পেটব্যথা / Severe abdominal pain): Could indicate placenta previa, placental abruption, miscarriage, or preterm labor. Deterministic RED override: halt routine advice, instruct immediate transfer to Upazila Health Complex, alert husband via SMS, and call 16263. বাংলা নির্দেশিকা: অতিরিক্ত রক্তপাত বা তলপেটে তীব্র মোচড়ানো ব্যথা হলে এক মুহূর্ত দেরি না করে হাসপাতালে যান এবং ১৬২৬৩ নম্বরে কল করুন।"
+    },
+    {
+      "chunk_id": "ds_headache_convulsions",
+      "section": "Danger Signs #3 & #4 · Severe Headache, Blurred Vision & Convulsions",
+      "page": 3,
+      "category": "danger_signs",
+      "language": "bilingual",
+      "keywords": ["severe_headache_vision", "convulsions", "মাথাব্যথা", "মাথা ঘুরায়", "চোখে ঝাপসা", "ঝাপসা", "খিঁচুনি", "অজ্ঞান", "headache", "blurred vision", "convulsions", "seizures"],
+      "content": "Danger Sign #3 (তীব্র মাথাব্যথা বা চোখে ঝাপসা দেখা / Severe headache or blurred vision) and Danger Sign #4 (খিঁচুনি / Convulsions or seizures): Classic neurological red flags of severe pre-eclampsia and eclampsia. Immediate RED emergency escalation required; do not wait for next scheduled ANC visit. বাংলা নির্দেশিকা: তীব্র মাথাব্যথা, মাথা ঘোরা, চোখে ঝাপসা দেখা বা খিঁচুনি হওয়া প্রি-এক্লাম্পশিয়া বা এক্লাম্পশিয়ার লক্ষণ—এখনই জরুরিভাবে হাসপাতালে যেতে হবে।"
+    },
+    {
+      "chunk_id": "ds_fever_fetal_movement",
+      "section": "Danger Signs #5 & #6 · High Fever & Reduced Fetal Movement",
+      "page": 4,
+      "category": "danger_signs",
+      "language": "bilingual",
+      "keywords": ["high_fever", "reduced_fetal_movement", "অতিরিক্ত জ্বর", "জ্বর", "বাচ্চার নড়াচড়া", "নড়াচড়া কম", "নড়ছে না", "high fever", "reduced fetal movement"],
+      "content": "Danger Sign #5 (অতিরিক্ত জ্বর / High fever): Indicates potential maternal infection or chorioamnionitis requiring physician evaluation. Danger Sign #6 (বাচ্চার নড়াচড়া কমে যাওয়া / Reduced fetal movement): If the baby moves markedly less or stops moving, urgent fetal monitoring is needed. Both trigger immediate RED triage and caregiver alert. বাংলা নির্দেশিকা: অতিরিক্ত জ্বর থাকলে অথবা বাচ্চা আগের চেয়ে কম নড়লে বা না নড়লে দ্রুত ডাক্তার দেখাতে ও হাসপাতালে যেতে হবে।"
+    },
+    {
+      "chunk_id": "ds_swelling_water_breathing",
+      "section": "Danger Signs #7 & #8 · Sudden Swelling, Premature Water Breaking & Breathing Difficulty",
+      "page": 5,
+      "category": "danger_signs",
+      "language": "bilingual",
+      "keywords": ["face_hand_swelling", "water_break_breathing", "মুখ ফোলা", "হাত-পা ফুলে", "ফুলে যাওয়া", "পানি ভাঙা", "পানি ভেঙে", "শ্বাসকষ্ট", "swelling", "edema", "water broke", "breathing"],
+      "content": "Danger Sign #7 (মুখ বা হাত-পা হঠাৎ ফুলে যাওয়া / Sudden swelling of face, hands, or feet): Distinct from mild late-pregnancy ankle puffiness; sudden facial or hand edema signals pre-eclampsia. Danger Sign #8 (সময়ের আগে পানি ভাঙা বা তীব্র শ্বাসকষ্ট / Premature rupture of membranes or severe shortness of breath): Carries high infection, cord prolapse, or cardiopulmonary risk. Immediate RED referral to facility. বাংলা নির্দেশিকা: হঠাৎ মুখ বা হাত-পা ফুলে যাওয়া, সময়ের আগে পানি ভাঙা বা তীব্র শ্বাসকষ্ট হলে সাথে সাথে হাসপাতালে যেতে হবে।"
+    }
+  ]
+}
