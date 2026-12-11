@@ -194,17 +194,44 @@ function adaptBackendDashboard(data) {
   };
 }
 
+function toAsciiDigits(str) {
+  return String(str || '')
+    .replace(/[০-৯]/g, (d) => String('০১২৩৪৫৬৭৮৯'.indexOf(d)))
+    .replace(/\D/g, '');
+}
+
+/**
+ * POST /api/auth/send-otp
+ */
+export async function sendAuthOtp(phone = '') {
+  const cleanPhone = toAsciiDigits(phone);
+  if (!USE_MOCK_DATA) {
+    return requestApi('/api/auth/send-otp', {
+      method: 'POST',
+      body: JSON.stringify({ phone: cleanPhone }),
+    });
+  }
+  await simulateNetworkLatency(180);
+  return {
+    status: 'sent',
+    phone: cleanPhone,
+    expires_in_seconds: 300,
+    message: `Demo OTP 1234 ready for ${cleanPhone}`,
+  };
+}
+
 /**
  * POST /api/auth/verify-otp
  */
 export async function createRoleSession({ role = 'mother', phone = '', otpCode = '' } = {}) {
   if (!USE_MOCK_DATA) {
-    const cleanPhone = phone || '01711000412';
+    const cleanPhone = toAsciiDigits(phone) || '01711000412';
+    const cleanOtp = toAsciiDigits(otpCode) || '1234';
     const res = await requestApi('/api/auth/verify-otp', {
       method: 'POST',
       body: JSON.stringify({
         phone: cleanPhone,
-        otp_code: otpCode || '1234',
+        otp_code: cleanOtp,
         role,
       }),
     });
@@ -410,18 +437,20 @@ export function getAvailableMotherProfiles() {
  */
 export async function registerMotherSelf(payload) {
   if (!USE_MOCK_DATA) {
+    const cleanPhone = toAsciiDigits(payload.phone);
+    const cleanGuardianPhone = toAsciiDigits(payload.caregiver?.phone) || cleanPhone;
     const res = await requestApi('/api/auth/register-mother', {
       method: 'POST',
       body: JSON.stringify({
         name: payload.name_bn,
         age: Number(payload.age) || 24,
-        phone: payload.phone,
+        phone: cleanPhone,
         lmp_date: payload.date_mode === 'lmp' ? payload.lmp_date : null,
         approx_month: payload.approx_month || 5,
         blood_group: payload.blood_group || 'জানা নেই',
         area: payload.location_bn || 'সাভার, ঢাকা',
         husband_name: payload.caregiver?.name_bn || 'অভিভাবক',
-        husband_phone: payload.caregiver?.phone || payload.phone,
+        husband_phone: cleanGuardianPhone,
         sms_alerts_enabled: payload.caregiver?.sms_opt_in !== false,
       }),
     });
@@ -557,25 +586,26 @@ export async function registerMotherSelf(payload) {
 /**
  * Quick OTP login for returning mothers.
  */
-export async function loginMotherByPhone(phone = '') {
+export async function loginMotherByPhone(phone = '', otpCode = '1234') {
+  const cleanDigits = toAsciiDigits(phone);
+  const cleanOtp = toAsciiDigits(otpCode) || '1234';
   if (!USE_MOCK_DATA) {
     const res = await requestApi('/api/auth/verify-otp', {
       method: 'POST',
-      body: JSON.stringify({ role: 'mother', phone, otp_code: '1234' }),
+      body: JSON.stringify({ role: 'mother', phone: cleanDigits, otp_code: cleanOtp }),
     });
+    if (!res.is_registered || !res.mother_id) {
+      throw new Error('ERR_MOTHER_NOT_REGISTERED');
+    }
     saveSessionToken(res.access_token);
-    const targetId = res.mother_id || PRIMARY_MOTHER_ID;
-    setActiveMotherId(targetId);
+    setActiveMotherId(res.mother_id);
     return {
-      mother_id: targetId,
-      matched_registered: Boolean(res.is_registered),
+      mother_id: res.mother_id,
+      matched_registered: true,
     };
   }
 
   await simulateNetworkLatency();
-  const cleanDigits = String(phone)
-    .replace(/[০-৯]/g, (d) => String('০১২৩৪৫৬৭৮৯'.indexOf(d)))
-    .replace(/\D/g, '');
 
   const registeredMap = readStorage(STORAGE_KEYS.REGISTERED_MOTHERS, {});
   const matched = Object.values(registeredMap).find((dash) => {

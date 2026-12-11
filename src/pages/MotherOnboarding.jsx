@@ -17,7 +17,7 @@ import {
   Volume2,
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
-import { buildPregnancySummary } from '../services/api';
+import { buildPregnancySummary, sendAuthOtp } from '../services/api';
 import { PRIMARY_MOTHER_ID } from '../data/mockData';
 import BabyProgressDial from '../components/mother/BabyProgressDial';
 import { getStageMeta } from '../components/mother/FetalStageIllustration';
@@ -189,23 +189,31 @@ export default function MotherOnboarding() {
     window.speechSynthesis.speak(utterance);
   };
 
-  const handleReturningSendOtp = () => {
+  const handleReturningSendOtp = async () => {
     setErrorMsg('');
-    if (normalizeDigits(loginPhone).length < 11) {
+    const clean = normalizeDigits(loginPhone);
+    if (clean.length !== 11 || !clean.startsWith('01')) {
       setErrorMsg(
         isBn
-          ? 'অনুগ্রহ করে আপনার ১১-ডিজিটের মোবাইল নম্বর দিন।'
-          : 'Please enter your 11-digit mobile number.'
+          ? 'অনুগ্রহ করে ১১-ডিজিটের সঠিক মোবাইল নম্বর দিন (যেমন: 017XXXXXXXX)।'
+          : 'Please enter a valid 11-digit BD mobile number (e.g. 017XXXXXXXX).'
       );
       return;
     }
-    setLoginOtpSent(true);
+    try {
+      await sendAuthOtp(clean);
+      setLoginOtpSent(true);
+    } catch (err) {
+      setErrorMsg(err?.message || (isBn ? 'OTP পাঠানো যায়নি।' : 'Could not send OTP.'));
+    }
   };
 
   const handleReturningVerify = async (e) => {
     e.preventDefault();
     setErrorMsg('');
-    if (normalizeDigits(loginOtp).length !== 4) {
+    const cleanPhone = normalizeDigits(loginPhone);
+    const cleanOtp = normalizeDigits(loginOtp);
+    if (cleanOtp.length !== 4) {
       setErrorMsg(
         isBn
           ? '৪ সংখ্যার OTP কোড দিন (ডেমোর জন্য ১২৩৪ দিন)।'
@@ -215,21 +223,43 @@ export default function MotherOnboarding() {
     }
     setSubmitting(true);
     try {
-      await loginReturningMother(loginPhone);
+      await loginReturningMother(cleanPhone, cleanOtp);
       setActiveRole('mother');
       navigate('/mother');
+    } catch (err) {
+      const msg = String(err?.message || '');
+      if (msg.includes('ERR_MOTHER_NOT_REGISTERED')) {
+        setErrorMsg(
+          isBn
+            ? 'এই মোবাইল নম্বরে এখনো কোনো মা নিবন্ধিত নেই। দয়া করে "নতুন অ্যাকাউন্ট" ট্যাব থেকে নিবন্ধন করুন।'
+            : 'No mother account found for this phone number. Please register under "New Account".'
+        );
+      } else if (msg.includes('401')) {
+        setErrorMsg(
+          isBn
+            ? 'OTP কোডটি সঠিক নয়। ডেমোর জন্য ১২৩৪ ব্যবহার করুন।'
+            : 'Invalid OTP code. Use 1234 for demo.'
+        );
+      } else {
+        setErrorMsg(
+          isBn
+            ? 'লগইন করা যায়নি। অনুগ্রহ করে নম্বর ও OTP যাচাই করে আবার চেষ্টা করুন।'
+            : 'Sign in failed. Please check your phone number and OTP.'
+        );
+      }
     } finally {
       setSubmitting(false);
     }
   };
 
-  const handleSendOtp = () => {
+  const handleSendOtp = async () => {
     setErrorMsg('');
     if (!nameBn.trim()) {
       setErrorMsg(isBn ? 'অনুগ্রহ করে আপনার নাম লিখুন।' : 'Please enter your name.');
       return;
     }
-    if (normalizeDigits(phone).length < 11) {
+    const clean = normalizeDigits(phone);
+    if (clean.length !== 11 || !clean.startsWith('01')) {
       setErrorMsg(
         isBn
           ? 'অনুগ্রহ করে ১১-ডিজিটের সঠিক মোবাইল নম্বর দিন (যেমন: 017XXXXXXXX)।'
@@ -237,7 +267,12 @@ export default function MotherOnboarding() {
       );
       return;
     }
-    setOtpSent(true);
+    try {
+      await sendAuthOtp(clean);
+      setOtpSent(true);
+    } catch (err) {
+      setErrorMsg(err?.message || (isBn ? 'OTP পাঠানো যায়নি।' : 'Could not send OTP.'));
+    }
   };
 
   const handleVerifyOtpAndContinue = () => {
@@ -271,7 +306,7 @@ export default function MotherOnboarding() {
       await completeMotherOnboarding({
         name_bn: nameBn.trim(),
         age: Number(age) || 24,
-        phone: phone.trim(),
+        phone: normalizeDigits(phone),
         otp_code: normalizeDigits(otpCode) || '1234',
         date_mode: dateMode,
         lmp_date: dateMode === 'lmp' ? lmpDate : null,
@@ -281,12 +316,27 @@ export default function MotherOnboarding() {
         caregiver: {
           relation: caregiverRelation,
           name_bn: caregiverName.trim(),
-          phone: caregiverPhone.trim(),
+          phone: normalizeDigits(caregiverPhone),
           sms_opt_in: smsOptIn,
         },
       });
       setActiveRole('mother');
       navigate('/mother');
+    } catch (err) {
+      const msg = String(err?.message || '');
+      if (msg.includes('409')) {
+        setErrorMsg(
+          isBn
+            ? 'এই মোবাইল নম্বর দিয়ে আগেই অ্যাকাউন্ট খোলা হয়েছে। অনুগ্রহ করে "আগে খোলা অ্যাকাউন্ট" থেকে লগইন করুন।'
+            : 'This phone number is already registered. Please sign in from Returning Login.'
+        );
+      } else {
+        setErrorMsg(
+          isBn
+            ? 'নিবন্ধন সম্পন্ন করা যায়নি। অনুগ্রহ করে সব তথ্য যাচাই করে আবার চেষ্টা করুন।'
+            : 'Registration failed. Please verify your details and try again.'
+        );
+      }
     } finally {
       setSubmitting(false);
     }

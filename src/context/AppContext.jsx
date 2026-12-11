@@ -89,8 +89,8 @@ export function AppProvider({ children }) {
   );
 
   const loginReturningMother = useCallback(
-    async (phone) => {
-      const res = await loginMotherByPhone(phone);
+    async (phone, otpCode = '1234') => {
+      const res = await loginMotherByPhone(phone, otpCode);
       setActiveMotherId(res.mother_id);
       await refreshMotherDashboard(res.mother_id);
       return res;
